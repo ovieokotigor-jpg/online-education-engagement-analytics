@@ -1,0 +1,5 @@
+refund_id,enrollment_id,refund_date,refund_ngn,reason
+56,694,2024-03-11,12600.0,Wrong course
+115,1401,2024-06-02,38000.0,Schedule conflict
+588,6921,2025-10-11,36720.0,Schedule conflict
+653,7747,2025-12-22,48600.0,Technical access

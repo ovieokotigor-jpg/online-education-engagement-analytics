@@ -1,0 +1,41 @@
+enrollment_id,learner_id,course_id,enrolled_at,channel,discount_rate,paid_ngn,quality_reason
+694,2585,999,2024-03-07,organic,0.3,12600.0,Unknown course
+799,1276,1,2024-03-20,referral,0.15,-50.0,Invalid payment or learner
+836,707,999,2024-03-24,referral,0.0,32000.0,Unknown course
+852,4402,999,2024-03-26,referral,0.3,29400.0,Unknown course
+1064,687,999,2024-04-20,referral,0.3,22400.0,Unknown course
+1080,3505,9,2024-04-23,paid social,0.0,-50.0,Invalid payment or learner
+1235,1727,999,2024-05-09,partner,0.0,42000.0,Unknown course
+1401,4705,999,2024-05-27,organic,0.0,38000.0,Unknown course
+1798,651,999,2024-07-14,paid social,0.15,25500.0,Unknown course
+2152,4934,3,2024-08-24,partner,0.15,-50.0,Invalid payment or learner
+2318,4054,999,2024-09-05,organic,0.0,18000.0,Unknown course
+2334,700,11,2024-09-07,referral,0.0,-50.0,Invalid payment or learner
+2466,3229,7,2024-09-15,referral,0.0,-50.0,Invalid payment or learner
+2657,4352,3,2024-09-28,organic,0.0,-50.0,Invalid payment or learner
+2692,387,1,2024-09-30,organic,0.15,-50.0,Invalid payment or learner
+2732,3695,999,2024-10-04,organic,0.0,38000.0,Unknown course
+2787,3267,999,2024-10-09,paid social,0.0,18000.0,Unknown course
+3658,1809,999,2025-01-06,organic,0.0,41040.0,Unknown course
+3681,2262,999,2025-01-07,referral,0.3,34020.0,Unknown course
+3711,1032,11,2025-01-09,paid social,0.15,-50.0,Invalid payment or learner
+3714,2490,1,2025-01-09,referral,0.15,-50.0,Invalid payment or learner
+3797,3333,2,2025-01-14,paid social,0.0,-50.0,Invalid payment or learner
+3820,3733,9,2025-01-15,organic,0.3,-50.0,Invalid payment or learner
+3873,2284,10,2025-01-18,organic,0.15,-50.0,Invalid payment or learner
+4268,3356,999,2025-02-17,referral,0.0,27000.0,Unknown course
+4788,4592,999,2025-04-08,organic,0.15,16524.0,Unknown course
+5538,883,999,2025-06-18,referral,0.0,16200.0,Unknown course
+6063,318,9,2025-08-06,paid social,0.0,-50.0,Invalid payment or learner
+6084,4810,999,2025-08-07,paid social,0.3,37800.0,Unknown course
+6115,737,4,2025-08-10,paid social,0.15,-50.0,Invalid payment or learner
+6255,993,5,2025-08-24,organic,0.15,-50.0,Invalid payment or learner
+6575,1788,999,2025-09-13,organic,0.0,37800.0,Unknown course
+6601,2255,7,2025-09-15,paid social,0.0,-50.0,Invalid payment or learner
+6921,3462,999,2025-10-03,paid social,0.15,36720.0,Unknown course
+7129,4298,5,2025-10-21,partner,0.3,-50.0,Invalid payment or learner
+7211,1810,5,2025-10-28,paid social,0.0,-50.0,Invalid payment or learner
+7277,949,999,2025-11-04,paid social,0.3,11340.0,Unknown course
+7382,2090,3,2025-11-12,paid social,0.0,-50.0,Invalid payment or learner
+7576,3199,999,2025-11-28,partner,0.3,28728.0,Unknown course
+7747,2458,3,2025-12-13,referral,0.0,-50.0,Invalid payment or learner

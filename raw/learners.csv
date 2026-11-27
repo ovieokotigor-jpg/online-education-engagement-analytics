@@ -1,0 +1,5001 @@
+learner_id,age_band,region,employment,device
+1,35–44,South West,Employed,Mobile
+2,18–24,Other,Seeking work,Tablet
+3,25–34,South West,Student,Mobile
+4,18–24,South South,Student,Desktop
+5,25–34,South South,Student,Mobile
+6,25–34,South West,Seeking work,Mobile
+7,25–34,North Central,Employed,Mobile
+8,25–34,South West,Student,Mobile
+9,35–44,Other,Employed,Mobile
+10,25–34,South South,Employed,Mobile
+11,45+,Other,Seeking work,Mobile
+12,25–34,South West,Student,Mobile
+13,35–44,South South,Student,Desktop
+14,25–34,Other,Student,Mobile
+15,25–34,South South,Employed,Desktop
+16,25–34,South West,Seeking work,Mobile
+17,25–34,Other,Student,Desktop
+18,18–24,Other,Seeking work,Desktop
+19,25–34,South West,Seeking work,Mobile
+20,18–24,Other,Employed,Mobile
+21,35–44,South South,Employed,Mobile
+22,25–34,South South,Student,Mobile
+23,18–24,South West,Employed,Mobile
+24,25–34,Other,Student,Desktop
+25,25–34,South West,Employed,Desktop
+26,35–44,South West,Student,Tablet
+27,18–24,South South,Employed,Mobile
+28,18–24,South West,Seeking work,Mobile
+29,25–34,South South,Employed,Mobile
+30,35–44,Other,Employed,Desktop
+31,25–34,South South,Seeking work,Mobile
+32,25–34,South West,Student,Mobile
+33,35–44,South West,Employed,Mobile
+34,18–24,South South,Employed,Desktop
+35,18–24,South West,Student,Mobile
+36,18–24,Other,Student,Mobile
+37,25–34,North Central,Seeking work,Desktop
+38,18–24,North Central,Student,Mobile
+39,18–24,Other,Student,Mobile
+40,25–34,North Central,Employed,Tablet
+41,35–44,North Central,Employed,Mobile
+42,25–34,South South,Employed,Desktop
+43,35–44,South West,Student,Mobile
+44,45+,Other,Employed,Mobile
+45,18–24,Other,Seeking work,Desktop
+46,35–44,South West,Student,Mobile
+47,25–34,Other,Student,Mobile
+48,25–34,South West,Employed,Desktop
+49,25–34,South West,Employed,Desktop
+50,18–24,South West,Employed,Mobile
+51,25–34,South West,Student,Tablet
+52,25–34,South West,Employed,Desktop
+53,45+,South West,Student,Mobile
+54,35–44,Other,Employed,Mobile
+55,45+,South South,Seeking work,Mobile
+56,18–24,Other,Student,Desktop
+57,25–34,North Central,Employed,Mobile
+58,25–34,North Central,Student,Mobile
+59,35–44,South West,Employed,Mobile
+60,18–24,South West,Employed,Mobile
+61,35–44,South South,Student,Desktop
+62,25–34,South South,Student,Desktop
+63,45+,North Central,Employed,Mobile
+64,35–44,North Central,Employed,Mobile
+65,25–34,South West,Student,Desktop
+66,35–44,Other,Employed,Mobile
+67,35–44,North Central,Student,Mobile
+68,18–24,North Central,Employed,Mobile
+69,18–24,South West,Seeking work,Mobile
+70,18–24,Other,Seeking work,Tablet
+71,45+,South South,Seeking work,Mobile
+72,25–34,North Central,Student,Desktop
+73,25–34,Other,Student,Mobile
+74,25–34,Other,Employed,Mobile
+75,18–24,South West,Student,Mobile
+76,25–34,South West,Employed,Mobile
+77,18–24,South South,Employed,Mobile
+78,18–24,South West,Employed,Mobile
+79,35–44,Other,Employed,Tablet
+80,18–24,South South,Student,Desktop
+81,25–34,South South,Employed,Mobile
+82,18–24,North Central,Student,Mobile
+83,25–34,North Central,Student,Mobile
+84,25–34,South South,Student,Mobile
+85,25–34,South South,Employed,Mobile
+86,35–44,South West,Employed,Mobile
+87,25–34,South West,Student,Mobile
+88,35–44,Other,Student,Mobile
+89,25–34,South West,Seeking work,Desktop
+90,25–34,South West,Employed,Tablet
+91,18–24,North Central,Employed,Mobile
+92,25–34,South South,Seeking work,Mobile
+93,18–24,North Central,Seeking work,Mobile
+94,25–34,Other,Employed,Mobile
+95,18–24,South South,Student,Mobile
+96,25–34,South West,Seeking work,Mobile
+97,18–24,Other,Employed,Mobile
+98,25–34,South West,Employed,Mobile
+99,18–24,South West,Student,Desktop
+100,35–44,North Central,Employed,Mobile
+101,35–44,Other,Seeking work,Mobile
+102,18–24,Other,Seeking work,Mobile
+103,25–34,South West,Seeking work,Desktop
+104,25–34,South West,Employed,Mobile
+105,35–44,South West,Employed,Desktop
+106,25–34,South West,Student,Mobile
+107,25–34,South South,Employed,Desktop
+108,18–24,North Central,,Mobile
+109,18–24,South West,Student,Desktop
+110,18–24,South West,Employed,Mobile
+111,18–24,South West,Employed,Desktop
+112,18–24,North Central,Student,Mobile
+113,35–44,South South,Employed,Mobile
+114,18–24,South West,Student,Desktop
+115,18–24,South West,Seeking work,Mobile
+116,18–24,South South,Employed,Desktop
+117,35–44,South West,Employed,Mobile
+118,45+,South West,Seeking work,Mobile
+119,18–24,North Central,Student,Mobile
+120,35–44,South West,Employed,Mobile
+121,25–34,South South,Employed,Tablet
+122,18–24,South West,Seeking work,Desktop
+123,18–24,Other,Employed,Mobile
+124,18–24,North Central,Student,Tablet
+125,45+,South West,Seeking work,Mobile
+126,18–24,North Central,Seeking work,Mobile
+127,18–24,North Central,Employed,Mobile
+128,18–24,South West,Employed,Mobile
+129,18–24,North Central,Seeking work,Mobile
+130,25–34,North Central,Employed,Mobile
+131,25–34,North Central,Student,Tablet
+132,25–34,South West,Student,Desktop
+133,25–34,Other,Employed,Mobile
+134,35–44,South West,Employed,Desktop
+135,18–24,North Central,Student,Mobile
+136,35–44,South West,Employed,Desktop
+137,45+,North Central,Employed,Desktop
+138,35–44,South South,Employed,Mobile
+139,35–44,Other,Employed,Desktop
+140,35–44,South West,Student,Mobile
+141,25–34,South West,Seeking work,Mobile
+142,45+,South South,Employed,Mobile
+143,18–24,North Central,Student,Tablet
+144,45+,South West,Employed,Mobile
+145,25–34,South South,Student,Desktop
+146,25–34,North Central,Employed,Desktop
+147,25–34,South West,Employed,Mobile
+148,25–34,South West,Student,Desktop
+149,35–44,South West,Employed,Tablet
+150,25–34,South South,Student,Desktop
+151,18–24,South South,Employed,Tablet
+152,25–34,South South,Employed,Mobile
+153,25–34,South West,Employed,Mobile
+154,25–34,South South,Student,Mobile
+155,18–24,Other,Student,Mobile
+156,45+,South West,Employed,Desktop
+157,25–34,South West,Seeking work,Desktop
+158,35–44,North Central,Employed,Mobile
+159,35–44,North Central,Student,Mobile
+160,18–24,North Central,Seeking work,Mobile
+161,18–24,South West,Employed,Mobile
+162,25–34,South South,Employed,Mobile
+163,25–34,Other,Employed,Mobile
+164,35–44,North Central,Employed,Tablet
+165,18–24,South West,Employed,Mobile
+166,25–34,North Central,Employed,Mobile
+167,25–34,North Central,Student,Mobile
+168,18–24,South South,Student,Mobile
+169,25–34,South West,Seeking work,Desktop
+170,18–24,South West,Student,Tablet
+171,35–44,South West,Employed,Tablet
+172,18–24,South West,Employed,Mobile
+173,35–44,South South,Seeking work,Mobile
+174,18–24,South West,Student,Mobile
+175,18–24,South West,Employed,Mobile
+176,25–34,Other,Employed,Mobile
+177,45+,South West,Student,Desktop
+178,45+,South South,Seeking work,Desktop
+179,35–44,South South,Student,Desktop
+180,25–34,South West,Student,Desktop
+181,25–34,South West,Seeking work,Desktop
+182,25–34,South West,Employed,Desktop
+183,18–24,South South,,Desktop
+184,45+,South West,Seeking work,Tablet
+185,18–24,South South,Student,Mobile
+186,18–24,North Central,Seeking work,Mobile
+187,35–44,South West,Seeking work,Mobile
+188,25–34,South West,Student,Mobile
+189,35–44,South South,Employed,Mobile
+190,35–44,North Central,Employed,Tablet
+191,25–34,Other,Employed,Desktop
+192,18–24,North Central,Seeking work,Desktop
+193,25–34,South South,Employed,Mobile
+194,25–34,South West,Employed,Mobile
+195,35–44,Other,Employed,Mobile
+196,25–34,North Central,Seeking work,Desktop
+197,18–24,Other,Student,Mobile
+198,18–24,South West,Employed,Tablet
+199,25–34,North Central,Student,Mobile
+200,25–34,South West,Employed,Mobile
+201,18–24,South South,Student,Desktop
+202,25–34,South West,Student,Desktop
+203,18–24,South South,Employed,Desktop
+204,18–24,South South,Student,Mobile
+205,18–24,South South,Student,Mobile
+206,25–34,South South,Student,Mobile
+207,18–24,South West,Seeking work,Mobile
+208,45+,South West,Employed,Desktop
+209,45+,South South,Student,Desktop
+210,25–34,South West,Employed,Mobile
+211,25–34,South West,Student,Desktop
+212,18–24,South West,Seeking work,Desktop
+213,25–34,South South,Student,Mobile
+214,25–34,South West,Employed,Desktop
+215,25–34,South West,Student,Mobile
+216,35–44,North Central,Student,Mobile
+217,45+,North Central,Employed,Mobile
+218,45+,South West,Employed,Desktop
+219,25–34,South West,Seeking work,Tablet
+220,25–34,South South,Employed,Mobile
+221,25–34,South West,Seeking work,Mobile
+222,25–34,South South,Student,Desktop
+223,25–34,North Central,Employed,Mobile
+224,35–44,South South,Student,Desktop
+225,35–44,South West,Employed,Desktop
+226,18–24,Other,Seeking work,Mobile
+227,18–24,North Central,Student,Mobile
+228,25–34,South West,Employed,Mobile
+229,35–44,North Central,Employed,Desktop
+230,18–24,South West,Employed,Mobile
+231,25–34,South West,Seeking work,Mobile
+232,25–34,South West,Student,Mobile
+233,45+,South South,Seeking work,Mobile
+234,18–24,South West,Student,Desktop
+235,18–24,South West,Employed,Mobile
+236,18–24,South West,Employed,Desktop
+237,18–24,South South,Seeking work,Mobile
+238,25–34,South West,Employed,Mobile
+239,35–44,South West,Employed,Desktop
+240,18–24,North Central,Student,Mobile
+241,18–24,South South,Student,Mobile
+242,25–34,South West,Employed,Desktop
+243,35–44,South South,Student,Mobile
+244,18–24,Other,Employed,Desktop
+245,35–44,South West,Employed,Mobile
+246,25–34,South South,Employed,Mobile
+247,18–24,Other,Seeking work,Mobile
+248,25–34,Other,Seeking work,Mobile
+249,18–24,Other,Student,Mobile
+250,18–24,South West,Student,Mobile
+251,35–44,South West,Seeking work,Desktop
+252,35–44,North Central,Student,Mobile
+253,18–24,North Central,Employed,Desktop
+254,18–24,South South,Student,Mobile
+255,25–34,Other,Employed,Desktop
+256,25–34,South South,Seeking work,Desktop
+257,25–34,Other,Student,Mobile
+258,25–34,South West,Employed,Mobile
+259,18–24,Other,Seeking work,Mobile
+260,25–34,North Central,Student,Desktop
+261,25–34,South West,Student,Mobile
+262,18–24,South South,Student,Mobile
+263,45+,Other,Employed,Mobile
+264,18–24,Other,Student,Desktop
+265,18–24,South South,Seeking work,Mobile
+266,25–34,South West,Employed,Mobile
+267,25–34,North Central,Employed,Desktop
+268,45+,South South,,Desktop
+269,18–24,South South,Employed,Desktop
+270,35–44,South South,Student,Mobile
+271,35–44,North Central,Student,Mobile
+272,45+,South South,Seeking work,Desktop
+273,18–24,Other,Student,Mobile
+274,25–34,North Central,Student,Mobile
+275,18–24,North Central,Employed,Mobile
+276,25–34,South South,Employed,Mobile
+277,45+,Other,Seeking work,Mobile
+278,25–34,Other,Employed,Mobile
+279,18–24,South South,Employed,Mobile
+280,25–34,South South,Student,Mobile
+281,18–24,South West,Employed,Mobile
+282,18–24,South South,Employed,Desktop
+283,25–34,South West,Seeking work,Desktop
+284,25–34,South West,,Tablet
+285,18–24,South West,Employed,Mobile
+286,35–44,South West,Employed,Desktop
+287,18–24,South South,Student,Mobile
+288,25–34,Other,Student,Mobile
+289,18–24,South West,Student,Mobile
+290,25–34,South West,Employed,Mobile
+291,35–44,South South,Employed,Mobile
+292,25–34,South West,Employed,Mobile
+293,25–34,Other,Employed,Desktop
+294,25–34,South South,Employed,Mobile
+295,18–24,Other,Employed,Mobile
+296,25–34,South South,Employed,Mobile
+297,18–24,South West,Student,Mobile
+298,18–24,Other,Seeking work,Mobile
+299,18–24,South West,Employed,Desktop
+300,45+,South South,Seeking work,Mobile
+301,35–44,North Central,Employed,Desktop
+302,18–24,North Central,Employed,Mobile
+303,18–24,South West,Employed,Mobile
+304,25–34,South West,Employed,Mobile
+305,18–24,South West,Student,Desktop
+306,25–34,South West,Student,Desktop
+307,25–34,Other,Employed,Mobile
+308,25–34,South South,,Mobile
+309,18–24,North Central,Student,Desktop
+310,18–24,South South,Student,Mobile
+311,35–44,North Central,Employed,Mobile
+312,25–34,Other,Student,Mobile
+313,18–24,Other,Employed,Desktop
+314,25–34,South West,Employed,Mobile
+315,25–34,South South,Student,Tablet
+316,25–34,South South,Employed,Mobile
+317,18–24,North Central,Student,Desktop
+318,18–24,South South,Seeking work,Mobile
+319,45+,Other,Student,Desktop
+320,35–44,Other,Student,Mobile
+321,18–24,South West,Student,Mobile
+322,18–24,North Central,Seeking work,Mobile
+323,18–24,South South,Seeking work,Mobile
+324,25–34,South West,Student,Desktop
+325,18–24,Other,Employed,Desktop
+326,18–24,South South,,Mobile
+327,25–34,North Central,Student,Tablet
+328,35–44,Other,Employed,Mobile
+329,25–34,South South,Seeking work,Desktop
+330,25–34,North Central,Employed,Desktop
+331,35–44,South West,Student,Mobile
+332,18–24,North Central,Employed,Mobile
+333,25–34,South South,Seeking work,Mobile
+334,35–44,South South,Student,Desktop
+335,25–34,South West,Employed,Mobile
+336,25–34,North Central,Student,Mobile
+337,25–34,South West,Student,Desktop
+338,25–34,South West,Student,Mobile
+339,25–34,South West,Student,Desktop
+340,25–34,South South,Employed,Mobile
+341,18–24,South West,Employed,Desktop
+342,25–34,North Central,Employed,Desktop
+343,25–34,South West,Student,Mobile
+344,18–24,South West,Seeking work,Desktop
+345,35–44,South West,Student,Mobile
+346,25–34,Other,Student,Mobile
+347,18–24,South West,Student,Mobile
+348,25–34,North Central,Employed,Mobile
+349,18–24,South West,Seeking work,Mobile
+350,25–34,Other,Student,Desktop
+351,25–34,North Central,Employed,Desktop
+352,25–34,South West,Student,Mobile
+353,25–34,South South,Employed,Tablet
+354,35–44,Other,Employed,Mobile
+355,18–24,South West,Employed,Mobile
+356,35–44,South West,Student,Mobile
+357,18–24,South South,Employed,Mobile
+358,25–34,South West,Seeking work,Mobile
+359,35–44,South South,Employed,Desktop
+360,35–44,South West,Employed,Mobile
+361,35–44,South West,Seeking work,Desktop
+362,25–34,South West,Employed,Mobile
+363,18–24,South West,Employed,Mobile
+364,18–24,South South,Student,Mobile
+365,45+,South West,Student,Mobile
+366,45+,South West,Employed,Desktop
+367,35–44,South West,Student,Desktop
+368,35–44,North Central,Student,Mobile
+369,18–24,North Central,Employed,Mobile
+370,18–24,South South,Employed,Mobile
+371,35–44,South South,Student,Desktop
+372,25–34,South West,Student,Desktop
+373,25–34,South West,Student,Desktop
+374,25–34,North Central,Student,Tablet
+375,35–44,South West,Seeking work,Mobile
+376,18–24,South West,Employed,Mobile
+377,18–24,South South,Employed,Desktop
+378,18–24,South South,Student,Mobile
+379,18–24,South West,Seeking work,Desktop
+380,25–34,South West,Seeking work,Mobile
+381,18–24,South West,Student,Desktop
+382,18–24,South West,Employed,Mobile
+383,18–24,Other,Seeking work,Mobile
+384,35–44,South South,Seeking work,Tablet
+385,25–34,South South,Employed,Desktop
+386,25–34,South West,Seeking work,Tablet
+387,18–24,South South,Seeking work,Mobile
+388,45+,South West,Employed,Desktop
+389,18–24,South West,,Mobile
+390,25–34,South South,Employed,Desktop
+391,18–24,North Central,Employed,Mobile
+392,25–34,South South,Employed,Desktop
+393,25–34,South South,Employed,Mobile
+394,18–24,Other,Student,Tablet
+395,18–24,North Central,Employed,Desktop
+396,18–24,North Central,Employed,Desktop
+397,18–24,South West,Seeking work,Tablet
+398,18–24,South West,Seeking work,Mobile
+399,25–34,South West,Employed,Mobile
+400,45+,North Central,Employed,Tablet
+401,18–24,North Central,Employed,Desktop
+402,35–44,Other,Employed,Mobile
+403,25–34,South West,Employed,Desktop
+404,25–34,South South,Employed,Mobile
+405,25–34,South South,Employed,Tablet
+406,25–34,South South,Employed,Mobile
+407,45+,North Central,Student,Mobile
+408,25–34,Other,Student,Mobile
+409,25–34,South West,Employed,Desktop
+410,18–24,Other,Seeking work,Mobile
+411,45+,South West,Employed,Mobile
+412,25–34,South South,Student,Desktop
+413,18–24,South South,Seeking work,Mobile
+414,25–34,South West,Seeking work,Mobile
+415,18–24,Other,Employed,Desktop
+416,35–44,South West,Student,Mobile
+417,45+,South South,Employed,Mobile
+418,18–24,Other,Student,Mobile
+419,25–34,South West,Seeking work,Desktop
+420,18–24,North Central,Employed,Desktop
+421,25–34,South West,Employed,Desktop
+422,18–24,South West,Employed,Mobile
+423,25–34,South South,Seeking work,Desktop
+424,25–34,Other,Employed,Desktop
+425,18–24,Other,Employed,Desktop
+426,35–44,North Central,Seeking work,Desktop
+427,18–24,South South,Seeking work,Desktop
+428,25–34,South South,Employed,Mobile
+429,25–34,North Central,Employed,Mobile
+430,18–24,South South,Employed,Mobile
+431,25–34,Other,Employed,Mobile
+432,18–24,South West,Employed,Mobile
+433,35–44,North Central,Student,Desktop
+434,35–44,South West,Employed,Mobile
+435,18–24,North Central,Student,Desktop
+436,25–34,South South,Seeking work,Mobile
+437,18–24,North Central,Employed,Desktop
+438,18–24,South South,Student,Mobile
+439,18–24,North Central,Student,Tablet
+440,18–24,South South,Student,Mobile
+441,18–24,South South,Employed,Desktop
+442,18–24,South West,Employed,Mobile
+443,18–24,Other,Employed,Mobile
+444,25–34,South South,Employed,Desktop
+445,25–34,South West,Student,Mobile
+446,45+,South South,,Mobile
+447,35–44,South South,Employed,Mobile
+448,25–34,South West,,Mobile
+449,25–34,South South,Seeking work,Mobile
+450,18–24,South South,Employed,Mobile
+451,25–34,Other,Employed,Tablet
+452,35–44,South South,Seeking work,Desktop
+453,35–44,South South,Employed,Mobile
+454,18–24,South West,Employed,Mobile
+455,18–24,South West,Seeking work,Mobile
+456,18–24,South South,Seeking work,Desktop
+457,18–24,South West,Student,Mobile
+458,18–24,South West,Employed,Mobile
+459,35–44,South West,Employed,Mobile
+460,18–24,Other,Student,Mobile
+461,35–44,South West,Seeking work,Mobile
+462,18–24,South West,Employed,Mobile
+463,25–34,South West,Seeking work,Mobile
+464,45+,North Central,Employed,Mobile
+465,18–24,South West,Employed,Desktop
+466,35–44,South South,Student,Mobile
+467,18–24,South West,Employed,Mobile
+468,25–34,South West,Student,Mobile
+469,35–44,South South,Student,Desktop
+470,35–44,South West,Student,Desktop
+471,25–34,North Central,Student,Mobile
+472,35–44,South West,Student,Desktop
+473,25–34,South West,Employed,Desktop
+474,35–44,South South,Student,Mobile
+475,18–24,South South,Employed,Desktop
+476,25–34,South South,Student,Mobile
+477,18–24,North Central,Student,Desktop
+478,18–24,North Central,,Mobile
+479,25–34,Other,Employed,Desktop
+480,35–44,South West,Seeking work,Mobile
+481,25–34,North Central,Student,Tablet
+482,18–24,South South,Student,Mobile
+483,35–44,South West,Employed,Mobile
+484,25–34,North Central,Employed,Mobile
+485,18–24,Other,Student,Desktop
+486,18–24,North Central,Student,Desktop
+487,25–34,North Central,Seeking work,Desktop
+488,35–44,North Central,Seeking work,Desktop
+489,45+,South West,Seeking work,Mobile
+490,25–34,Other,Student,Mobile
+491,25–34,North Central,Student,Desktop
+492,18–24,Other,Student,Desktop
+493,18–24,South South,Seeking work,Desktop
+494,25–34,South South,Seeking work,Mobile
+495,35–44,South West,Employed,Tablet
+496,45+,South West,Student,Mobile
+497,25–34,South South,Seeking work,Desktop
+498,25–34,South South,Employed,Mobile
+499,25–34,North Central,Employed,Mobile
+500,25–34,Other,Employed,Mobile
+501,25–34,South West,Student,Mobile
+502,35–44,Other,Student,Desktop
+503,25–34,Other,Employed,Mobile
+504,18–24,South South,Employed,Desktop
+505,35–44,North Central,Employed,Desktop
+506,35–44,South West,Employed,Mobile
+507,25–34,Other,Employed,Desktop
+508,18–24,South West,Seeking work,Mobile
+509,25–34,South South,Student,Desktop
+510,18–24,South West,Seeking work,Mobile
+511,18–24,South West,Employed,Tablet
+512,35–44,South South,Seeking work,Mobile
+513,25–34,North Central,Employed,Mobile
+514,25–34,South West,Student,Desktop
+515,25–34,South West,Employed,Desktop
+516,35–44,North Central,Seeking work,Mobile
+517,25–34,South West,Employed,Mobile
+518,25–34,South West,Student,Desktop
+519,18–24,North Central,Student,Tablet
+520,18–24,South West,Student,Desktop
+521,25–34,South South,,Mobile
+522,18–24,North Central,Student,Mobile
+523,35–44,Other,Employed,Desktop
+524,18–24,South West,Student,Desktop
+525,35–44,South West,Employed,Mobile
+526,25–34,South West,Student,Mobile
+527,18–24,Other,Employed,Desktop
+528,25–34,North Central,Student,Mobile
+529,25–34,South West,Student,Mobile
+530,18–24,South West,Employed,Desktop
+531,18–24,North Central,Employed,Mobile
+532,45+,South West,Student,Desktop
+533,25–34,South South,Seeking work,Mobile
+534,25–34,South South,Employed,Mobile
+535,25–34,North Central,Student,Desktop
+536,18–24,South South,Student,Mobile
+537,18–24,Other,Seeking work,Mobile
+538,18–24,Other,Employed,Desktop
+539,18–24,Other,Employed,Mobile
+540,35–44,South West,Student,Desktop
+541,25–34,Other,Student,Tablet
+542,18–24,South West,Seeking work,Mobile
+543,18–24,South West,Student,Mobile
+544,25–34,North Central,Seeking work,Mobile
+545,18–24,South South,Student,Mobile
+546,18–24,South West,Seeking work,Mobile
+547,35–44,South West,Student,Mobile
+548,25–34,Other,Student,Mobile
+549,45+,North Central,Employed,Mobile
+550,25–34,South West,Employed,Mobile
+551,35–44,North Central,Student,Desktop
+552,25–34,South South,Student,Mobile
+553,18–24,Other,Seeking work,Mobile
+554,25–34,North Central,Student,Mobile
+555,35–44,South West,Employed,Mobile
+556,25–34,South West,Employed,Mobile
+557,25–34,South West,Employed,Desktop
+558,45+,South South,Employed,Mobile
+559,35–44,South West,Employed,Desktop
+560,18–24,South West,Employed,Mobile
+561,35–44,Other,Employed,Desktop
+562,25–34,South South,Student,Mobile
+563,35–44,Other,Employed,Mobile
+564,18–24,South West,Employed,Desktop
+565,18–24,South West,Student,Mobile
+566,18–24,South South,Employed,Mobile
+567,25–34,South West,Student,Mobile
+568,18–24,South South,Student,Mobile
+569,25–34,North Central,Student,Mobile
+570,35–44,South South,Employed,Mobile
+571,25–34,South West,Employed,Mobile
+572,18–24,Other,Student,Desktop
+573,25–34,Other,Seeking work,Tablet
+574,25–34,South South,Student,Mobile
+575,18–24,South West,Seeking work,Mobile
+576,18–24,South South,Student,Mobile
+577,18–24,South South,Student,Tablet
+578,25–34,South South,Employed,Mobile
+579,25–34,North Central,Student,Mobile
+580,18–24,North Central,,Mobile
+581,25–34,South South,Employed,Desktop
+582,18–24,South South,Employed,Mobile
+583,25–34,South South,Student,Mobile
+584,25–34,Other,Student,Mobile
+585,25–34,North Central,Employed,Mobile
+586,25–34,Other,Seeking work,Mobile
+587,25–34,South South,Employed,Desktop
+588,18–24,South West,Employed,Mobile
+589,18–24,South South,Employed,Desktop
+590,18–24,South South,Employed,Mobile
+591,25–34,South South,Student,Mobile
+592,25–34,South South,Employed,Mobile
+593,25–34,Other,Employed,Desktop
+594,18–24,South West,Student,Desktop
+595,18–24,South West,Employed,Mobile
+596,18–24,South West,Employed,Mobile
+597,18–24,North Central,Student,Desktop
+598,35–44,North Central,Employed,Mobile
+599,25–34,South West,Student,Mobile
+600,18–24,South West,Student,Mobile
+601,25–34,Other,Seeking work,Tablet
+602,18–24,South West,Seeking work,Desktop
+603,18–24,North Central,Seeking work,Mobile
+604,45+,South South,Student,Mobile
+605,18–24,South West,Student,Mobile
+606,18–24,Other,Student,Mobile
+607,35–44,South West,,Tablet
+608,18–24,South South,Student,Mobile
+609,18–24,South West,Employed,Mobile
+610,25–34,South West,Student,Mobile
+611,18–24,South West,Student,Mobile
+612,25–34,South South,Employed,Mobile
+613,25–34,South West,Student,Desktop
+614,25–34,South South,Seeking work,Desktop
+615,18–24,South West,Seeking work,Desktop
+616,35–44,Other,Student,Mobile
+617,25–34,South West,Employed,Mobile
+618,25–34,South South,Employed,Desktop
+619,25–34,North Central,Employed,Mobile
+620,18–24,North Central,Employed,Mobile
+621,35–44,Other,Seeking work,Desktop
+622,25–34,South South,Seeking work,Mobile
+623,18–24,Other,Student,Mobile
+624,18–24,South South,Employed,Desktop
+625,25–34,South West,Seeking work,Desktop
+626,35–44,North Central,Student,Desktop
+627,25–34,South South,Student,Desktop
+628,18–24,North Central,Employed,Desktop
+629,25–34,North Central,Student,Desktop
+630,25–34,South West,Employed,Desktop
+631,45+,North Central,Student,Mobile
+632,25–34,South West,Seeking work,Desktop
+633,35–44,Other,Student,Mobile
+634,18–24,South West,Employed,Desktop
+635,45+,South South,Student,Desktop
+636,35–44,South West,Seeking work,Mobile
+637,25–34,South West,Student,Desktop
+638,25–34,North Central,Seeking work,Mobile
+639,45+,South West,Student,Mobile
+640,18–24,North Central,Employed,Mobile
+641,25–34,South West,Student,Mobile
+642,25–34,North Central,Employed,Mobile
+643,35–44,South West,Student,Desktop
+644,45+,South West,Employed,Mobile
+645,35–44,South West,Student,Mobile
+646,25–34,Other,Student,Desktop
+647,18–24,South West,Employed,Mobile
+648,18–24,South West,Employed,Desktop
+649,25–34,Other,Student,Mobile
+650,25–34,South West,Employed,Desktop
+651,35–44,North Central,Employed,Desktop
+652,25–34,South West,Student,Desktop
+653,25–34,South West,Employed,Desktop
+654,35–44,South West,,Mobile
+655,18–24,Other,Student,Desktop
+656,18–24,North Central,Seeking work,Mobile
+657,25–34,South West,Student,Mobile
+658,35–44,North Central,Employed,Mobile
+659,25–34,Other,Student,Mobile
+660,18–24,North Central,Student,Mobile
+661,18–24,South South,Employed,Mobile
+662,18–24,Other,Seeking work,Mobile
+663,18–24,South West,Student,Mobile
+664,25–34,North Central,Employed,Mobile
+665,18–24,North Central,Employed,Mobile
+666,25–34,South West,Employed,Desktop
+667,25–34,North Central,Student,Mobile
+668,25–34,North Central,Student,Mobile
+669,18–24,Other,Seeking work,Mobile
+670,35–44,South West,Employed,Mobile
+671,25–34,South South,Student,Mobile
+672,25–34,South West,Student,Mobile
+673,35–44,South South,Student,Mobile
+674,18–24,South West,Student,Mobile
+675,25–34,South South,Student,Mobile
+676,25–34,South West,Student,Mobile
+677,18–24,South West,Student,Desktop
+678,45+,South West,,Mobile
+679,18–24,North Central,Student,Desktop
+680,18–24,South West,Employed,Mobile
+681,25–34,South South,Seeking work,Mobile
+682,25–34,South West,Student,Mobile
+683,18–24,South West,Student,Mobile
+684,25–34,Other,Seeking work,Mobile
+685,45+,South West,Seeking work,Mobile
+686,45+,South West,Employed,Mobile
+687,18–24,South South,Employed,Desktop
+688,18–24,South South,Employed,Mobile
+689,35–44,South South,Student,Tablet
+690,25–34,South South,Employed,Mobile
+691,25–34,North Central,Student,Desktop
+692,25–34,North Central,Employed,Desktop
+693,18–24,South West,Employed,Mobile
+694,25–34,Other,Seeking work,Desktop
+695,18–24,North Central,Employed,Desktop
+696,25–34,South West,Employed,Tablet
+697,25–34,South South,Seeking work,Mobile
+698,45+,South South,Employed,Desktop
+699,35–44,North Central,Employed,Tablet
+700,18–24,Other,Employed,Mobile
+701,45+,South West,Employed,Mobile
+702,18–24,South West,Student,Mobile
+703,35–44,South West,Employed,Desktop
+704,18–24,South West,Seeking work,Mobile
+705,45+,South West,Seeking work,Desktop
+706,35–44,North Central,Seeking work,Desktop
+707,25–34,South West,Student,Mobile
+708,18–24,South West,Student,Mobile
+709,35–44,South West,Student,Mobile
+710,45+,South West,Seeking work,Tablet
+711,35–44,North Central,Employed,Mobile
+712,35–44,North Central,Student,Desktop
+713,25–34,Other,Student,Mobile
+714,25–34,South West,Student,Mobile
+715,18–24,South West,Student,Tablet
+716,25–34,South South,Student,Mobile
+717,18–24,North Central,Student,Mobile
+718,18–24,South South,Student,Mobile
+719,25–34,North Central,Seeking work,Tablet
+720,18–24,South West,Student,Desktop
+721,18–24,South South,Student,Desktop
+722,25–34,South West,Employed,Mobile
+723,25–34,Other,Student,Desktop
+724,25–34,North Central,Student,Desktop
+725,35–44,South West,Employed,Mobile
+726,35–44,South South,Employed,Desktop
+727,18–24,South South,Student,Mobile
+728,35–44,South South,Employed,Mobile
+729,18–24,South West,Employed,Mobile
+730,18–24,South South,Student,Mobile
+731,18–24,North Central,Employed,Desktop
+732,25–34,South West,Student,Tablet
+733,25–34,South West,Employed,Tablet
+734,25–34,South South,Student,Mobile
+735,25–34,South South,Student,Mobile
+736,35–44,North Central,Employed,Mobile
+737,25–34,South West,Seeking work,Mobile
+738,35–44,South South,Student,Mobile
+739,35–44,South West,Employed,Mobile
+740,18–24,South West,Employed,Mobile
+741,35–44,South West,Student,Mobile
+742,18–24,South South,Employed,Desktop
+743,18–24,South West,Employed,Mobile
+744,25–34,Other,Employed,Mobile
+745,18–24,South South,Student,Mobile
+746,18–24,Other,Seeking work,Desktop
+747,35–44,South West,Employed,Mobile
+748,35–44,South South,Employed,Mobile
+749,18–24,South West,Employed,Mobile
+750,18–24,South West,Student,Desktop
+751,25–34,Other,Student,Mobile
+752,45+,South South,Employed,Desktop
+753,18–24,South West,,Mobile
+754,18–24,Other,Employed,Mobile
+755,18–24,North Central,Seeking work,Desktop
+756,25–34,North Central,Seeking work,Desktop
+757,35–44,South West,Seeking work,Mobile
+758,25–34,South South,Employed,Mobile
+759,25–34,North Central,Student,Desktop
+760,18–24,Other,Student,Desktop
+761,35–44,South South,Employed,Desktop
+762,45+,North Central,Employed,Mobile
+763,25–34,Other,Employed,Desktop
+764,18–24,South West,Employed,Tablet
+765,18–24,South South,Employed,Mobile
+766,25–34,Other,Employed,Mobile
+767,25–34,South South,Employed,Mobile
+768,35–44,South West,Student,Desktop
+769,25–34,South South,Seeking work,Mobile
+770,35–44,South West,Employed,Mobile
+771,35–44,Other,Employed,Desktop
+772,25–34,North Central,Employed,Desktop
+773,45+,South South,Seeking work,Desktop
+774,25–34,Other,Student,Desktop
+775,18–24,Other,Seeking work,Mobile
+776,25–34,South West,Student,Mobile
+777,18–24,South West,Employed,Mobile
+778,18–24,South South,Seeking work,Desktop
+779,35–44,South West,Student,Mobile
+780,25–34,South West,Employed,Desktop
+781,18–24,South South,Student,Mobile
+782,18–24,Other,Employed,Mobile
+783,18–24,Other,Seeking work,Desktop
+784,25–34,North Central,Seeking work,Mobile
+785,25–34,Other,Student,Desktop
+786,35–44,South West,Student,Mobile
+787,45+,North Central,Student,Mobile
+788,25–34,North Central,Student,Mobile
+789,25–34,South South,Student,Mobile
+790,18–24,South South,Employed,Mobile
+791,18–24,South South,,Mobile
+792,25–34,South West,Seeking work,Mobile
+793,35–44,South West,Student,Mobile
+794,25–34,South West,Seeking work,Mobile
+795,18–24,Other,Student,Desktop
+796,18–24,North Central,Employed,Desktop
+797,25–34,Other,Employed,Desktop
+798,25–34,South West,Seeking work,Desktop
+799,45+,South West,Seeking work,Mobile
+800,18–24,South West,Employed,Mobile
+801,25–34,North Central,Employed,Mobile
+802,25–34,South West,Student,Desktop
+803,25–34,South South,Seeking work,Tablet
+804,18–24,South West,Student,Mobile
+805,25–34,South West,Employed,Mobile
+806,25–34,South West,Seeking work,Mobile
+807,25–34,South West,Student,Mobile
+808,25–34,South South,Seeking work,Mobile
+809,25–34,North Central,Employed,Mobile
+810,18–24,South South,Employed,Mobile
+811,35–44,South West,Employed,Desktop
+812,25–34,South West,Employed,Mobile
+813,35–44,North Central,Employed,Mobile
+814,35–44,North Central,Employed,Mobile
+815,25–34,South South,Employed,Mobile
+816,25–34,South West,Seeking work,Mobile
+817,35–44,South West,Employed,Desktop
+818,45+,South West,Employed,Desktop
+819,35–44,South South,Student,Tablet
+820,25–34,South West,Student,Mobile
+821,25–34,South West,Employed,Mobile
+822,18–24,North Central,Student,Mobile
+823,18–24,South South,Employed,Mobile
+824,35–44,Other,,Mobile
+825,45+,South South,Student,Mobile
+826,25–34,South South,Employed,Mobile
+827,18–24,South West,Employed,Desktop
+828,18–24,South West,Student,Desktop
+829,45+,South West,Seeking work,Tablet
+830,18–24,South South,Student,Mobile
+831,25–34,South West,Employed,Desktop
+832,18–24,South West,Employed,Desktop
+833,35–44,North Central,Employed,Tablet
+834,25–34,South West,Employed,Tablet
+835,18–24,South South,Employed,Mobile
+836,35–44,South South,Seeking work,Mobile
+837,25–34,South West,Employed,Desktop
+838,35–44,South West,Employed,Mobile
+839,25–34,South West,Seeking work,Mobile
+840,35–44,South West,Employed,Mobile
+841,25–34,South West,Seeking work,Mobile
+842,18–24,South West,Employed,Mobile
+843,45+,North Central,Seeking work,Desktop
+844,25–34,Other,Employed,Desktop
+845,25–34,North Central,Student,Mobile
+846,18–24,North Central,Seeking work,Mobile
+847,35–44,South South,Student,Mobile
+848,18–24,South West,Student,Desktop
+849,25–34,South West,Employed,Mobile
+850,35–44,South West,Seeking work,Mobile
+851,25–34,South West,Employed,Desktop
+852,18–24,North Central,Student,Desktop
+853,25–34,Other,Employed,Desktop
+854,25–34,Other,Employed,Desktop
+855,18–24,South West,Student,Mobile
+856,25–34,South South,Employed,Desktop
+857,25–34,South West,Employed,Desktop
+858,25–34,South South,Student,Mobile
+859,25–34,North Central,Student,Mobile
+860,18–24,South West,Student,Desktop
+861,25–34,Other,Seeking work,Mobile
+862,35–44,South South,Employed,Desktop
+863,18–24,South West,Employed,Mobile
+864,18–24,South West,Student,Desktop
+865,18–24,Other,Employed,Desktop
+866,18–24,Other,Student,Mobile
+867,25–34,South West,Student,Mobile
+868,18–24,North Central,Employed,Mobile
+869,18–24,South West,Seeking work,Mobile
+870,18–24,Other,Employed,Mobile
+871,25–34,South West,,Mobile
+872,45+,South West,Employed,Mobile
+873,35–44,North Central,Student,Mobile
+874,25–34,Other,Employed,Desktop
+875,25–34,South West,Seeking work,Mobile
+876,25–34,South West,Employed,Mobile
+877,45+,South South,Employed,Mobile
+878,45+,North Central,Student,Tablet
+879,35–44,Other,Seeking work,Mobile
+880,35–44,South West,Student,Mobile
+881,35–44,Other,Employed,Mobile
+882,25–34,South South,Employed,Mobile
+883,18–24,South South,Student,Mobile
+884,25–34,South West,Student,Mobile
+885,25–34,South West,Student,Mobile
+886,25–34,Other,Employed,Desktop
+887,25–34,South West,Student,Mobile
+888,25–34,South South,Employed,Desktop
+889,25–34,North Central,Student,Tablet
+890,35–44,South South,Student,Desktop
+891,18–24,North Central,Employed,Mobile
+892,18–24,North Central,Student,Mobile
+893,25–34,South South,,Tablet
+894,25–34,Other,Employed,Mobile
+895,25–34,South South,Student,Mobile
+896,25–34,South West,Student,Desktop
+897,45+,North Central,Employed,Desktop
+898,35–44,South South,Employed,Mobile
+899,25–34,North Central,Employed,Desktop
+900,25–34,North Central,Employed,Mobile
+901,25–34,Other,Student,Desktop
+902,45+,South South,Seeking work,Desktop
+903,18–24,South West,Employed,Desktop
+904,18–24,South West,Student,Mobile
+905,25–34,Other,Student,Mobile
+906,25–34,South West,Seeking work,Mobile
+907,35–44,Other,Student,Desktop
+908,35–44,South West,Student,Desktop
+909,45+,South West,Seeking work,Desktop
+910,45+,South South,Employed,Tablet
+911,25–34,North Central,Employed,Desktop
+912,25–34,South South,Employed,Mobile
+913,18–24,South South,Seeking work,Tablet
+914,18–24,South South,Employed,Mobile
+915,25–34,South West,Seeking work,Mobile
+916,18–24,South West,Student,Mobile
+917,45+,Other,Student,Mobile
+918,35–44,South South,Student,Desktop
+919,18–24,North Central,Seeking work,Mobile
+920,45+,Other,Employed,Desktop
+921,35–44,South West,Student,Mobile
+922,25–34,North Central,Employed,Desktop
+923,35–44,South West,Employed,Mobile
+924,18–24,South West,Seeking work,Mobile
+925,18–24,South West,Seeking work,Desktop
+926,25–34,South West,Student,Desktop
+927,35–44,South West,Seeking work,Mobile
+928,18–24,South West,Student,Mobile
+929,25–34,South West,Employed,Mobile
+930,35–44,North Central,Employed,Desktop
+931,18–24,South West,Seeking work,Mobile
+932,18–24,South South,Employed,Mobile
+933,18–24,North Central,Student,Mobile
+934,45+,North Central,Student,Desktop
+935,25–34,South West,Student,Mobile
+936,18–24,North Central,Employed,Mobile
+937,45+,South West,Employed,Mobile
+938,45+,Other,Student,Mobile
+939,25–34,South South,Employed,Mobile
+940,25–34,Other,Seeking work,Mobile
+941,18–24,South West,,Mobile
+942,18–24,North Central,Employed,Mobile
+943,18–24,South West,Student,Desktop
+944,35–44,South West,Student,Mobile
+945,35–44,South South,Student,Tablet
+946,35–44,South West,Employed,Desktop
+947,18–24,South West,Employed,Desktop
+948,25–34,Other,Employed,Mobile
+949,25–34,North Central,Employed,Mobile
+950,35–44,North Central,Employed,Mobile
+951,25–34,South South,Student,Mobile
+952,18–24,North Central,Student,Mobile
+953,25–34,South South,Seeking work,Mobile
+954,25–34,North Central,Student,Mobile
+955,18–24,South South,,Mobile
+956,35–44,South South,Seeking work,Mobile
+957,25–34,South West,Employed,Mobile
+958,35–44,Other,Student,Desktop
+959,25–34,South West,Seeking work,Mobile
+960,25–34,South South,Seeking work,Mobile
+961,35–44,North Central,Student,Mobile
+962,18–24,South South,Student,Mobile
+963,35–44,South West,Seeking work,Mobile
+964,45+,South West,Seeking work,Desktop
+965,35–44,South West,Employed,Mobile
+966,18–24,South West,Employed,Mobile
+967,45+,South West,,Desktop
+968,45+,South South,Employed,Mobile
+969,35–44,Other,Seeking work,Mobile
+970,25–34,Other,Employed,Desktop
+971,18–24,South South,Employed,Mobile
+972,18–24,North Central,Student,Mobile
+973,18–24,South South,Employed,Mobile
+974,35–44,South West,Employed,Mobile
+975,25–34,South South,Employed,Mobile
+976,35–44,South South,Employed,Mobile
+977,25–34,North Central,Seeking work,Desktop
+978,18–24,South West,Student,Mobile
+979,35–44,South South,Employed,Desktop
+980,18–24,South South,Student,Desktop
+981,35–44,South West,Employed,Desktop
+982,25–34,South South,Employed,Mobile
+983,18–24,North Central,Employed,Desktop
+984,25–34,Other,Student,Mobile
+985,18–24,North Central,Seeking work,Desktop
+986,35–44,South West,Employed,Mobile
+987,35–44,South South,Employed,Mobile
+988,18–24,South West,Student,Mobile
+989,25–34,South West,Student,Desktop
+990,18–24,South West,Employed,Mobile
+991,18–24,South South,Student,Desktop
+992,18–24,Other,Employed,Desktop
+993,25–34,Other,Student,Mobile
+994,18–24,South West,Employed,Mobile
+995,25–34,South West,Seeking work,Tablet
+996,25–34,North Central,Seeking work,Desktop
+997,18–24,South South,Employed,Mobile
+998,25–34,South South,Employed,Mobile
+999,45+,South South,Student,Mobile
+1000,45+,South West,Seeking work,Mobile
+1001,18–24,North Central,Employed,Mobile
+1002,35–44,Other,Student,Mobile
+1003,25–34,South South,Employed,Desktop
+1004,18–24,Other,Seeking work,Desktop
+1005,18–24,North Central,Employed,Mobile
+1006,18–24,North Central,Employed,Mobile
+1007,18–24,South West,Seeking work,Mobile
+1008,25–34,North Central,Student,Mobile
+1009,25–34,South West,Employed,Desktop
+1010,35–44,South South,Employed,Mobile
+1011,18–24,South South,Seeking work,Mobile
+1012,35–44,South South,Employed,Mobile
+1013,45+,South West,Seeking work,Mobile
+1014,25–34,Other,Student,Mobile
+1015,25–34,South West,Student,Desktop
+1016,35–44,North Central,Employed,Mobile
+1017,18–24,South South,Student,Mobile
+1018,35–44,South South,Student,Tablet
+1019,35–44,Other,Employed,Mobile
+1020,18–24,South South,Employed,Mobile
+1021,18–24,South South,Student,Mobile
+1022,35–44,South South,Student,Desktop
+1023,18–24,South South,Employed,Mobile
+1024,25–34,Other,Employed,Mobile
+1025,25–34,South West,Student,Mobile
+1026,25–34,North Central,Employed,Desktop
+1027,25–34,North Central,Employed,Mobile
+1028,18–24,North Central,,Desktop
+1029,25–34,South South,Employed,Desktop
+1030,18–24,South West,Student,Mobile
+1031,25–34,South West,Employed,Mobile
+1032,35–44,South West,Seeking work,Desktop
+1033,45+,South South,Student,Mobile
+1034,25–34,South West,Employed,Desktop
+1035,25–34,South South,Employed,Mobile
+1036,18–24,South South,Student,Mobile
+1037,18–24,North Central,Student,Mobile
+1038,25–34,South South,Employed,Mobile
+1039,25–34,North Central,Student,Desktop
+1040,25–34,South South,Employed,Desktop
+1041,25–34,Other,Employed,Desktop
+1042,45+,South West,Student,Mobile
+1043,25–34,South South,Employed,Tablet
+1044,35–44,Other,Employed,Mobile
+1045,35–44,South South,Seeking work,Tablet
+1046,18–24,South West,Student,Mobile
+1047,18–24,South West,Student,Desktop
+1048,25–34,North Central,Employed,Mobile
+1049,18–24,South West,Employed,Mobile
+1050,25–34,North Central,Seeking work,Desktop
+1051,18–24,Other,Seeking work,Mobile
+1052,25–34,North Central,Seeking work,Mobile
+1053,25–34,South West,Employed,Mobile
+1054,25–34,South West,Employed,Desktop
+1055,35–44,Other,Seeking work,Desktop
+1056,25–34,South West,Seeking work,Mobile
+1057,25–34,South South,Employed,Mobile
+1058,35–44,South South,Seeking work,Mobile
+1059,25–34,North Central,Employed,Desktop
+1060,25–34,Other,Employed,Mobile
+1061,35–44,South South,Student,Desktop
+1062,18–24,North Central,Employed,Mobile
+1063,25–34,South West,Seeking work,Mobile
+1064,18–24,North Central,Student,Desktop
+1065,35–44,South West,Student,Desktop
+1066,35–44,South West,Student,Mobile
+1067,25–34,North Central,Student,Mobile
+1068,18–24,South West,,Mobile
+1069,35–44,South West,Student,Mobile
+1070,25–34,North Central,Seeking work,Mobile
+1071,25–34,South South,Employed,Mobile
+1072,25–34,South South,Seeking work,Desktop
+1073,18–24,South West,Employed,Mobile
+1074,25–34,South South,Employed,Mobile
+1075,25–34,South West,Employed,Mobile
+1076,18–24,South South,Employed,Tablet
+1077,18–24,South West,Student,Mobile
+1078,18–24,Other,Student,Mobile
+1079,18–24,North Central,Student,Mobile
+1080,35–44,Other,Seeking work,Mobile
+1081,18–24,Other,Employed,Mobile
+1082,35–44,North Central,Employed,Desktop
+1083,18–24,South West,Employed,Mobile
+1084,18–24,South West,Student,Desktop
+1085,18–24,South South,Student,Mobile
+1086,45+,South South,Employed,Mobile
+1087,35–44,South West,Employed,Mobile
+1088,35–44,South West,Employed,Mobile
+1089,25–34,South West,Employed,Mobile
+1090,25–34,Other,Employed,Mobile
+1091,25–34,South South,Student,Desktop
+1092,25–34,North Central,Employed,Desktop
+1093,35–44,South South,Employed,Mobile
+1094,18–24,South South,Employed,Desktop
+1095,18–24,South West,Employed,Desktop
+1096,18–24,South South,Student,Desktop
+1097,25–34,South West,Employed,Mobile
+1098,25–34,South South,Employed,Mobile
+1099,25–34,South West,Employed,Mobile
+1100,25–34,North Central,Employed,Mobile
+1101,18–24,South West,Seeking work,Desktop
+1102,25–34,Other,Employed,Mobile
+1103,18–24,South South,Student,Mobile
+1104,25–34,Other,Employed,Desktop
+1105,18–24,South West,Employed,Mobile
+1106,18–24,North Central,Employed,Mobile
+1107,35–44,South West,Employed,Mobile
+1108,25–34,South South,Employed,Mobile
+1109,25–34,South South,Seeking work,Mobile
+1110,18–24,South South,Employed,Mobile
+1111,35–44,North Central,Seeking work,Mobile
+1112,25–34,South West,Student,Mobile
+1113,18–24,South South,Employed,Mobile
+1114,18–24,South West,Student,Desktop
+1115,18–24,South West,Student,Mobile
+1116,25–34,South South,Student,Mobile
+1117,35–44,South South,Employed,Desktop
+1118,18–24,North Central,Seeking work,Mobile
+1119,25–34,Other,Student,Desktop
+1120,18–24,Other,Student,Mobile
+1121,45+,South South,Employed,Mobile
+1122,18–24,North Central,Seeking work,Desktop
+1123,25–34,South South,Employed,Desktop
+1124,18–24,South West,Student,Mobile
+1125,25–34,South South,Seeking work,Mobile
+1126,18–24,South West,Student,Tablet
+1127,18–24,Other,Employed,Mobile
+1128,25–34,North Central,Student,Mobile
+1129,45+,South West,Employed,Mobile
+1130,18–24,South West,Employed,Desktop
+1131,25–34,South West,Student,Mobile
+1132,35–44,South West,Employed,Mobile
+1133,25–34,South West,Student,Mobile
+1134,25–34,South West,Seeking work,Mobile
+1135,35–44,South South,Seeking work,Mobile
+1136,25–34,Other,Student,Mobile
+1137,18–24,South South,Seeking work,Mobile
+1138,25–34,South West,Employed,Desktop
+1139,25–34,North Central,Student,Desktop
+1140,45+,South South,Student,Mobile
+1141,25–34,Other,Student,Desktop
+1142,25–34,South West,Seeking work,Desktop
+1143,25–34,North Central,Student,Mobile
+1144,18–24,North Central,Employed,Mobile
+1145,25–34,North Central,Student,Tablet
+1146,25–34,North Central,Student,Mobile
+1147,35–44,North Central,Employed,Mobile
+1148,35–44,Other,,Mobile
+1149,45+,South West,Employed,Desktop
+1150,25–34,South South,Student,Mobile
+1151,45+,South West,Employed,Mobile
+1152,35–44,Other,Employed,Mobile
+1153,18–24,North Central,Student,Mobile
+1154,35–44,South West,Student,Mobile
+1155,25–34,South South,Student,Mobile
+1156,18–24,South South,Employed,Mobile
+1157,18–24,South West,Employed,Mobile
+1158,25–34,Other,Student,Mobile
+1159,18–24,South West,Employed,Desktop
+1160,25–34,North Central,Student,Mobile
+1161,25–34,Other,Student,Desktop
+1162,25–34,Other,Student,Mobile
+1163,45+,South West,Student,Mobile
+1164,18–24,South West,Student,Mobile
+1165,18–24,South South,Seeking work,Mobile
+1166,18–24,South West,Seeking work,Desktop
+1167,25–34,Other,,Mobile
+1168,18–24,South West,Employed,Mobile
+1169,25–34,South West,Seeking work,Mobile
+1170,35–44,North Central,Student,Mobile
+1171,25–34,North Central,Employed,Mobile
+1172,25–34,South West,Student,Desktop
+1173,18–24,Other,Employed,Desktop
+1174,18–24,Other,Student,Mobile
+1175,35–44,Other,Student,Desktop
+1176,25–34,South West,Employed,Desktop
+1177,35–44,North Central,Student,Mobile
+1178,35–44,Other,Seeking work,Mobile
+1179,25–34,Other,Seeking work,Tablet
+1180,25–34,North Central,Employed,Mobile
+1181,25–34,Other,Employed,Mobile
+1182,25–34,South West,Seeking work,Mobile
+1183,18–24,South West,Seeking work,Desktop
+1184,18–24,South South,Employed,Mobile
+1185,18–24,South West,Employed,Tablet
+1186,35–44,South South,Student,Tablet
+1187,25–34,North Central,Employed,Mobile
+1188,25–34,South West,Seeking work,Mobile
+1189,25–34,South South,Seeking work,Mobile
+1190,18–24,South West,Student,Mobile
+1191,25–34,South South,Student,Desktop
+1192,25–34,South South,Student,Mobile
+1193,35–44,South West,Seeking work,Mobile
+1194,35–44,South South,Employed,Desktop
+1195,25–34,Other,Employed,Mobile
+1196,35–44,South South,Employed,Mobile
+1197,25–34,North Central,Seeking work,Desktop
+1198,25–34,South South,Employed,Mobile
+1199,25–34,Other,Seeking work,Mobile
+1200,25–34,South West,Employed,Mobile
+1201,25–34,Other,Seeking work,Tablet
+1202,25–34,North Central,Seeking work,Mobile
+1203,18–24,South South,Employed,Desktop
+1204,35–44,South South,Seeking work,Mobile
+1205,45+,Other,Student,Desktop
+1206,18–24,North Central,Employed,Tablet
+1207,25–34,South West,Employed,Desktop
+1208,18–24,Other,Employed,Mobile
+1209,25–34,Other,Employed,Mobile
+1210,35–44,South West,Employed,Mobile
+1211,25–34,South South,Student,Desktop
+1212,18–24,South South,,Mobile
+1213,45+,South West,Student,Mobile
+1214,18–24,South South,Student,Mobile
+1215,25–34,South West,Employed,Tablet
+1216,18–24,North Central,Employed,Mobile
+1217,25–34,South South,Employed,Desktop
+1218,25–34,South South,Employed,Mobile
+1219,25–34,South West,Employed,Desktop
+1220,35–44,North Central,Employed,Mobile
+1221,25–34,South West,Employed,Mobile
+1222,35–44,South West,Employed,Desktop
+1223,18–24,South South,Seeking work,Mobile
+1224,18–24,South West,Employed,Desktop
+1225,35–44,South West,Student,Mobile
+1226,18–24,South West,Student,Mobile
+1227,35–44,North Central,Seeking work,Desktop
+1228,25–34,North Central,Seeking work,Mobile
+1229,25–34,South West,Seeking work,Desktop
+1230,18–24,South West,Employed,Desktop
+1231,18–24,South West,Student,Mobile
+1232,25–34,South South,Student,Mobile
+1233,25–34,South West,Student,Desktop
+1234,25–34,South South,Student,Desktop
+1235,25–34,South South,Employed,Mobile
+1236,18–24,South West,Employed,Mobile
+1237,45+,South West,Employed,Desktop
+1238,25–34,North Central,Employed,Mobile
+1239,35–44,South South,Employed,Mobile
+1240,25–34,North Central,Employed,Desktop
+1241,18–24,Other,Seeking work,Mobile
+1242,25–34,North Central,Employed,Mobile
+1243,18–24,South West,Employed,Mobile
+1244,25–34,South South,Student,Desktop
+1245,25–34,South South,Employed,Mobile
+1246,18–24,North Central,Employed,Mobile
+1247,35–44,South South,Student,Tablet
+1248,18–24,South West,Employed,Mobile
+1249,25–34,South West,Seeking work,Desktop
+1250,35–44,South South,Student,Desktop
+1251,18–24,South South,Student,Mobile
+1252,35–44,North Central,Employed,Mobile
+1253,45+,North Central,Employed,Mobile
+1254,25–34,South South,Seeking work,Desktop
+1255,25–34,South West,Employed,Mobile
+1256,25–34,Other,Seeking work,Mobile
+1257,25–34,South West,Employed,Mobile
+1258,25–34,Other,Employed,Mobile
+1259,35–44,South West,Student,Desktop
+1260,45+,South West,Seeking work,Mobile
+1261,35–44,Other,Employed,Mobile
+1262,45+,South South,Student,Mobile
+1263,18–24,South South,Employed,Mobile
+1264,18–24,South South,Student,Mobile
+1265,18–24,South South,Student,Desktop
+1266,25–34,South West,Employed,Mobile
+1267,25–34,North Central,Seeking work,Desktop
+1268,25–34,South West,Employed,Mobile
+1269,25–34,South South,Seeking work,Mobile
+1270,18–24,South West,Employed,Mobile
+1271,18–24,South South,Employed,Mobile
+1272,18–24,South West,Employed,Mobile
+1273,35–44,South West,Student,Desktop
+1274,25–34,South South,Employed,Desktop
+1275,45+,North Central,Student,Mobile
+1276,25–34,South South,Student,Mobile
+1277,18–24,Other,Seeking work,Mobile
+1278,45+,South West,Employed,Mobile
+1279,25–34,South South,Employed,Mobile
+1280,18–24,South West,Student,Mobile
+1281,18–24,North Central,Employed,Mobile
+1282,25–34,North Central,Seeking work,Mobile
+1283,35–44,Other,Employed,Mobile
+1284,45+,South West,Employed,Mobile
+1285,25–34,South South,Employed,Mobile
+1286,25–34,South West,Employed,Mobile
+1287,35–44,South West,Student,Mobile
+1288,25–34,South West,Student,Desktop
+1289,35–44,South South,Student,Mobile
+1290,18–24,South West,Seeking work,Mobile
+1291,18–24,Other,Employed,Mobile
+1292,18–24,North Central,Seeking work,Mobile
+1293,18–24,South West,Employed,Desktop
+1294,45+,North Central,Employed,Mobile
+1295,18–24,North Central,Seeking work,Desktop
+1296,18–24,South South,Seeking work,Desktop
+1297,25–34,Other,Employed,Tablet
+1298,25–34,South West,Seeking work,Desktop
+1299,45+,Other,Employed,Mobile
+1300,35–44,South South,Employed,Desktop
+1301,18–24,South West,Employed,Desktop
+1302,18–24,North Central,Employed,Desktop
+1303,45+,South West,Employed,Mobile
+1304,25–34,North Central,Student,Desktop
+1305,25–34,South West,Seeking work,Mobile
+1306,18–24,Other,Student,Mobile
+1307,25–34,North Central,Seeking work,Desktop
+1308,25–34,South South,Student,Mobile
+1309,25–34,South West,Seeking work,Mobile
+1310,18–24,South West,Seeking work,Mobile
+1311,25–34,South South,Student,Desktop
+1312,35–44,South West,Student,Mobile
+1313,18–24,North Central,Student,Desktop
+1314,45+,South South,Student,Tablet
+1315,25–34,North Central,Student,Mobile
+1316,25–34,South West,Employed,Mobile
+1317,25–34,South West,Seeking work,Mobile
+1318,18–24,South South,Employed,Desktop
+1319,18–24,South South,Student,Mobile
+1320,18–24,South West,Employed,Desktop
+1321,25–34,South West,Employed,Desktop
+1322,35–44,South West,Employed,Mobile
+1323,18–24,Other,Employed,Mobile
+1324,18–24,South West,Seeking work,Mobile
+1325,35–44,South West,Seeking work,Desktop
+1326,45+,South West,Student,Mobile
+1327,25–34,South West,,Mobile
+1328,18–24,South West,Seeking work,Mobile
+1329,25–34,South West,Student,Mobile
+1330,18–24,South South,Student,Mobile
+1331,18–24,North Central,Employed,Desktop
+1332,35–44,South West,Seeking work,Mobile
+1333,45+,South West,Student,Mobile
+1334,35–44,Other,Student,Desktop
+1335,25–34,South West,Student,Mobile
+1336,25–34,South South,Employed,Mobile
+1337,25–34,South West,Employed,Tablet
+1338,18–24,South South,Employed,Mobile
+1339,45+,North Central,Student,Mobile
+1340,25–34,South South,Seeking work,Mobile
+1341,25–34,North Central,Seeking work,Mobile
+1342,25–34,South South,Student,Desktop
+1343,35–44,South South,Seeking work,Mobile
+1344,18–24,North Central,Employed,Mobile
+1345,18–24,South West,Student,Mobile
+1346,25–34,South South,Seeking work,Mobile
+1347,18–24,South West,Student,Mobile
+1348,25–34,Other,Student,Mobile
+1349,25–34,South West,Employed,Mobile
+1350,35–44,South West,Employed,Desktop
+1351,18–24,South South,Employed,Mobile
+1352,18–24,South South,Employed,Mobile
+1353,35–44,South South,Employed,Mobile
+1354,25–34,North Central,Student,Mobile
+1355,18–24,South West,Student,Mobile
+1356,18–24,South West,Student,Desktop
+1357,25–34,North Central,Employed,Tablet
+1358,25–34,South West,Seeking work,Mobile
+1359,18–24,South West,Employed,Mobile
+1360,25–34,South South,Student,Desktop
+1361,25–34,Other,Employed,Mobile
+1362,18–24,South West,Employed,Mobile
+1363,25–34,South West,Student,Desktop
+1364,25–34,South South,Employed,Mobile
+1365,35–44,South South,Seeking work,Desktop
+1366,18–24,South South,Student,Mobile
+1367,25–34,South West,Seeking work,Desktop
+1368,25–34,South West,Employed,Mobile
+1369,18–24,South West,Student,Desktop
+1370,25–34,South West,Seeking work,Mobile
+1371,25–34,South South,Student,Mobile
+1372,25–34,South West,Employed,Mobile
+1373,18–24,North Central,Student,Mobile
+1374,35–44,Other,Employed,Desktop
+1375,25–34,North Central,Employed,Mobile
+1376,18–24,South West,Employed,Mobile
+1377,18–24,South South,Employed,Desktop
+1378,35–44,Other,Employed,Desktop
+1379,18–24,South West,Student,Mobile
+1380,25–34,North Central,Seeking work,Desktop
+1381,35–44,South West,Student,Mobile
+1382,25–34,North Central,Employed,Mobile
+1383,25–34,North Central,Employed,Mobile
+1384,25–34,South West,Seeking work,Mobile
+1385,18–24,South South,Seeking work,Mobile
+1386,18–24,South West,Employed,Mobile
+1387,35–44,South West,Seeking work,Desktop
+1388,25–34,South South,Employed,Mobile
+1389,25–34,Other,,Tablet
+1390,25–34,North Central,Employed,Desktop
+1391,45+,South West,Employed,Mobile
+1392,25–34,South South,Employed,Mobile
+1393,18–24,South West,Student,Mobile
+1394,25–34,South West,Employed,Mobile
+1395,25–34,South South,Employed,Mobile
+1396,35–44,South West,Seeking work,Desktop
+1397,35–44,South West,Student,Mobile
+1398,25–34,South West,Employed,Mobile
+1399,18–24,South South,Employed,Mobile
+1400,35–44,South South,Employed,Desktop
+1401,35–44,South West,Employed,Mobile
+1402,18–24,North Central,Student,Mobile
+1403,18–24,South West,Seeking work,Mobile
+1404,25–34,South South,Student,Mobile
+1405,18–24,South West,Seeking work,Mobile
+1406,18–24,North Central,Student,Desktop
+1407,35–44,South South,Employed,Mobile
+1408,25–34,South West,Employed,Desktop
+1409,25–34,South South,Student,Desktop
+1410,45+,North Central,Seeking work,Mobile
+1411,25–34,South West,,Desktop
+1412,25–34,South West,Employed,Mobile
+1413,35–44,South West,Employed,Mobile
+1414,35–44,South West,Seeking work,Mobile
+1415,25–34,South West,Student,Mobile
+1416,25–34,South West,Employed,Mobile
+1417,45+,South South,Seeking work,Mobile
+1418,45+,South West,Student,Mobile
+1419,35–44,North Central,Student,Desktop
+1420,25–34,South West,Employed,Mobile
+1421,25–34,South South,Student,Mobile
+1422,25–34,South South,Employed,Mobile
+1423,18–24,North Central,Seeking work,Mobile
+1424,35–44,South West,Student,Mobile
+1425,35–44,South South,Student,Desktop
+1426,35–44,South South,Student,Mobile
+1427,18–24,Other,Employed,Mobile
+1428,18–24,South West,Student,Mobile
+1429,18–24,South South,Student,Mobile
+1430,25–34,South West,Student,Desktop
+1431,18–24,Other,Employed,Mobile
+1432,45+,South West,Student,Mobile
+1433,25–34,North Central,Employed,Mobile
+1434,25–34,Other,Employed,Mobile
+1435,18–24,Other,Employed,Mobile
+1436,45+,South South,Seeking work,Desktop
+1437,35–44,South West,Employed,Mobile
+1438,25–34,North Central,Seeking work,Mobile
+1439,25–34,Other,Seeking work,Tablet
+1440,25–34,South West,Employed,Tablet
+1441,25–34,South South,,Mobile
+1442,18–24,Other,Seeking work,Desktop
+1443,18–24,South South,Employed,Desktop
+1444,35–44,North Central,Employed,Mobile
+1445,25–34,Other,Student,Mobile
+1446,18–24,South West,Student,Mobile
+1447,25–34,North Central,Student,Mobile
+1448,35–44,North Central,Seeking work,Desktop
+1449,25–34,Other,Seeking work,Mobile
+1450,25–34,South West,Employed,Desktop
+1451,25–34,South West,Student,Desktop
+1452,18–24,North Central,Employed,Mobile
+1453,25–34,South West,Student,Mobile
+1454,25–34,South South,Employed,Mobile
+1455,35–44,North Central,Employed,Mobile
+1456,18–24,Other,Employed,Mobile
+1457,45+,South South,Seeking work,Desktop
+1458,25–34,South West,Employed,Mobile
+1459,18–24,South West,Student,Mobile
+1460,18–24,South West,Student,Mobile
+1461,18–24,South South,Student,Mobile
+1462,18–24,South West,Student,Mobile
+1463,18–24,North Central,Seeking work,Desktop
+1464,18–24,South West,Student,Mobile
+1465,25–34,Other,Employed,Desktop
+1466,18–24,South South,Employed,Mobile
+1467,25–34,Other,Student,Mobile
+1468,18–24,South South,Student,Desktop
+1469,25–34,South West,Employed,Desktop
+1470,18–24,North Central,Student,Mobile
+1471,18–24,North Central,Seeking work,Mobile
+1472,25–34,South West,Student,Mobile
+1473,25–34,South South,Student,Mobile
+1474,18–24,North Central,Student,Mobile
+1475,35–44,South South,,Mobile
+1476,18–24,South West,Seeking work,Mobile
+1477,18–24,Other,Employed,Tablet
+1478,25–34,Other,Seeking work,Mobile
+1479,25–34,South West,Student,Mobile
+1480,25–34,South West,Student,Mobile
+1481,35–44,South South,Seeking work,Mobile
+1482,25–34,South West,Employed,Mobile
+1483,45+,South West,Seeking work,Mobile
+1484,18–24,South West,Employed,Desktop
+1485,18–24,South West,Employed,Mobile
+1486,25–34,South South,Employed,Mobile
+1487,25–34,South West,Employed,Desktop
+1488,25–34,South West,Student,Desktop
+1489,35–44,North Central,Seeking work,Desktop
+1490,18–24,South South,Employed,Mobile
+1491,25–34,South South,Student,Mobile
+1492,25–34,South West,Employed,Mobile
+1493,25–34,South South,Employed,Mobile
+1494,35–44,South South,Employed,Mobile
+1495,18–24,South West,Employed,Mobile
+1496,18–24,South West,Employed,Desktop
+1497,18–24,South West,Seeking work,Mobile
+1498,25–34,South West,Employed,Desktop
+1499,35–44,South West,Student,Desktop
+1500,35–44,South West,Seeking work,Mobile
+1501,35–44,North Central,Student,Desktop
+1502,18–24,North Central,Student,Desktop
+1503,25–34,South West,Student,Mobile
+1504,18–24,Other,Employed,Mobile
+1505,18–24,South West,Employed,Mobile
+1506,35–44,South South,,Mobile
+1507,25–34,Other,Student,Mobile
+1508,35–44,South West,Seeking work,Mobile
+1509,25–34,North Central,Student,Desktop
+1510,18–24,South West,Seeking work,Mobile
+1511,45+,North Central,Seeking work,Desktop
+1512,18–24,Other,,Mobile
+1513,18–24,North Central,Seeking work,Mobile
+1514,25–34,South South,Seeking work,Mobile
+1515,25–34,South West,Employed,Mobile
+1516,25–34,North Central,Student,Mobile
+1517,18–24,South South,Student,Desktop
+1518,25–34,South South,Employed,Desktop
+1519,18–24,Other,Student,Mobile
+1520,25–34,South South,Employed,Desktop
+1521,18–24,South South,Seeking work,Mobile
+1522,25–34,South West,Student,Mobile
+1523,25–34,South South,Student,Mobile
+1524,25–34,South West,Student,Mobile
+1525,18–24,North Central,Employed,Mobile
+1526,25–34,North Central,Employed,Mobile
+1527,18–24,South West,Employed,Mobile
+1528,18–24,Other,Employed,Mobile
+1529,25–34,Other,Student,Mobile
+1530,25–34,South West,Employed,Mobile
+1531,45+,South South,Employed,Mobile
+1532,35–44,Other,Employed,Mobile
+1533,18–24,South South,Employed,Desktop
+1534,18–24,South West,Student,Mobile
+1535,35–44,South West,Employed,Desktop
+1536,18–24,South West,Seeking work,Desktop
+1537,25–34,North Central,Student,Mobile
+1538,25–34,North Central,Student,Mobile
+1539,25–34,South West,Employed,Tablet
+1540,25–34,Other,Student,Desktop
+1541,18–24,South South,Student,Desktop
+1542,25–34,North Central,Seeking work,Mobile
+1543,25–34,North Central,Student,Mobile
+1544,18–24,South South,Student,Mobile
+1545,25–34,Other,Employed,Mobile
+1546,18–24,North Central,Employed,Desktop
+1547,35–44,South West,Employed,Mobile
+1548,35–44,South West,Employed,Mobile
+1549,18–24,North Central,Employed,Mobile
+1550,25–34,South West,Employed,Mobile
+1551,25–34,South West,Student,Mobile
+1552,25–34,South South,Student,Mobile
+1553,25–34,South South,Seeking work,Tablet
+1554,18–24,North Central,Seeking work,Desktop
+1555,45+,Other,Employed,Desktop
+1556,25–34,North Central,Student,Mobile
+1557,18–24,South South,Student,Mobile
+1558,18–24,South West,Employed,Mobile
+1559,25–34,Other,Seeking work,Desktop
+1560,25–34,South South,Student,Mobile
+1561,18–24,Other,Student,Desktop
+1562,25–34,Other,Seeking work,Desktop
+1563,18–24,South West,Seeking work,Mobile
+1564,25–34,North Central,Seeking work,Desktop
+1565,18–24,South West,Employed,Desktop
+1566,35–44,North Central,Employed,Desktop
+1567,25–34,South South,Seeking work,Mobile
+1568,18–24,South West,Employed,Desktop
+1569,25–34,North Central,Seeking work,Mobile
+1570,18–24,South West,Employed,Tablet
+1571,18–24,Other,Seeking work,Mobile
+1572,25–34,South South,Student,Mobile
+1573,18–24,North Central,Student,Desktop
+1574,18–24,South West,Employed,Desktop
+1575,18–24,South West,Student,Desktop
+1576,25–34,South South,Student,Mobile
+1577,35–44,South West,Employed,Mobile
+1578,25–34,South West,Seeking work,Mobile
+1579,18–24,South South,Employed,Mobile
+1580,25–34,Other,Student,Mobile
+1581,25–34,South South,Student,Desktop
+1582,35–44,Other,Student,Mobile
+1583,25–34,North Central,Student,Mobile
+1584,35–44,South West,Student,Mobile
+1585,35–44,South West,Student,Mobile
+1586,25–34,North Central,Employed,Mobile
+1587,35–44,Other,Student,Mobile
+1588,35–44,South West,Employed,Mobile
+1589,18–24,South West,Seeking work,Mobile
+1590,35–44,South South,Seeking work,Mobile
+1591,18–24,South South,Student,Mobile
+1592,25–34,Other,Seeking work,Mobile
+1593,35–44,North Central,Seeking work,Mobile
+1594,18–24,South South,Seeking work,Desktop
+1595,25–34,Other,Employed,Mobile
+1596,25–34,South South,Seeking work,Mobile
+1597,25–34,South West,Seeking work,Desktop
+1598,18–24,South West,Seeking work,Mobile
+1599,25–34,South West,Employed,Mobile
+1600,25–34,South West,Employed,Mobile
+1601,18–24,Other,Employed,Mobile
+1602,25–34,South West,Employed,Desktop
+1603,18–24,North Central,Employed,Desktop
+1604,25–34,South South,Employed,Desktop
+1605,18–24,Other,Employed,Mobile
+1606,35–44,South South,Student,Desktop
+1607,18–24,Other,Student,Mobile
+1608,45+,South West,Employed,Mobile
+1609,25–34,South South,Employed,Mobile
+1610,35–44,North Central,Employed,Mobile
+1611,18–24,South South,Employed,Desktop
+1612,18–24,South South,Employed,Mobile
+1613,18–24,Other,Student,Desktop
+1614,25–34,South West,Employed,Mobile
+1615,35–44,North Central,Employed,Desktop
+1616,25–34,South West,Employed,Mobile
+1617,25–34,South West,Student,Mobile
+1618,35–44,South West,Employed,Mobile
+1619,25–34,North Central,Student,Mobile
+1620,25–34,South West,Student,Desktop
+1621,25–34,South South,Employed,Mobile
+1622,18–24,South South,Student,Desktop
+1623,25–34,South South,Employed,Mobile
+1624,25–34,North Central,Employed,Desktop
+1625,35–44,South West,Employed,Desktop
+1626,18–24,South South,Seeking work,Desktop
+1627,18–24,South South,Student,Tablet
+1628,35–44,South West,Seeking work,Mobile
+1629,25–34,Other,Employed,Mobile
+1630,25–34,North Central,Seeking work,Mobile
+1631,18–24,Other,Employed,Mobile
+1632,45+,South South,Student,Desktop
+1633,25–34,South West,Employed,Mobile
+1634,35–44,Other,Employed,Mobile
+1635,18–24,South West,Student,Desktop
+1636,18–24,South West,Seeking work,Mobile
+1637,18–24,South West,Seeking work,Desktop
+1638,25–34,South West,Employed,Desktop
+1639,25–34,North Central,Employed,Desktop
+1640,45+,North Central,Student,Mobile
+1641,18–24,South South,Employed,Tablet
+1642,35–44,Other,Student,Mobile
+1643,25–34,South West,Employed,Desktop
+1644,25–34,South West,Employed,Desktop
+1645,45+,North Central,Student,Mobile
+1646,18–24,South West,Employed,Mobile
+1647,25–34,South South,Student,Mobile
+1648,35–44,South West,Employed,Desktop
+1649,35–44,South West,Employed,Mobile
+1650,25–34,South West,Seeking work,Desktop
+1651,25–34,South South,Student,Desktop
+1652,25–34,South West,Student,Desktop
+1653,25–34,Other,Student,Mobile
+1654,25–34,South South,Employed,Mobile
+1655,45+,South West,Student,Mobile
+1656,18–24,South West,Employed,Mobile
+1657,18–24,North Central,Student,Desktop
+1658,18–24,North Central,Employed,Mobile
+1659,25–34,South South,Seeking work,Mobile
+1660,25–34,South West,Employed,Desktop
+1661,25–34,South West,Employed,Mobile
+1662,35–44,Other,Seeking work,Desktop
+1663,25–34,South West,Employed,Mobile
+1664,18–24,South West,Employed,Desktop
+1665,25–34,South South,Employed,Mobile
+1666,35–44,North Central,Employed,Mobile
+1667,25–34,Other,Employed,Desktop
+1668,18–24,South South,Employed,Tablet
+1669,25–34,Other,Seeking work,Mobile
+1670,25–34,South West,Employed,Mobile
+1671,25–34,North Central,Student,Desktop
+1672,35–44,Other,Seeking work,Desktop
+1673,45+,North Central,Employed,Mobile
+1674,18–24,South West,Student,Mobile
+1675,18–24,South South,Employed,Mobile
+1676,45+,South West,Employed,Desktop
+1677,18–24,South West,Seeking work,Mobile
+1678,18–24,Other,Student,Mobile
+1679,18–24,Other,Employed,Mobile
+1680,25–34,South West,Employed,Mobile
+1681,35–44,South South,Student,Desktop
+1682,35–44,South West,Student,Mobile
+1683,18–24,South South,Employed,Mobile
+1684,35–44,South West,Seeking work,Tablet
+1685,18–24,South South,Student,Mobile
+1686,18–24,North Central,Student,Desktop
+1687,35–44,South West,Student,Mobile
+1688,18–24,North Central,Employed,Tablet
+1689,18–24,South South,,Mobile
+1690,35–44,South West,Employed,Mobile
+1691,35–44,North Central,Student,Mobile
+1692,25–34,North Central,Student,Mobile
+1693,25–34,South South,Student,Desktop
+1694,25–34,South West,,Mobile
+1695,45+,North Central,Employed,Mobile
+1696,18–24,South South,Employed,Mobile
+1697,35–44,North Central,Seeking work,Mobile
+1698,18–24,North Central,Employed,Desktop
+1699,18–24,Other,Employed,Mobile
+1700,25–34,South South,Employed,Mobile
+1701,35–44,Other,,Mobile
+1702,35–44,South West,Student,Mobile
+1703,18–24,South West,Student,Desktop
+1704,18–24,Other,Seeking work,Desktop
+1705,45+,South West,Seeking work,Mobile
+1706,25–34,South South,Student,Mobile
+1707,25–34,Other,Student,Mobile
+1708,25–34,South West,Employed,Mobile
+1709,25–34,North Central,Employed,Desktop
+1710,25–34,South West,Student,Tablet
+1711,25–34,South West,Student,Desktop
+1712,25–34,South South,Student,Desktop
+1713,35–44,South West,Employed,Mobile
+1714,45+,South South,Student,Mobile
+1715,18–24,Other,Student,Desktop
+1716,18–24,South South,Student,Mobile
+1717,18–24,South West,Student,Mobile
+1718,25–34,South West,Employed,Mobile
+1719,35–44,North Central,Employed,Mobile
+1720,45+,North Central,Employed,Mobile
+1721,18–24,South West,Student,Desktop
+1722,18–24,South South,Student,Tablet
+1723,25–34,South South,Seeking work,Mobile
+1724,35–44,South West,Employed,Mobile
+1725,18–24,South West,Employed,Mobile
+1726,35–44,South South,Employed,Desktop
+1727,18–24,South South,Student,Mobile
+1728,35–44,North Central,Student,Desktop
+1729,35–44,Other,Seeking work,Mobile
+1730,35–44,South West,Employed,Desktop
+1731,25–34,South West,Seeking work,Mobile
+1732,45+,Other,Student,Desktop
+1733,18–24,South South,Seeking work,Desktop
+1734,18–24,South South,Seeking work,Desktop
+1735,45+,North Central,Employed,Desktop
+1736,25–34,South South,Employed,Mobile
+1737,18–24,Other,Student,Tablet
+1738,45+,Other,Employed,Mobile
+1739,25–34,North Central,Student,Desktop
+1740,25–34,South South,Student,Mobile
+1741,35–44,South West,Student,Desktop
+1742,18–24,South West,Student,Desktop
+1743,35–44,South West,Employed,Desktop
+1744,25–34,South West,Student,Mobile
+1745,45+,North Central,Seeking work,Mobile
+1746,25–34,South West,Employed,Desktop
+1747,18–24,Other,Employed,Desktop
+1748,18–24,South West,Seeking work,Desktop
+1749,25–34,South South,Student,Mobile
+1750,18–24,South West,Employed,Desktop
+1751,18–24,South West,Seeking work,Mobile
+1752,35–44,South West,Employed,Mobile
+1753,18–24,South South,Student,Mobile
+1754,45+,South West,Employed,Desktop
+1755,18–24,South West,Seeking work,Mobile
+1756,18–24,South West,Student,Desktop
+1757,25–34,South West,Student,Desktop
+1758,25–34,South South,Student,Mobile
+1759,35–44,South South,Employed,Mobile
+1760,18–24,South South,Employed,Mobile
+1761,35–44,South South,Seeking work,Desktop
+1762,18–24,South South,Seeking work,Mobile
+1763,25–34,North Central,Seeking work,Mobile
+1764,35–44,South West,Employed,Mobile
+1765,35–44,North Central,Employed,Desktop
+1766,18–24,North Central,Seeking work,Desktop
+1767,25–34,South West,Employed,Mobile
+1768,25–34,South West,Student,Mobile
+1769,25–34,South South,Student,Mobile
+1770,35–44,Other,Student,Mobile
+1771,18–24,North Central,Seeking work,Mobile
+1772,45+,South West,Employed,Mobile
+1773,25–34,South South,Employed,Tablet
+1774,35–44,South West,Employed,Mobile
+1775,18–24,Other,Student,Desktop
+1776,35–44,South West,Student,Desktop
+1777,35–44,Other,Employed,Mobile
+1778,18–24,Other,Student,Mobile
+1779,18–24,Other,Student,Mobile
+1780,18–24,South West,,Mobile
+1781,25–34,North Central,Employed,Mobile
+1782,25–34,South South,Employed,Mobile
+1783,25–34,South West,Student,Mobile
+1784,18–24,North Central,Seeking work,Desktop
+1785,35–44,Other,Employed,Mobile
+1786,18–24,South West,Employed,Tablet
+1787,18–24,South South,Seeking work,Desktop
+1788,25–34,Other,Student,Desktop
+1789,18–24,South West,Student,Mobile
+1790,18–24,South West,Student,Mobile
+1791,18–24,Other,Student,Mobile
+1792,18–24,South South,Student,Mobile
+1793,25–34,North Central,Student,Desktop
+1794,18–24,North Central,Seeking work,Mobile
+1795,18–24,North Central,Seeking work,Mobile
+1796,35–44,North Central,Employed,Mobile
+1797,35–44,South South,Seeking work,Mobile
+1798,35–44,South South,Student,Mobile
+1799,25–34,South West,Employed,Tablet
+1800,25–34,South South,Student,Desktop
+1801,25–34,North Central,Employed,Mobile
+1802,18–24,South West,Student,Tablet
+1803,35–44,South South,Student,Desktop
+1804,18–24,South West,Employed,Desktop
+1805,35–44,South West,Employed,Desktop
+1806,35–44,South South,Employed,Desktop
+1807,25–34,South West,Employed,Mobile
+1808,18–24,South West,Seeking work,Mobile
+1809,18–24,South West,Employed,Mobile
+1810,25–34,Other,Seeking work,Desktop
+1811,25–34,South West,Seeking work,Mobile
+1812,35–44,South South,Student,Mobile
+1813,18–24,South South,Student,Mobile
+1814,18–24,North Central,Student,Mobile
+1815,18–24,North Central,Seeking work,Tablet
+1816,18–24,South South,Employed,Mobile
+1817,25–34,South West,Seeking work,Desktop
+1818,25–34,South South,Employed,Desktop
+1819,18–24,South South,Student,Desktop
+1820,18–24,South South,Seeking work,Desktop
+1821,18–24,South South,Employed,Desktop
+1822,25–34,North Central,Employed,Desktop
+1823,18–24,Other,Employed,Mobile
+1824,25–34,South South,Seeking work,Tablet
+1825,45+,South South,Employed,Desktop
+1826,25–34,South West,Student,Mobile
+1827,35–44,South West,Student,Mobile
+1828,18–24,South South,Employed,Tablet
+1829,18–24,Other,Employed,Mobile
+1830,18–24,North Central,Employed,Mobile
+1831,18–24,Other,Employed,Mobile
+1832,25–34,North Central,Employed,Mobile
+1833,18–24,Other,Employed,Mobile
+1834,35–44,Other,Seeking work,Mobile
+1835,25–34,South West,Student,Mobile
+1836,45+,South South,Employed,Mobile
+1837,25–34,South West,Employed,Desktop
+1838,18–24,North Central,Seeking work,Mobile
+1839,18–24,South West,Student,Mobile
+1840,18–24,South South,Student,Mobile
+1841,18–24,South South,Employed,Desktop
+1842,18–24,North Central,Student,Mobile
+1843,18–24,South West,Student,Tablet
+1844,25–34,South West,Employed,Mobile
+1845,18–24,North Central,Student,Mobile
+1846,18–24,South South,Employed,Desktop
+1847,18–24,South West,,Desktop
+1848,35–44,South South,Seeking work,Mobile
+1849,18–24,South South,Employed,Mobile
+1850,35–44,Other,Student,Desktop
+1851,35–44,Other,Student,Mobile
+1852,45+,North Central,Student,Desktop
+1853,18–24,South South,Employed,Mobile
+1854,35–44,South South,Student,Desktop
+1855,25–34,South West,Employed,Desktop
+1856,18–24,South West,Employed,Mobile
+1857,25–34,South South,Employed,Mobile
+1858,25–34,South West,Employed,Mobile
+1859,35–44,South South,Employed,Mobile
+1860,18–24,Other,Student,Desktop
+1861,25–34,South West,Employed,Mobile
+1862,18–24,South South,Employed,Mobile
+1863,35–44,South West,Employed,Desktop
+1864,45+,South South,,Desktop
+1865,25–34,South West,Student,Mobile
+1866,35–44,South West,Employed,Mobile
+1867,18–24,South West,Seeking work,Desktop
+1868,18–24,South South,Seeking work,Mobile
+1869,18–24,Other,Employed,Mobile
+1870,18–24,North Central,Student,Mobile
+1871,35–44,South West,Student,Mobile
+1872,25–34,North Central,Employed,Desktop
+1873,25–34,Other,Employed,Mobile
+1874,35–44,South West,Seeking work,Mobile
+1875,35–44,South South,Student,Desktop
+1876,35–44,Other,Student,Mobile
+1877,18–24,South South,Employed,Desktop
+1878,45+,North Central,Employed,Mobile
+1879,25–34,Other,Student,Desktop
+1880,25–34,South West,Seeking work,Mobile
+1881,25–34,North Central,Student,Mobile
+1882,45+,North Central,Employed,Mobile
+1883,18–24,South West,Student,Mobile
+1884,25–34,South West,Seeking work,Mobile
+1885,18–24,South West,Student,Mobile
+1886,25–34,South South,Employed,Mobile
+1887,18–24,Other,Employed,Desktop
+1888,18–24,Other,Employed,Mobile
+1889,45+,South South,Employed,Desktop
+1890,35–44,South South,Student,Mobile
+1891,25–34,South South,Seeking work,Mobile
+1892,25–34,North Central,Employed,Desktop
+1893,25–34,North Central,Employed,Mobile
+1894,25–34,South South,Seeking work,Mobile
+1895,25–34,South West,Student,Mobile
+1896,25–34,North Central,Student,Mobile
+1897,25–34,South West,Seeking work,Mobile
+1898,25–34,South West,Student,Desktop
+1899,18–24,South West,Student,Desktop
+1900,18–24,South West,Seeking work,Mobile
+1901,25–34,South South,Employed,Mobile
+1902,18–24,Other,Employed,Mobile
+1903,25–34,South South,Student,Mobile
+1904,25–34,South South,Employed,Desktop
+1905,35–44,North Central,Seeking work,Desktop
+1906,35–44,South South,Employed,Desktop
+1907,25–34,South South,Employed,Mobile
+1908,18–24,South West,Seeking work,Desktop
+1909,18–24,South West,Student,Mobile
+1910,18–24,South West,Seeking work,Mobile
+1911,25–34,South South,Seeking work,Mobile
+1912,25–34,South West,Employed,Mobile
+1913,35–44,South West,Seeking work,Desktop
+1914,25–34,South West,Student,Mobile
+1915,25–34,South West,Seeking work,Mobile
+1916,25–34,Other,Student,Mobile
+1917,25–34,South South,Seeking work,Mobile
+1918,25–34,North Central,Employed,Mobile
+1919,35–44,South South,Seeking work,Mobile
+1920,45+,South South,Student,Mobile
+1921,25–34,North Central,Student,Desktop
+1922,18–24,South West,Student,Mobile
+1923,25–34,South West,Employed,Mobile
+1924,25–34,South West,Seeking work,Mobile
+1925,18–24,South South,Employed,Mobile
+1926,45+,South South,Employed,Mobile
+1927,18–24,South South,Employed,Mobile
+1928,35–44,South West,Student,Desktop
+1929,25–34,South West,Employed,Mobile
+1930,25–34,South West,Employed,Mobile
+1931,25–34,South West,Employed,Desktop
+1932,18–24,South West,Employed,Desktop
+1933,18–24,South West,Employed,Mobile
+1934,25–34,South South,Employed,Mobile
+1935,18–24,South West,Seeking work,Desktop
+1936,18–24,South West,Student,Mobile
+1937,25–34,South West,Seeking work,Mobile
+1938,18–24,Other,Employed,Mobile
+1939,18–24,South West,Student,Desktop
+1940,45+,South South,Student,Mobile
+1941,25–34,North Central,Student,Desktop
+1942,25–34,North Central,Employed,Mobile
+1943,18–24,South West,Student,Mobile
+1944,25–34,North Central,Employed,Mobile
+1945,25–34,Other,Student,Mobile
+1946,25–34,South South,Student,Tablet
+1947,18–24,South West,Employed,Mobile
+1948,25–34,South West,Student,Mobile
+1949,18–24,South West,Student,Desktop
+1950,18–24,North Central,Employed,Desktop
+1951,35–44,Other,Employed,Mobile
+1952,25–34,North Central,Student,Mobile
+1953,18–24,South West,Employed,Tablet
+1954,18–24,South South,Employed,Mobile
+1955,25–34,North Central,,Desktop
+1956,35–44,Other,Student,Mobile
+1957,18–24,Other,Student,Mobile
+1958,18–24,South West,Employed,Desktop
+1959,18–24,South West,Student,Mobile
+1960,25–34,South South,Employed,Mobile
+1961,35–44,South South,Seeking work,Mobile
+1962,35–44,North Central,Student,Mobile
+1963,35–44,South West,Employed,Mobile
+1964,45+,South South,Employed,Mobile
+1965,35–44,North Central,Student,Mobile
+1966,25–34,South South,Student,Desktop
+1967,25–34,Other,Employed,Mobile
+1968,18–24,Other,Employed,Mobile
+1969,25–34,Other,Student,Desktop
+1970,25–34,South West,Student,Mobile
+1971,25–34,South West,Employed,Desktop
+1972,35–44,South West,Employed,Desktop
+1973,18–24,South West,Seeking work,Mobile
+1974,18–24,South West,Seeking work,Mobile
+1975,45+,South West,Employed,Desktop
+1976,25–34,South South,Seeking work,Desktop
+1977,35–44,South South,Seeking work,Desktop
+1978,35–44,South South,Student,Desktop
+1979,25–34,South South,Student,Mobile
+1980,18–24,South West,Employed,Mobile
+1981,18–24,North Central,Employed,Desktop
+1982,25–34,South West,Student,Mobile
+1983,18–24,South South,Employed,Mobile
+1984,45+,Other,Seeking work,Desktop
+1985,18–24,Other,Student,Mobile
+1986,25–34,North Central,Employed,Mobile
+1987,18–24,South West,Employed,Tablet
+1988,35–44,South West,Seeking work,Mobile
+1989,25–34,South West,Employed,Desktop
+1990,18–24,North Central,Seeking work,Mobile
+1991,25–34,North Central,Seeking work,Mobile
+1992,35–44,South West,Employed,Desktop
+1993,35–44,Other,Employed,Mobile
+1994,35–44,Other,Seeking work,Desktop
+1995,25–34,South South,Employed,Mobile
+1996,25–34,South South,Employed,Mobile
+1997,25–34,South West,Student,Mobile
+1998,35–44,South South,Student,Mobile
+1999,18–24,South West,Student,Mobile
+2000,25–34,South South,,Mobile
+2001,45+,North Central,Student,Mobile
+2002,25–34,Other,Seeking work,Mobile
+2003,18–24,Other,Employed,Mobile
+2004,45+,South West,Employed,Mobile
+2005,18–24,Other,Employed,Mobile
+2006,18–24,South West,Student,Mobile
+2007,25–34,South West,Employed,Desktop
+2008,25–34,South South,Student,Desktop
+2009,18–24,South South,Student,Mobile
+2010,18–24,South West,Student,Desktop
+2011,18–24,Other,Employed,Mobile
+2012,18–24,North Central,Student,Desktop
+2013,25–34,South West,Student,Mobile
+2014,25–34,Other,Employed,Mobile
+2015,35–44,Other,Employed,Desktop
+2016,25–34,North Central,Employed,Desktop
+2017,18–24,South West,Employed,Mobile
+2018,25–34,South West,Student,Mobile
+2019,35–44,South West,Seeking work,Mobile
+2020,35–44,South West,Employed,Desktop
+2021,35–44,North Central,Employed,Desktop
+2022,18–24,Other,Employed,Desktop
+2023,18–24,South West,Student,Mobile
+2024,18–24,South West,Seeking work,Desktop
+2025,45+,North Central,Employed,Mobile
+2026,25–34,South West,Employed,Mobile
+2027,45+,North Central,Employed,Desktop
+2028,25–34,South West,Student,Mobile
+2029,35–44,South West,Student,Mobile
+2030,25–34,South West,Seeking work,Tablet
+2031,25–34,North Central,Student,Desktop
+2032,18–24,Other,Student,Desktop
+2033,25–34,North Central,Student,Mobile
+2034,18–24,South West,Student,Desktop
+2035,25–34,Other,Employed,Mobile
+2036,35–44,Other,Student,Desktop
+2037,18–24,South West,Student,Desktop
+2038,18–24,North Central,Seeking work,Desktop
+2039,25–34,North Central,Student,Mobile
+2040,45+,South South,Seeking work,Desktop
+2041,18–24,South West,Seeking work,Tablet
+2042,25–34,South West,Seeking work,Desktop
+2043,18–24,North Central,Employed,Mobile
+2044,45+,South West,Employed,Tablet
+2045,18–24,Other,Employed,Mobile
+2046,35–44,South South,Employed,Mobile
+2047,25–34,South South,Student,Mobile
+2048,25–34,South South,Student,Desktop
+2049,25–34,Other,Seeking work,Mobile
+2050,35–44,South West,Employed,Tablet
+2051,25–34,North Central,Seeking work,Mobile
+2052,18–24,South West,Employed,Mobile
+2053,45+,Other,Seeking work,Mobile
+2054,18–24,South South,Student,Mobile
+2055,18–24,South South,Seeking work,Mobile
+2056,18–24,South South,Employed,Tablet
+2057,18–24,South South,Student,Desktop
+2058,18–24,North Central,Employed,Mobile
+2059,25–34,South South,Student,Desktop
+2060,18–24,South West,Student,Desktop
+2061,45+,South South,Seeking work,Mobile
+2062,18–24,South West,Student,Mobile
+2063,18–24,Other,Employed,Mobile
+2064,18–24,Other,Employed,Mobile
+2065,18–24,Other,Employed,Mobile
+2066,35–44,Other,Seeking work,Desktop
+2067,25–34,Other,Student,Desktop
+2068,25–34,South South,Employed,Mobile
+2069,18–24,North Central,Employed,Mobile
+2070,35–44,South West,Student,Mobile
+2071,18–24,South South,Seeking work,Desktop
+2072,25–34,North Central,Employed,Desktop
+2073,18–24,South West,Employed,Mobile
+2074,18–24,North Central,Employed,Desktop
+2075,25–34,South West,Seeking work,Mobile
+2076,35–44,South South,Employed,Desktop
+2077,35–44,Other,Student,Desktop
+2078,18–24,South South,Student,Mobile
+2079,25–34,South South,Student,Desktop
+2080,18–24,Other,Student,Tablet
+2081,35–44,Other,Student,Mobile
+2082,35–44,South South,Employed,Desktop
+2083,45+,South South,Employed,Desktop
+2084,25–34,Other,Seeking work,Desktop
+2085,35–44,South South,Employed,Desktop
+2086,25–34,South West,Student,Desktop
+2087,25–34,North Central,Student,Mobile
+2088,35–44,South West,Employed,Mobile
+2089,18–24,North Central,Student,Mobile
+2090,18–24,North Central,Employed,Mobile
+2091,25–34,South West,Seeking work,Mobile
+2092,18–24,Other,Student,Desktop
+2093,35–44,South West,Student,Mobile
+2094,25–34,South West,Student,Mobile
+2095,18–24,South West,Employed,Desktop
+2096,25–34,South West,Student,Mobile
+2097,35–44,North Central,Employed,Desktop
+2098,18–24,Other,Student,Desktop
+2099,18–24,South West,Student,Mobile
+2100,25–34,North Central,Student,Mobile
+2101,18–24,South West,Employed,Mobile
+2102,18–24,South West,Seeking work,Mobile
+2103,25–34,North Central,Seeking work,Mobile
+2104,25–34,North Central,Student,Mobile
+2105,25–34,North Central,Employed,Desktop
+2106,45+,North Central,Student,Mobile
+2107,18–24,South South,Employed,Mobile
+2108,18–24,South West,Seeking work,Mobile
+2109,25–34,Other,Employed,Desktop
+2110,35–44,South West,Seeking work,Desktop
+2111,18–24,North Central,Seeking work,Mobile
+2112,25–34,South South,Seeking work,Mobile
+2113,35–44,South West,Student,Mobile
+2114,18–24,South West,Employed,Desktop
+2115,18–24,South West,Student,Desktop
+2116,18–24,Other,Student,Mobile
+2117,35–44,North Central,Employed,Mobile
+2118,35–44,South West,Employed,Desktop
+2119,25–34,South West,Student,Mobile
+2120,18–24,South West,,Mobile
+2121,35–44,South West,Employed,Mobile
+2122,18–24,South West,Employed,Mobile
+2123,35–44,North Central,Employed,Mobile
+2124,35–44,South South,Employed,Desktop
+2125,35–44,North Central,Student,Mobile
+2126,18–24,Other,Student,Desktop
+2127,25–34,South West,Student,Mobile
+2128,35–44,South South,Seeking work,Desktop
+2129,25–34,Other,Student,Mobile
+2130,25–34,South South,Student,Mobile
+2131,18–24,South South,Seeking work,Tablet
+2132,18–24,North Central,Employed,Desktop
+2133,25–34,South West,Seeking work,Mobile
+2134,25–34,South West,Student,Desktop
+2135,18–24,South West,,Desktop
+2136,25–34,South West,Employed,Mobile
+2137,35–44,Other,Student,Desktop
+2138,18–24,Other,Employed,Mobile
+2139,18–24,South West,Employed,Tablet
+2140,25–34,South West,Student,Mobile
+2141,25–34,North Central,Employed,Mobile
+2142,45+,South West,Employed,Mobile
+2143,25–34,Other,Seeking work,Desktop
+2144,25–34,South South,Student,Mobile
+2145,25–34,South West,Employed,Desktop
+2146,25–34,South West,Student,Mobile
+2147,25–34,Other,Employed,Mobile
+2148,25–34,North Central,Student,Mobile
+2149,18–24,South South,Seeking work,Mobile
+2150,25–34,North Central,Seeking work,Mobile
+2151,25–34,South West,Seeking work,Mobile
+2152,18–24,South South,Student,Mobile
+2153,25–34,South South,Student,Mobile
+2154,25–34,North Central,Employed,Mobile
+2155,25–34,South West,Employed,Desktop
+2156,18–24,South West,Student,Desktop
+2157,35–44,North Central,Seeking work,Desktop
+2158,18–24,South South,Employed,Mobile
+2159,18–24,South South,Employed,Mobile
+2160,18–24,South West,Employed,Mobile
+2161,25–34,North Central,Employed,Desktop
+2162,25–34,South West,Employed,Mobile
+2163,35–44,North Central,Employed,Mobile
+2164,35–44,North Central,Employed,Mobile
+2165,45+,South South,Seeking work,Mobile
+2166,18–24,South West,Student,Mobile
+2167,18–24,South West,Employed,Mobile
+2168,25–34,South South,Seeking work,Mobile
+2169,25–34,Other,Employed,Mobile
+2170,35–44,South West,Seeking work,Tablet
+2171,18–24,South South,Student,Mobile
+2172,45+,South West,Student,Mobile
+2173,45+,North Central,Student,Mobile
+2174,25–34,South South,Employed,Mobile
+2175,18–24,South West,Seeking work,Mobile
+2176,18–24,South South,Employed,Mobile
+2177,35–44,South West,Student,Mobile
+2178,25–34,South West,Seeking work,Desktop
+2179,25–34,South South,Seeking work,Mobile
+2180,25–34,South South,Student,Desktop
+2181,18–24,Other,Employed,Mobile
+2182,25–34,Other,Employed,Mobile
+2183,25–34,South West,Student,Mobile
+2184,18–24,Other,Employed,Tablet
+2185,25–34,South West,Student,Mobile
+2186,25–34,South South,Student,Mobile
+2187,25–34,South West,Student,Mobile
+2188,18–24,Other,Employed,Mobile
+2189,25–34,South West,Student,Desktop
+2190,25–34,North Central,Student,Desktop
+2191,35–44,North Central,Seeking work,Mobile
+2192,35–44,North Central,Employed,Mobile
+2193,25–34,North Central,Employed,Mobile
+2194,35–44,South West,Employed,Desktop
+2195,18–24,North Central,Student,Mobile
+2196,35–44,South South,Employed,Mobile
+2197,35–44,South West,Student,Tablet
+2198,18–24,North Central,Seeking work,Mobile
+2199,25–34,South South,Employed,Mobile
+2200,25–34,Other,Student,Mobile
+2201,35–44,South West,Seeking work,Mobile
+2202,25–34,Other,Employed,Mobile
+2203,18–24,South West,Student,Mobile
+2204,18–24,South South,Employed,Mobile
+2205,25–34,Other,Employed,Mobile
+2206,18–24,North Central,Employed,Desktop
+2207,18–24,Other,Seeking work,Mobile
+2208,25–34,South West,Student,Mobile
+2209,45+,South South,Employed,Desktop
+2210,35–44,South South,Seeking work,Mobile
+2211,35–44,South West,Student,Desktop
+2212,18–24,South West,Student,Desktop
+2213,25–34,North Central,Employed,Mobile
+2214,25–34,North Central,Student,Mobile
+2215,45+,South West,Seeking work,Desktop
+2216,18–24,South South,Student,Desktop
+2217,25–34,North Central,Employed,Mobile
+2218,18–24,North Central,Employed,Tablet
+2219,25–34,South West,Employed,Mobile
+2220,18–24,North Central,Employed,Mobile
+2221,18–24,South West,Student,Mobile
+2222,45+,North Central,Employed,Mobile
+2223,18–24,Other,Student,Desktop
+2224,18–24,South West,Seeking work,Desktop
+2225,25–34,South West,Student,Mobile
+2226,18–24,South West,Employed,Tablet
+2227,18–24,North Central,Employed,Desktop
+2228,25–34,South West,Student,Mobile
+2229,18–24,South South,Student,Tablet
+2230,25–34,South West,Seeking work,Mobile
+2231,18–24,South South,Seeking work,Mobile
+2232,18–24,Other,Employed,Mobile
+2233,25–34,South West,Student,Desktop
+2234,18–24,Other,Student,Mobile
+2235,25–34,Other,Student,Mobile
+2236,18–24,South West,Student,Desktop
+2237,25–34,South South,Employed,Mobile
+2238,35–44,North Central,Student,Desktop
+2239,18–24,North Central,Seeking work,Mobile
+2240,18–24,South South,Seeking work,Desktop
+2241,18–24,South South,Seeking work,Mobile
+2242,18–24,North Central,Seeking work,Mobile
+2243,25–34,South West,Employed,Mobile
+2244,18–24,South West,Seeking work,Mobile
+2245,25–34,South West,Employed,Desktop
+2246,18–24,South West,Employed,Tablet
+2247,25–34,South South,Seeking work,Desktop
+2248,25–34,South South,Employed,Mobile
+2249,25–34,South South,Student,Mobile
+2250,18–24,South West,Student,Desktop
+2251,35–44,Other,Employed,Mobile
+2252,18–24,South West,Student,Mobile
+2253,18–24,South West,Employed,Mobile
+2254,25–34,Other,Student,Mobile
+2255,35–44,South South,Employed,Desktop
+2256,35–44,South South,Employed,Mobile
+2257,25–34,South South,Student,Desktop
+2258,25–34,North Central,Student,Desktop
+2259,18–24,South West,Seeking work,Mobile
+2260,25–34,Other,Seeking work,Mobile
+2261,18–24,South South,Student,Desktop
+2262,18–24,South South,,Mobile
+2263,35–44,North Central,Employed,Mobile
+2264,35–44,South South,Student,Desktop
+2265,25–34,North Central,Employed,Mobile
+2266,25–34,Other,Employed,Mobile
+2267,18–24,North Central,Seeking work,Mobile
+2268,35–44,South West,Student,Mobile
+2269,35–44,North Central,Employed,Desktop
+2270,18–24,South West,Student,Desktop
+2271,18–24,South West,Employed,Mobile
+2272,18–24,North Central,Student,Mobile
+2273,35–44,South South,Employed,Desktop
+2274,25–34,South South,Employed,Mobile
+2275,35–44,South South,Student,Desktop
+2276,18–24,South West,Employed,Mobile
+2277,25–34,South South,Student,Mobile
+2278,25–34,North Central,Seeking work,Desktop
+2279,25–34,Other,Employed,Mobile
+2280,25–34,South West,Student,Desktop
+2281,18–24,Other,Employed,Desktop
+2282,35–44,South West,Student,Mobile
+2283,35–44,Other,Seeking work,Mobile
+2284,25–34,North Central,Student,Mobile
+2285,25–34,South South,Employed,Mobile
+2286,18–24,North Central,Student,Desktop
+2287,18–24,South West,Student,Mobile
+2288,25–34,South West,Employed,Mobile
+2289,18–24,North Central,Employed,Mobile
+2290,25–34,North Central,Student,Mobile
+2291,18–24,South South,Seeking work,Mobile
+2292,18–24,South South,Student,Mobile
+2293,25–34,South West,Student,Mobile
+2294,18–24,North Central,Employed,Desktop
+2295,45+,South West,Seeking work,Mobile
+2296,35–44,South West,Employed,Desktop
+2297,35–44,South West,Employed,Mobile
+2298,25–34,South West,Student,Mobile
+2299,25–34,South West,Student,Mobile
+2300,25–34,North Central,Student,Tablet
+2301,18–24,South West,Student,Mobile
+2302,18–24,North Central,Employed,Mobile
+2303,25–34,South West,Seeking work,Desktop
+2304,25–34,South West,Student,Desktop
+2305,25–34,Other,Student,Mobile
+2306,35–44,South South,Employed,Mobile
+2307,25–34,South South,Seeking work,Mobile
+2308,35–44,Other,Seeking work,Desktop
+2309,25–34,Other,Employed,Mobile
+2310,25–34,South West,Employed,Desktop
+2311,35–44,North Central,Student,Desktop
+2312,25–34,North Central,Seeking work,Mobile
+2313,35–44,North Central,Employed,Mobile
+2314,45+,North Central,Student,Desktop
+2315,35–44,South West,Seeking work,Desktop
+2316,18–24,North Central,Employed,Mobile
+2317,25–34,South West,Employed,Desktop
+2318,45+,South West,Seeking work,Mobile
+2319,25–34,North Central,Student,Desktop
+2320,25–34,South West,Student,Desktop
+2321,18–24,Other,Employed,Mobile
+2322,25–34,North Central,Student,Mobile
+2323,18–24,North Central,Employed,Desktop
+2324,25–34,South West,Seeking work,Mobile
+2325,45+,South South,Seeking work,Desktop
+2326,18–24,South South,Employed,Mobile
+2327,25–34,North Central,Student,Desktop
+2328,25–34,South West,Employed,Desktop
+2329,25–34,South West,Student,Mobile
+2330,45+,South West,Seeking work,Desktop
+2331,18–24,North Central,Employed,Mobile
+2332,25–34,North Central,Employed,Desktop
+2333,18–24,South West,Seeking work,Desktop
+2334,25–34,South West,Student,Desktop
+2335,18–24,North Central,Employed,Tablet
+2336,25–34,South South,,Mobile
+2337,25–34,Other,Seeking work,Mobile
+2338,18–24,South South,Employed,Mobile
+2339,25–34,South West,Student,Desktop
+2340,18–24,South South,Employed,Desktop
+2341,25–34,North Central,Student,Mobile
+2342,25–34,South South,Employed,Mobile
+2343,35–44,South South,Student,Mobile
+2344,45+,North Central,Employed,Desktop
+2345,35–44,South West,Student,Mobile
+2346,18–24,Other,Seeking work,Desktop
+2347,18–24,South West,Seeking work,Mobile
+2348,25–34,North Central,Student,Tablet
+2349,35–44,South West,Employed,Desktop
+2350,25–34,North Central,Student,Desktop
+2351,25–34,South South,Student,Mobile
+2352,18–24,South South,Seeking work,Mobile
+2353,35–44,South South,Employed,Desktop
+2354,18–24,North Central,Employed,Mobile
+2355,25–34,Other,Employed,Mobile
+2356,18–24,Other,Student,Desktop
+2357,18–24,South West,Employed,Tablet
+2358,25–34,North Central,Employed,Desktop
+2359,25–34,South West,Employed,Desktop
+2360,25–34,North Central,Employed,Mobile
+2361,18–24,South West,Employed,Desktop
+2362,18–24,South South,Student,Mobile
+2363,25–34,South South,Seeking work,Mobile
+2364,25–34,South West,Employed,Desktop
+2365,18–24,Other,Employed,Tablet
+2366,18–24,South South,Student,Desktop
+2367,35–44,North Central,Employed,Desktop
+2368,18–24,Other,Student,Mobile
+2369,25–34,South West,Student,Mobile
+2370,25–34,South West,Employed,Mobile
+2371,25–34,South South,Employed,Desktop
+2372,25–34,South South,Employed,Desktop
+2373,25–34,North Central,Seeking work,Mobile
+2374,25–34,South South,Seeking work,Desktop
+2375,18–24,South West,Student,Desktop
+2376,45+,Other,Student,Mobile
+2377,35–44,North Central,Student,Desktop
+2378,18–24,South South,Employed,Mobile
+2379,25–34,South South,Seeking work,Desktop
+2380,18–24,South West,Employed,Mobile
+2381,18–24,South West,Seeking work,Desktop
+2382,35–44,North Central,Student,Mobile
+2383,25–34,North Central,Student,Mobile
+2384,25–34,South West,Employed,Mobile
+2385,25–34,South West,Employed,Mobile
+2386,25–34,North Central,Student,Desktop
+2387,45+,South West,Student,Mobile
+2388,18–24,South West,Student,Mobile
+2389,25–34,South South,Employed,Desktop
+2390,25–34,North Central,Student,Mobile
+2391,18–24,South West,Student,Desktop
+2392,18–24,South West,Seeking work,Mobile
+2393,25–34,South West,Student,Mobile
+2394,25–34,South West,Seeking work,Mobile
+2395,18–24,South West,Seeking work,Mobile
+2396,25–34,South South,Seeking work,Mobile
+2397,35–44,Other,Student,Mobile
+2398,18–24,North Central,Employed,Tablet
+2399,18–24,South South,Employed,Desktop
+2400,35–44,South West,Student,Mobile
+2401,18–24,South West,Employed,Mobile
+2402,25–34,South West,Employed,Mobile
+2403,18–24,South West,Employed,Mobile
+2404,18–24,South West,Employed,Desktop
+2405,18–24,South West,Employed,Desktop
+2406,45+,North Central,Seeking work,Mobile
+2407,18–24,Other,Employed,Desktop
+2408,18–24,South South,Student,Mobile
+2409,25–34,South West,Employed,Mobile
+2410,35–44,Other,Student,Mobile
+2411,25–34,South South,Employed,Desktop
+2412,18–24,South West,Student,Mobile
+2413,35–44,South South,Student,Mobile
+2414,35–44,North Central,Student,Mobile
+2415,45+,South West,Employed,Mobile
+2416,25–34,South West,Employed,Mobile
+2417,18–24,South West,Seeking work,Mobile
+2418,25–34,South West,Seeking work,Mobile
+2419,35–44,South West,Employed,Mobile
+2420,18–24,Other,Student,Desktop
+2421,18–24,South West,Seeking work,Mobile
+2422,18–24,Other,Student,Tablet
+2423,18–24,Other,Employed,Mobile
+2424,25–34,South West,Student,Mobile
+2425,18–24,Other,Employed,Mobile
+2426,18–24,South South,Employed,Mobile
+2427,35–44,South West,Employed,Desktop
+2428,25–34,South West,Employed,Desktop
+2429,25–34,South West,Student,Mobile
+2430,25–34,South South,Seeking work,Mobile
+2431,25–34,South South,Student,Mobile
+2432,25–34,North Central,Employed,Mobile
+2433,25–34,South West,Employed,Desktop
+2434,25–34,South South,Student,Desktop
+2435,35–44,South West,Seeking work,Mobile
+2436,18–24,South South,Seeking work,Desktop
+2437,18–24,South West,Employed,Mobile
+2438,18–24,South West,Seeking work,Mobile
+2439,18–24,North Central,Employed,Desktop
+2440,25–34,South South,Employed,Mobile
+2441,25–34,South West,Seeking work,Desktop
+2442,25–34,Other,Employed,Desktop
+2443,18–24,Other,Seeking work,Mobile
+2444,45+,South South,Student,Mobile
+2445,18–24,South West,Student,Mobile
+2446,18–24,Other,Seeking work,Desktop
+2447,25–34,North Central,Student,Mobile
+2448,25–34,South South,Student,Mobile
+2449,25–34,South South,Employed,Mobile
+2450,25–34,South West,Seeking work,Mobile
+2451,18–24,South South,Employed,Mobile
+2452,18–24,North Central,Employed,Mobile
+2453,25–34,Other,Student,Desktop
+2454,25–34,North Central,Student,Mobile
+2455,45+,South West,Seeking work,Tablet
+2456,25–34,Other,Employed,Mobile
+2457,25–34,South South,Employed,Mobile
+2458,25–34,South West,Student,Desktop
+2459,45+,South West,Seeking work,Mobile
+2460,25–34,South South,Student,Desktop
+2461,45+,South West,Student,Mobile
+2462,25–34,North Central,Employed,Mobile
+2463,25–34,South West,Employed,Mobile
+2464,25–34,South West,Student,Desktop
+2465,25–34,North Central,Student,Desktop
+2466,25–34,South South,,Mobile
+2467,25–34,South South,Employed,Desktop
+2468,25–34,North Central,Employed,Mobile
+2469,25–34,South West,Student,Mobile
+2470,25–34,Other,Employed,Desktop
+2471,35–44,North Central,Student,Mobile
+2472,25–34,North Central,Employed,Desktop
+2473,18–24,North Central,Student,Tablet
+2474,18–24,South South,Seeking work,Mobile
+2475,18–24,Other,Employed,Mobile
+2476,18–24,North Central,Student,Mobile
+2477,35–44,South West,Employed,Mobile
+2478,25–34,South South,Seeking work,Mobile
+2479,25–34,South South,Employed,Mobile
+2480,35–44,South South,Employed,Desktop
+2481,35–44,South South,Student,Mobile
+2482,18–24,South West,Student,Mobile
+2483,45+,North Central,Student,Mobile
+2484,25–34,Other,Seeking work,Mobile
+2485,35–44,Other,Employed,Mobile
+2486,25–34,South West,Employed,Mobile
+2487,25–34,South West,Student,Mobile
+2488,25–34,Other,Student,Mobile
+2489,35–44,South South,Employed,Mobile
+2490,25–34,South West,Student,Mobile
+2491,18–24,North Central,Employed,Desktop
+2492,18–24,Other,Student,Mobile
+2493,18–24,North Central,Student,Desktop
+2494,25–34,South South,Employed,Mobile
+2495,18–24,North Central,Student,Desktop
+2496,35–44,South West,Seeking work,Desktop
+2497,18–24,South South,Employed,Mobile
+2498,25–34,South West,Student,Mobile
+2499,18–24,South West,Seeking work,Mobile
+2500,25–34,South South,Employed,Desktop
+2501,25–34,South West,Seeking work,Mobile
+2502,25–34,Other,Student,Tablet
+2503,45+,North Central,Student,Mobile
+2504,25–34,Other,Seeking work,Desktop
+2505,18–24,South West,Employed,Desktop
+2506,45+,South South,Student,Mobile
+2507,35–44,North Central,Employed,Mobile
+2508,35–44,Other,Student,Mobile
+2509,18–24,South South,Employed,Mobile
+2510,25–34,South West,Employed,Mobile
+2511,25–34,South West,Employed,Desktop
+2512,25–34,South West,Student,Mobile
+2513,18–24,Other,,Desktop
+2514,25–34,South West,Student,Mobile
+2515,18–24,North Central,Seeking work,Desktop
+2516,25–34,South West,Employed,Mobile
+2517,18–24,South South,Employed,Mobile
+2518,18–24,South West,Employed,Desktop
+2519,25–34,South West,Seeking work,Mobile
+2520,18–24,South West,Student,Desktop
+2521,18–24,North Central,Student,Mobile
+2522,18–24,South West,Employed,Mobile
+2523,18–24,South West,Student,Mobile
+2524,25–34,South West,Employed,Desktop
+2525,25–34,North Central,Seeking work,Mobile
+2526,18–24,Other,Employed,Mobile
+2527,35–44,North Central,Employed,Desktop
+2528,25–34,South West,Employed,Desktop
+2529,25–34,South West,Student,Desktop
+2530,18–24,South West,Student,Mobile
+2531,25–34,North Central,Employed,Tablet
+2532,25–34,South South,Employed,Mobile
+2533,18–24,South West,Employed,Desktop
+2534,25–34,North Central,Student,Mobile
+2535,45+,South West,Employed,Mobile
+2536,18–24,North Central,Student,Desktop
+2537,25–34,Other,Employed,Desktop
+2538,35–44,Other,Student,Mobile
+2539,35–44,South South,Employed,Mobile
+2540,18–24,North Central,,Mobile
+2541,25–34,South West,Student,Desktop
+2542,18–24,South South,Seeking work,Mobile
+2543,35–44,Other,Employed,Desktop
+2544,25–34,South South,Student,Desktop
+2545,25–34,South South,Student,Mobile
+2546,25–34,South West,Employed,Mobile
+2547,45+,South South,Employed,Desktop
+2548,25–34,North Central,Employed,Mobile
+2549,25–34,North Central,Student,Mobile
+2550,35–44,South South,Student,Desktop
+2551,18–24,South West,Seeking work,Desktop
+2552,25–34,South West,Student,Desktop
+2553,45+,South West,Seeking work,Desktop
+2554,25–34,South South,Employed,Mobile
+2555,25–34,Other,Student,Mobile
+2556,18–24,South West,Employed,Desktop
+2557,25–34,North Central,Seeking work,Mobile
+2558,25–34,North Central,Employed,Mobile
+2559,25–34,South South,Student,Mobile
+2560,25–34,South West,Employed,Tablet
+2561,18–24,South South,Employed,Desktop
+2562,25–34,South West,Seeking work,Desktop
+2563,45+,South West,Student,Desktop
+2564,25–34,South South,Employed,Mobile
+2565,25–34,South West,Student,Mobile
+2566,25–34,South West,Student,Mobile
+2567,35–44,North Central,Employed,Mobile
+2568,18–24,South West,Student,Mobile
+2569,18–24,South South,Seeking work,Mobile
+2570,18–24,South West,Seeking work,Desktop
+2571,35–44,Other,Employed,Mobile
+2572,45+,Other,Employed,Mobile
+2573,35–44,South West,Student,Desktop
+2574,18–24,Other,Seeking work,Tablet
+2575,25–34,South West,Employed,Mobile
+2576,18–24,South West,Student,Mobile
+2577,25–34,North Central,Employed,Desktop
+2578,35–44,South West,Student,Desktop
+2579,18–24,South South,Employed,Tablet
+2580,25–34,North Central,Seeking work,Desktop
+2581,25–34,North Central,Employed,Desktop
+2582,35–44,North Central,Employed,Mobile
+2583,45+,South West,Student,Mobile
+2584,18–24,South West,Employed,Desktop
+2585,18–24,South West,Seeking work,Desktop
+2586,25–34,South South,Employed,Mobile
+2587,35–44,North Central,Seeking work,Mobile
+2588,18–24,South South,Student,Mobile
+2589,35–44,North Central,Student,Mobile
+2590,18–24,South South,Employed,Mobile
+2591,18–24,South West,Student,Tablet
+2592,18–24,Other,Employed,Mobile
+2593,45+,North Central,Employed,Mobile
+2594,35–44,South West,Employed,Mobile
+2595,35–44,South South,Student,Mobile
+2596,25–34,South West,Seeking work,Mobile
+2597,18–24,South South,Student,Mobile
+2598,25–34,South West,Student,Desktop
+2599,25–34,South South,Student,Mobile
+2600,25–34,North Central,Student,Desktop
+2601,25–34,South West,Student,Mobile
+2602,18–24,South West,Student,Mobile
+2603,35–44,South West,Employed,Mobile
+2604,25–34,Other,,Desktop
+2605,35–44,South West,Student,Mobile
+2606,18–24,South South,Seeking work,Desktop
+2607,18–24,South West,Employed,Desktop
+2608,25–34,Other,Employed,Desktop
+2609,18–24,North Central,Student,Desktop
+2610,18–24,North Central,Seeking work,Desktop
+2611,25–34,South West,Employed,Mobile
+2612,18–24,South South,Student,Desktop
+2613,18–24,South West,Student,Desktop
+2614,18–24,South South,Employed,Desktop
+2615,25–34,South West,Student,Mobile
+2616,18–24,South West,Employed,Mobile
+2617,35–44,South South,Employed,Mobile
+2618,18–24,South South,Employed,Desktop
+2619,25–34,North Central,Student,Desktop
+2620,45+,South West,Seeking work,Desktop
+2621,25–34,South South,Student,Desktop
+2622,18–24,South South,Seeking work,Desktop
+2623,25–34,South South,Student,Mobile
+2624,18–24,South South,Seeking work,Desktop
+2625,35–44,South West,Student,Mobile
+2626,18–24,South South,Student,Mobile
+2627,18–24,South West,Employed,Mobile
+2628,25–34,South South,Student,Mobile
+2629,35–44,North Central,Employed,Desktop
+2630,35–44,South South,Employed,Desktop
+2631,25–34,South West,Student,Mobile
+2632,35–44,South West,Employed,Desktop
+2633,35–44,South South,Seeking work,Desktop
+2634,25–34,Other,Seeking work,Mobile
+2635,45+,Other,Seeking work,Mobile
+2636,45+,North Central,Student,Desktop
+2637,35–44,South South,Student,Desktop
+2638,25–34,North Central,Employed,Mobile
+2639,45+,North Central,Employed,Desktop
+2640,35–44,South South,Seeking work,Desktop
+2641,18–24,Other,Student,Mobile
+2642,35–44,South South,Student,Desktop
+2643,25–34,South West,Student,Desktop
+2644,25–34,South West,Student,Mobile
+2645,35–44,South South,Employed,Mobile
+2646,35–44,South West,Student,Mobile
+2647,25–34,South West,Student,Desktop
+2648,25–34,South West,Seeking work,Mobile
+2649,25–34,Other,Seeking work,Desktop
+2650,45+,Other,Student,Desktop
+2651,35–44,South South,Student,Mobile
+2652,25–34,Other,Seeking work,Desktop
+2653,25–34,South South,Student,Tablet
+2654,18–24,South West,Employed,Mobile
+2655,25–34,South West,,Desktop
+2656,18–24,Other,Student,Desktop
+2657,25–34,South South,Seeking work,Desktop
+2658,18–24,South West,Student,Mobile
+2659,18–24,North Central,Seeking work,Mobile
+2660,35–44,South South,Student,Desktop
+2661,18–24,Other,Employed,Mobile
+2662,35–44,North Central,Employed,Mobile
+2663,25–34,North Central,Employed,Mobile
+2664,25–34,South South,Seeking work,Mobile
+2665,18–24,North Central,Employed,Desktop
+2666,18–24,Other,Seeking work,Desktop
+2667,25–34,South West,Employed,Mobile
+2668,25–34,South South,Seeking work,Desktop
+2669,35–44,South West,Seeking work,Mobile
+2670,25–34,North Central,Employed,Tablet
+2671,35–44,South West,Student,Desktop
+2672,35–44,South West,Seeking work,Mobile
+2673,35–44,Other,Student,Mobile
+2674,35–44,South South,Employed,Mobile
+2675,18–24,South West,Employed,Mobile
+2676,25–34,North Central,Employed,Mobile
+2677,25–34,Other,Student,Mobile
+2678,25–34,South West,Student,Mobile
+2679,45+,North Central,Student,Mobile
+2680,18–24,South West,Seeking work,Mobile
+2681,45+,Other,Employed,Desktop
+2682,35–44,Other,Employed,Tablet
+2683,25–34,North Central,Seeking work,Mobile
+2684,18–24,South South,Student,Desktop
+2685,18–24,North Central,Student,Mobile
+2686,18–24,South West,Employed,Mobile
+2687,35–44,South West,Student,Tablet
+2688,25–34,South South,Student,Mobile
+2689,25–34,South South,Seeking work,Mobile
+2690,35–44,South West,Seeking work,Desktop
+2691,25–34,South West,Employed,Mobile
+2692,18–24,South South,Seeking work,Mobile
+2693,35–44,Other,Seeking work,Desktop
+2694,45+,South South,Employed,Tablet
+2695,25–34,South West,Seeking work,Mobile
+2696,18–24,South South,Employed,Mobile
+2697,18–24,South West,Seeking work,Mobile
+2698,35–44,Other,Employed,Desktop
+2699,35–44,North Central,Employed,Mobile
+2700,18–24,Other,Student,Desktop
+2701,18–24,South West,Employed,Desktop
+2702,35–44,South West,Seeking work,Desktop
+2703,18–24,South West,Student,Mobile
+2704,25–34,South West,Employed,Mobile
+2705,25–34,South West,Employed,Desktop
+2706,25–34,South West,Student,Mobile
+2707,25–34,South South,Student,Desktop
+2708,25–34,South South,Student,Mobile
+2709,18–24,South South,Employed,Mobile
+2710,25–34,South West,Employed,Desktop
+2711,25–34,South South,Seeking work,Desktop
+2712,35–44,South South,Employed,Mobile
+2713,25–34,North Central,Employed,Mobile
+2714,18–24,South West,Seeking work,Mobile
+2715,18–24,South West,Employed,Mobile
+2716,25–34,North Central,Employed,Tablet
+2717,35–44,South South,Employed,Desktop
+2718,25–34,South West,Employed,Mobile
+2719,18–24,South West,Employed,Mobile
+2720,18–24,Other,Employed,Mobile
+2721,25–34,South South,Student,Mobile
+2722,35–44,South West,Student,Tablet
+2723,25–34,Other,Student,Mobile
+2724,18–24,North Central,Student,Mobile
+2725,25–34,South West,Seeking work,Mobile
+2726,25–34,North Central,Student,Desktop
+2727,35–44,North Central,Student,Desktop
+2728,35–44,South West,Student,Desktop
+2729,25–34,South South,Student,Mobile
+2730,25–34,South West,Employed,Desktop
+2731,35–44,South South,,Mobile
+2732,18–24,North Central,Employed,Desktop
+2733,25–34,South West,Employed,Mobile
+2734,18–24,South South,Student,Mobile
+2735,25–34,South West,Seeking work,Mobile
+2736,25–34,South West,Employed,Desktop
+2737,25–34,South West,Employed,Mobile
+2738,18–24,South West,Employed,Mobile
+2739,25–34,South West,Employed,Tablet
+2740,18–24,South South,Student,Mobile
+2741,25–34,North Central,Student,Mobile
+2742,45+,South South,Student,Desktop
+2743,25–34,South West,Employed,Desktop
+2744,25–34,South West,Employed,Desktop
+2745,45+,North Central,Student,Mobile
+2746,25–34,Other,Student,Mobile
+2747,35–44,Other,Student,Mobile
+2748,25–34,North Central,,Desktop
+2749,45+,South West,Student,Mobile
+2750,25–34,South South,Employed,Desktop
+2751,25–34,South West,Seeking work,Mobile
+2752,35–44,South South,Student,Desktop
+2753,25–34,South West,Seeking work,Mobile
+2754,35–44,South South,Student,Desktop
+2755,25–34,Other,Student,Mobile
+2756,45+,South West,Employed,Desktop
+2757,18–24,South West,Student,Mobile
+2758,35–44,Other,Employed,Mobile
+2759,18–24,South South,Employed,Mobile
+2760,25–34,North Central,Employed,Desktop
+2761,18–24,South South,Seeking work,Desktop
+2762,18–24,North Central,Student,Tablet
+2763,18–24,South South,,Mobile
+2764,18–24,South West,Employed,Mobile
+2765,25–34,Other,Seeking work,Mobile
+2766,25–34,South West,Seeking work,Desktop
+2767,18–24,North Central,Student,Mobile
+2768,45+,South South,Employed,Mobile
+2769,25–34,South South,Seeking work,Mobile
+2770,25–34,South West,Seeking work,Mobile
+2771,25–34,South South,Student,Mobile
+2772,18–24,South West,Employed,Mobile
+2773,45+,South West,Seeking work,Mobile
+2774,25–34,South West,Student,Mobile
+2775,25–34,North Central,Student,Desktop
+2776,18–24,South South,Employed,Mobile
+2777,25–34,South West,Employed,Mobile
+2778,18–24,South West,Employed,Desktop
+2779,45+,South West,Student,Desktop
+2780,25–34,South West,Seeking work,Desktop
+2781,18–24,South South,Employed,Mobile
+2782,25–34,South South,Student,Mobile
+2783,25–34,South West,Employed,Mobile
+2784,25–34,Other,Employed,Mobile
+2785,18–24,South West,Seeking work,Desktop
+2786,18–24,South West,Seeking work,Desktop
+2787,25–34,Other,Employed,Tablet
+2788,35–44,South West,Employed,Mobile
+2789,18–24,North Central,,Desktop
+2790,25–34,South West,Student,Tablet
+2791,25–34,North Central,Seeking work,Mobile
+2792,18–24,South South,Employed,Desktop
+2793,35–44,South South,Employed,Mobile
+2794,45+,South West,Student,Mobile
+2795,18–24,North Central,Employed,Desktop
+2796,35–44,South West,Seeking work,Mobile
+2797,18–24,South West,Student,Mobile
+2798,35–44,South South,Employed,Mobile
+2799,25–34,Other,Employed,Desktop
+2800,35–44,South South,Student,Mobile
+2801,35–44,South West,Seeking work,Desktop
+2802,18–24,South West,Seeking work,Mobile
+2803,25–34,North Central,Employed,Desktop
+2804,25–34,Other,Student,Desktop
+2805,18–24,South West,Student,Desktop
+2806,25–34,South South,Student,Mobile
+2807,18–24,North Central,Student,Mobile
+2808,25–34,South West,Seeking work,Tablet
+2809,25–34,North Central,Student,Mobile
+2810,25–34,South South,Employed,Mobile
+2811,25–34,North Central,Student,Desktop
+2812,18–24,South West,Student,Mobile
+2813,18–24,Other,Employed,Mobile
+2814,45+,North Central,Student,Tablet
+2815,18–24,Other,Student,Mobile
+2816,18–24,North Central,Seeking work,Mobile
+2817,25–34,North Central,Seeking work,Desktop
+2818,25–34,Other,Student,Mobile
+2819,25–34,South West,Seeking work,Mobile
+2820,25–34,South South,Student,Mobile
+2821,35–44,South West,Employed,Mobile
+2822,35–44,South West,Student,Desktop
+2823,18–24,South West,Seeking work,Desktop
+2824,18–24,South South,Employed,Mobile
+2825,25–34,South West,Employed,Desktop
+2826,25–34,South South,Student,Desktop
+2827,35–44,South South,Seeking work,Desktop
+2828,35–44,South West,Student,Mobile
+2829,25–34,Other,Student,Desktop
+2830,25–34,South West,Employed,Mobile
+2831,18–24,South West,Seeking work,Mobile
+2832,35–44,South West,Seeking work,Desktop
+2833,25–34,North Central,Seeking work,Desktop
+2834,18–24,North Central,Employed,Mobile
+2835,25–34,South South,Seeking work,Mobile
+2836,35–44,South West,Employed,Mobile
+2837,18–24,North Central,Employed,Mobile
+2838,18–24,South South,Employed,Desktop
+2839,25–34,South West,Seeking work,Mobile
+2840,25–34,North Central,Student,Mobile
+2841,25–34,South South,Employed,Desktop
+2842,18–24,Other,Seeking work,Desktop
+2843,18–24,South South,Student,Mobile
+2844,18–24,Other,Seeking work,Mobile
+2845,35–44,South West,Student,Mobile
+2846,18–24,South West,Student,Mobile
+2847,18–24,North Central,Student,Mobile
+2848,35–44,North Central,Employed,Mobile
+2849,35–44,South South,Student,Mobile
+2850,25–34,South West,Seeking work,Mobile
+2851,18–24,Other,Seeking work,Desktop
+2852,18–24,South West,Seeking work,Mobile
+2853,25–34,North Central,Student,Mobile
+2854,18–24,South West,Employed,Mobile
+2855,45+,South South,,Mobile
+2856,18–24,South West,Student,Mobile
+2857,25–34,North Central,Employed,Desktop
+2858,35–44,South South,Employed,Mobile
+2859,25–34,South South,Student,Mobile
+2860,18–24,Other,Student,Desktop
+2861,25–34,Other,Employed,Desktop
+2862,18–24,North Central,Student,Desktop
+2863,25–34,North Central,Student,Desktop
+2864,25–34,South South,Employed,Mobile
+2865,25–34,South West,Student,Desktop
+2866,25–34,South West,Employed,Mobile
+2867,18–24,North Central,Student,Mobile
+2868,35–44,South West,Employed,Mobile
+2869,25–34,North Central,Seeking work,Mobile
+2870,25–34,Other,Student,Mobile
+2871,25–34,South West,Student,Mobile
+2872,25–34,South South,Employed,Mobile
+2873,25–34,South West,Employed,Mobile
+2874,18–24,Other,Seeking work,Desktop
+2875,18–24,South South,Employed,Mobile
+2876,35–44,South West,Student,Mobile
+2877,25–34,South South,Student,Mobile
+2878,25–34,South West,Employed,Mobile
+2879,35–44,North Central,Student,Mobile
+2880,25–34,South West,Employed,Tablet
+2881,25–34,South West,Employed,Mobile
+2882,25–34,North Central,Student,Desktop
+2883,35–44,South South,Seeking work,Mobile
+2884,18–24,South South,Seeking work,Mobile
+2885,45+,Other,Student,Mobile
+2886,25–34,Other,Employed,Mobile
+2887,18–24,South South,Seeking work,Mobile
+2888,18–24,North Central,Student,Mobile
+2889,25–34,North Central,Student,Desktop
+2890,18–24,South West,,Mobile
+2891,25–34,Other,Student,Mobile
+2892,35–44,South West,Student,Mobile
+2893,18–24,South South,Seeking work,Mobile
+2894,25–34,Other,Student,Mobile
+2895,18–24,South South,Employed,Desktop
+2896,18–24,South South,Seeking work,Desktop
+2897,25–34,South South,Employed,Mobile
+2898,18–24,Other,Employed,Mobile
+2899,45+,North Central,Student,Desktop
+2900,45+,South West,Employed,Desktop
+2901,18–24,South West,Employed,Mobile
+2902,25–34,South West,Student,Mobile
+2903,18–24,South West,Student,Mobile
+2904,35–44,South South,Seeking work,Desktop
+2905,18–24,South South,Employed,Tablet
+2906,25–34,South West,Student,Mobile
+2907,18–24,Other,Employed,Mobile
+2908,25–34,South West,Employed,Desktop
+2909,45+,South West,Employed,Tablet
+2910,35–44,South West,,Mobile
+2911,18–24,South South,Seeking work,Mobile
+2912,25–34,South West,,Desktop
+2913,18–24,Other,Employed,Mobile
+2914,18–24,South West,Seeking work,Desktop
+2915,25–34,South West,Student,Mobile
+2916,18–24,North Central,Seeking work,Desktop
+2917,35–44,South South,Student,Desktop
+2918,18–24,South West,Employed,Desktop
+2919,25–34,South South,Seeking work,Mobile
+2920,18–24,South South,Seeking work,Mobile
+2921,45+,North Central,Employed,Mobile
+2922,25–34,South West,Student,Desktop
+2923,25–34,South South,Employed,Mobile
+2924,25–34,South West,Employed,Mobile
+2925,45+,South West,Employed,Desktop
+2926,18–24,Other,Employed,Desktop
+2927,18–24,South West,Employed,Desktop
+2928,25–34,South West,Employed,Desktop
+2929,35–44,South South,Employed,Mobile
+2930,18–24,South South,Student,Mobile
+2931,18–24,South West,Seeking work,Mobile
+2932,35–44,South West,Employed,Mobile
+2933,18–24,South South,Student,Mobile
+2934,18–24,South West,Seeking work,Desktop
+2935,25–34,South West,Seeking work,Desktop
+2936,25–34,Other,Employed,Mobile
+2937,25–34,South South,Employed,Mobile
+2938,25–34,Other,Student,Desktop
+2939,25–34,South South,Student,Mobile
+2940,25–34,South South,Employed,Desktop
+2941,35–44,South West,Student,Desktop
+2942,18–24,South South,Student,Mobile
+2943,18–24,South West,,Mobile
+2944,25–34,North Central,Student,Mobile
+2945,25–34,South South,Employed,Mobile
+2946,25–34,North Central,Employed,Desktop
+2947,25–34,Other,Seeking work,Tablet
+2948,25–34,South West,Employed,Mobile
+2949,25–34,North Central,Seeking work,Mobile
+2950,35–44,Other,Seeking work,Tablet
+2951,25–34,North Central,Seeking work,Desktop
+2952,25–34,South South,Seeking work,Mobile
+2953,18–24,North Central,Employed,Desktop
+2954,45+,South West,Student,Mobile
+2955,25–34,South West,Seeking work,Desktop
+2956,45+,South South,Employed,Desktop
+2957,35–44,South West,Student,Desktop
+2958,18–24,North Central,Student,Desktop
+2959,25–34,North Central,Student,Mobile
+2960,25–34,South West,Seeking work,Mobile
+2961,18–24,South West,Employed,Tablet
+2962,18–24,South South,Employed,Desktop
+2963,25–34,North Central,,Mobile
+2964,25–34,Other,Employed,Mobile
+2965,18–24,South West,,Mobile
+2966,25–34,South South,Seeking work,Mobile
+2967,25–34,Other,Seeking work,Mobile
+2968,35–44,South West,Employed,Mobile
+2969,18–24,Other,Seeking work,Mobile
+2970,25–34,South West,Student,Desktop
+2971,18–24,South West,Student,Mobile
+2972,25–34,South West,Seeking work,Mobile
+2973,25–34,South West,Employed,Mobile
+2974,25–34,South West,Student,Desktop
+2975,35–44,South South,Student,Mobile
+2976,18–24,South West,Student,Desktop
+2977,25–34,South South,Student,Desktop
+2978,35–44,South West,Employed,Mobile
+2979,18–24,North Central,Student,Desktop
+2980,18–24,South South,Employed,Mobile
+2981,18–24,South South,Employed,Mobile
+2982,18–24,South West,Employed,Desktop
+2983,25–34,South South,Student,Mobile
+2984,45+,South South,Seeking work,Mobile
+2985,25–34,South South,Student,Mobile
+2986,25–34,South West,Employed,Desktop
+2987,25–34,South South,Student,Tablet
+2988,18–24,South South,Seeking work,Mobile
+2989,18–24,Other,Student,Mobile
+2990,45+,South West,Student,Mobile
+2991,18–24,South West,Employed,Mobile
+2992,18–24,North Central,Employed,Mobile
+2993,25–34,South South,Employed,Tablet
+2994,25–34,South South,Seeking work,Mobile
+2995,18–24,South West,Student,Mobile
+2996,25–34,South West,Seeking work,Mobile
+2997,25–34,South West,Seeking work,Mobile
+2998,25–34,North Central,Employed,Mobile
+2999,45+,South South,Employed,Mobile
+3000,35–44,South South,Student,Mobile
+3001,18–24,Other,Seeking work,Mobile
+3002,35–44,South South,Student,Mobile
+3003,18–24,South South,Employed,Mobile
+3004,25–34,South South,Employed,Desktop
+3005,25–34,South West,Student,Desktop
+3006,18–24,South West,Employed,Mobile
+3007,25–34,South West,Student,Desktop
+3008,25–34,South West,Student,Mobile
+3009,18–24,North Central,Student,Mobile
+3010,25–34,North Central,Employed,Mobile
+3011,25–34,North Central,,Mobile
+3012,25–34,North Central,Student,Mobile
+3013,18–24,South West,Student,Mobile
+3014,18–24,North Central,Employed,Mobile
+3015,25–34,South West,Seeking work,Desktop
+3016,25–34,Other,Student,Desktop
+3017,25–34,South South,,Mobile
+3018,18–24,South West,Employed,Desktop
+3019,18–24,South West,Seeking work,Desktop
+3020,25–34,South West,Seeking work,Mobile
+3021,18–24,North Central,Student,Desktop
+3022,25–34,South West,Seeking work,Desktop
+3023,25–34,North Central,Employed,Desktop
+3024,25–34,Other,Employed,Desktop
+3025,35–44,South West,Student,Mobile
+3026,45+,South South,Employed,Desktop
+3027,25–34,South West,Seeking work,Mobile
+3028,25–34,South West,Student,Mobile
+3029,18–24,South South,Student,Desktop
+3030,45+,South South,Employed,Desktop
+3031,25–34,North Central,Student,Tablet
+3032,18–24,Other,Student,Mobile
+3033,25–34,South West,Student,Tablet
+3034,35–44,South South,Student,Mobile
+3035,35–44,Other,Employed,Desktop
+3036,18–24,South West,Seeking work,Mobile
+3037,18–24,Other,Student,Mobile
+3038,25–34,Other,Seeking work,Mobile
+3039,18–24,South West,Employed,Mobile
+3040,18–24,South South,Student,Mobile
+3041,35–44,South South,Employed,Mobile
+3042,18–24,South South,Student,Mobile
+3043,35–44,North Central,Seeking work,Desktop
+3044,35–44,North Central,Seeking work,Mobile
+3045,35–44,South South,Student,Mobile
+3046,25–34,North Central,Seeking work,Mobile
+3047,45+,North Central,Employed,Mobile
+3048,25–34,South West,Employed,Desktop
+3049,18–24,South West,Student,Mobile
+3050,35–44,South West,Employed,Desktop
+3051,25–34,South West,Seeking work,Desktop
+3052,18–24,South South,Seeking work,Mobile
+3053,18–24,South South,Employed,Desktop
+3054,18–24,South South,Employed,Desktop
+3055,25–34,South West,Student,Mobile
+3056,45+,South West,Student,Mobile
+3057,18–24,South South,Employed,Mobile
+3058,25–34,North Central,Student,Mobile
+3059,18–24,South West,Student,Mobile
+3060,25–34,Other,Employed,Desktop
+3061,25–34,South South,Student,Mobile
+3062,35–44,Other,Employed,Desktop
+3063,18–24,Other,,Mobile
+3064,35–44,South West,Student,Mobile
+3065,25–34,South West,Student,Tablet
+3066,35–44,Other,Seeking work,Mobile
+3067,45+,South West,Student,Mobile
+3068,25–34,South West,Employed,Desktop
+3069,25–34,South West,Employed,Desktop
+3070,18–24,South South,Student,Desktop
+3071,18–24,Other,Seeking work,Mobile
+3072,25–34,Other,Employed,Desktop
+3073,18–24,North Central,Student,Mobile
+3074,18–24,South West,Student,Mobile
+3075,45+,Other,Student,Desktop
+3076,25–34,North Central,Employed,Desktop
+3077,18–24,South West,Student,Mobile
+3078,18–24,Other,Employed,Mobile
+3079,35–44,North Central,Seeking work,Mobile
+3080,25–34,South West,Student,Mobile
+3081,25–34,South South,Employed,Desktop
+3082,18–24,South South,Employed,Mobile
+3083,25–34,South West,Employed,Mobile
+3084,25–34,Other,Seeking work,Desktop
+3085,25–34,South South,Student,Mobile
+3086,25–34,South West,Employed,Mobile
+3087,25–34,North Central,Student,Tablet
+3088,18–24,South West,Student,Desktop
+3089,25–34,Other,Student,Mobile
+3090,25–34,North Central,Student,Mobile
+3091,25–34,South West,Employed,Mobile
+3092,35–44,South West,,Tablet
+3093,35–44,South South,Student,Mobile
+3094,18–24,South South,Student,Mobile
+3095,25–34,Other,Student,Tablet
+3096,18–24,South West,Student,Mobile
+3097,18–24,South South,Employed,Mobile
+3098,18–24,South West,Employed,Mobile
+3099,35–44,South South,Seeking work,Desktop
+3100,35–44,North Central,Student,Mobile
+3101,25–34,South West,Student,Tablet
+3102,25–34,South West,Student,Mobile
+3103,18–24,Other,Student,Desktop
+3104,18–24,Other,Student,Desktop
+3105,25–34,South West,Seeking work,Desktop
+3106,25–34,South West,Student,Mobile
+3107,45+,South South,Employed,Mobile
+3108,18–24,South West,Employed,Mobile
+3109,25–34,South West,Employed,Desktop
+3110,35–44,South South,Student,Tablet
+3111,25–34,South West,Seeking work,Desktop
+3112,18–24,Other,Student,Mobile
+3113,18–24,South West,Employed,Mobile
+3114,25–34,South West,Employed,Tablet
+3115,18–24,South West,Employed,Desktop
+3116,35–44,South West,Student,Desktop
+3117,25–34,Other,Employed,Desktop
+3118,18–24,South West,Employed,Desktop
+3119,18–24,North Central,Employed,Desktop
+3120,18–24,North Central,Employed,Mobile
+3121,18–24,South West,Student,Desktop
+3122,18–24,South West,Employed,Mobile
+3123,25–34,South West,Student,Desktop
+3124,25–34,South West,Student,Mobile
+3125,25–34,South South,Employed,Mobile
+3126,25–34,South South,Employed,Desktop
+3127,25–34,South West,Student,Mobile
+3128,25–34,Other,Employed,Desktop
+3129,25–34,South West,Student,Mobile
+3130,35–44,North Central,Student,Mobile
+3131,18–24,South West,Employed,Desktop
+3132,18–24,South West,Employed,Mobile
+3133,35–44,South West,Employed,Desktop
+3134,45+,South South,Student,Mobile
+3135,18–24,South South,Student,Mobile
+3136,25–34,South South,Student,Desktop
+3137,25–34,North Central,Employed,Mobile
+3138,18–24,South South,Seeking work,Mobile
+3139,35–44,Other,Employed,Mobile
+3140,35–44,Other,Employed,Mobile
+3141,25–34,South South,Seeking work,Mobile
+3142,35–44,South West,Seeking work,Mobile
+3143,25–34,South West,Student,Mobile
+3144,18–24,South West,Employed,Mobile
+3145,18–24,South West,Employed,Desktop
+3146,45+,South West,Seeking work,Mobile
+3147,25–34,South South,Employed,Desktop
+3148,25–34,North Central,Employed,Mobile
+3149,18–24,Other,Employed,Desktop
+3150,35–44,North Central,Seeking work,Mobile
+3151,18–24,South West,Employed,Mobile
+3152,18–24,South West,Seeking work,Mobile
+3153,25–34,South West,Seeking work,Desktop
+3154,25–34,South South,Employed,Mobile
+3155,18–24,South West,Student,Desktop
+3156,25–34,North Central,Employed,Mobile
+3157,25–34,South South,Student,Mobile
+3158,18–24,South South,Employed,Desktop
+3159,25–34,South West,Student,Desktop
+3160,18–24,Other,Student,Mobile
+3161,18–24,South South,Seeking work,Desktop
+3162,18–24,South South,Student,Mobile
+3163,25–34,North Central,Seeking work,Desktop
+3164,18–24,North Central,Employed,Mobile
+3165,35–44,South West,Employed,Mobile
+3166,35–44,South South,Seeking work,Desktop
+3167,25–34,South West,Student,Mobile
+3168,18–24,South South,Employed,Desktop
+3169,25–34,South West,Student,Mobile
+3170,45+,South West,Student,Desktop
+3171,18–24,Other,Employed,Mobile
+3172,18–24,South West,Student,Desktop
+3173,18–24,South South,Employed,Mobile
+3174,18–24,South South,Seeking work,Mobile
+3175,45+,South West,Employed,Mobile
+3176,18–24,North Central,Student,Desktop
+3177,18–24,South South,Employed,Mobile
+3178,18–24,North Central,Seeking work,Mobile
+3179,25–34,Other,Student,Mobile
+3180,25–34,South West,Employed,Desktop
+3181,18–24,South West,Student,Mobile
+3182,18–24,Other,,Desktop
+3183,25–34,South West,Student,Mobile
+3184,18–24,South South,Employed,Desktop
+3185,25–34,South South,Employed,Mobile
+3186,25–34,South West,Employed,Mobile
+3187,18–24,South West,Employed,Desktop
+3188,25–34,North Central,Employed,Mobile
+3189,18–24,Other,Employed,Mobile
+3190,35–44,South West,Seeking work,Mobile
+3191,25–34,South West,Student,Mobile
+3192,18–24,South West,Employed,Desktop
+3193,25–34,South West,Employed,Desktop
+3194,18–24,South West,Student,Mobile
+3195,25–34,South West,Employed,Desktop
+3196,25–34,South South,Student,Desktop
+3197,35–44,Other,Employed,Desktop
+3198,18–24,South West,Seeking work,Tablet
+3199,18–24,South South,Student,Mobile
+3200,18–24,South West,Student,Tablet
+3201,25–34,South West,,Mobile
+3202,18–24,North Central,Student,Mobile
+3203,25–34,South South,Seeking work,Mobile
+3204,25–34,South South,Employed,Desktop
+3205,18–24,South West,Employed,Desktop
+3206,25–34,South West,Student,Desktop
+3207,35–44,Other,Employed,Mobile
+3208,25–34,North Central,Employed,Mobile
+3209,18–24,North Central,Student,Mobile
+3210,18–24,South West,Student,Mobile
+3211,25–34,North Central,Employed,Mobile
+3212,18–24,Other,Employed,Mobile
+3213,18–24,North Central,Employed,Desktop
+3214,25–34,South West,Employed,Mobile
+3215,25–34,South West,Employed,Desktop
+3216,25–34,South West,Employed,Mobile
+3217,18–24,South West,Employed,Mobile
+3218,25–34,South West,Employed,Mobile
+3219,25–34,Other,Employed,Mobile
+3220,18–24,Other,Student,Desktop
+3221,25–34,South West,Employed,Mobile
+3222,35–44,Other,Seeking work,Desktop
+3223,18–24,Other,Seeking work,Tablet
+3224,35–44,South West,Seeking work,Mobile
+3225,25–34,North Central,Employed,Tablet
+3226,45+,North Central,Employed,Desktop
+3227,35–44,South South,Student,Tablet
+3228,18–24,South West,Seeking work,Mobile
+3229,25–34,North Central,Employed,Mobile
+3230,25–34,South West,Employed,Mobile
+3231,18–24,South South,Employed,Mobile
+3232,35–44,South West,Student,Mobile
+3233,45+,North Central,Seeking work,Mobile
+3234,25–34,South West,Employed,Desktop
+3235,35–44,South West,Seeking work,Desktop
+3236,18–24,South South,Employed,Desktop
+3237,18–24,South South,Seeking work,Mobile
+3238,18–24,North Central,Student,Desktop
+3239,18–24,South West,Seeking work,Mobile
+3240,25–34,North Central,Student,Mobile
+3241,25–34,South West,Employed,Desktop
+3242,45+,South West,Employed,Tablet
+3243,25–34,South South,Student,Mobile
+3244,18–24,South West,Employed,Desktop
+3245,18–24,South West,Student,Mobile
+3246,18–24,South West,Employed,Desktop
+3247,35–44,North Central,Student,Mobile
+3248,35–44,South West,Student,Mobile
+3249,18–24,Other,Student,Mobile
+3250,18–24,North Central,Employed,Desktop
+3251,25–34,South West,Employed,Mobile
+3252,35–44,North Central,Student,Desktop
+3253,18–24,North Central,Employed,Mobile
+3254,25–34,South South,Employed,Desktop
+3255,18–24,South South,Employed,Mobile
+3256,18–24,South West,Seeking work,Mobile
+3257,25–34,South West,Employed,Mobile
+3258,25–34,North Central,Student,Desktop
+3259,25–34,Other,Seeking work,Mobile
+3260,25–34,South West,Employed,Desktop
+3261,18–24,South West,Employed,Desktop
+3262,25–34,North Central,Student,Mobile
+3263,18–24,South South,Seeking work,Mobile
+3264,25–34,North Central,Student,Tablet
+3265,18–24,South South,Student,Mobile
+3266,35–44,Other,Employed,Tablet
+3267,25–34,South West,Employed,Mobile
+3268,25–34,South South,Seeking work,Mobile
+3269,25–34,Other,Employed,Mobile
+3270,18–24,South West,,Mobile
+3271,25–34,Other,Student,Mobile
+3272,25–34,South South,Student,Mobile
+3273,25–34,North Central,Employed,Mobile
+3274,18–24,North Central,Employed,Mobile
+3275,35–44,South South,Seeking work,Desktop
+3276,25–34,South West,Seeking work,Mobile
+3277,25–34,South South,Student,Mobile
+3278,35–44,South South,Employed,Mobile
+3279,18–24,North Central,Employed,Mobile
+3280,25–34,North Central,Employed,Desktop
+3281,25–34,Other,Seeking work,Mobile
+3282,18–24,North Central,Employed,Desktop
+3283,35–44,South West,Employed,Mobile
+3284,18–24,South West,Employed,Mobile
+3285,25–34,North Central,Seeking work,Desktop
+3286,25–34,South West,Employed,Mobile
+3287,25–34,South West,Employed,Mobile
+3288,25–34,South West,Seeking work,Mobile
+3289,35–44,North Central,Employed,Mobile
+3290,18–24,North Central,Employed,Mobile
+3291,25–34,North Central,Employed,Desktop
+3292,35–44,South South,Student,Desktop
+3293,45+,South South,Employed,Desktop
+3294,18–24,South West,Employed,Desktop
+3295,45+,South West,Seeking work,Mobile
+3296,35–44,South South,Employed,Desktop
+3297,18–24,South West,Student,Mobile
+3298,18–24,South South,Employed,Mobile
+3299,45+,North Central,Student,Mobile
+3300,35–44,South West,Student,Desktop
+3301,18–24,South West,Employed,Desktop
+3302,25–34,North Central,Student,Desktop
+3303,25–34,South South,Student,Mobile
+3304,18–24,Other,Seeking work,Desktop
+3305,45+,South South,Student,Desktop
+3306,25–34,South West,Seeking work,Mobile
+3307,35–44,South South,Employed,Mobile
+3308,35–44,Other,Student,Mobile
+3309,18–24,South West,Student,Mobile
+3310,25–34,South West,Student,Mobile
+3311,18–24,South South,Employed,Desktop
+3312,25–34,North Central,Student,Mobile
+3313,18–24,South West,Employed,Desktop
+3314,25–34,Other,Employed,Mobile
+3315,35–44,South West,Student,Desktop
+3316,25–34,North Central,Student,Mobile
+3317,35–44,Other,Seeking work,Desktop
+3318,25–34,South South,Seeking work,Mobile
+3319,45+,South South,Student,Desktop
+3320,25–34,South South,Employed,Mobile
+3321,35–44,North Central,Employed,Mobile
+3322,25–34,South South,Employed,Desktop
+3323,25–34,South West,Employed,Tablet
+3324,18–24,South West,Employed,Mobile
+3325,25–34,South West,Student,Desktop
+3326,25–34,South South,Seeking work,Mobile
+3327,35–44,South South,Student,Mobile
+3328,45+,South West,Seeking work,Mobile
+3329,25–34,South South,Student,Mobile
+3330,18–24,South South,Student,Tablet
+3331,35–44,South West,Employed,Mobile
+3332,35–44,South South,Student,Desktop
+3333,18–24,South West,Seeking work,Mobile
+3334,25–34,South South,Employed,Desktop
+3335,35–44,South West,Student,Mobile
+3336,25–34,South South,Employed,Desktop
+3337,18–24,South South,Student,Mobile
+3338,25–34,Other,Seeking work,Desktop
+3339,45+,South West,Student,Mobile
+3340,18–24,South South,Student,Mobile
+3341,25–34,South West,Employed,Mobile
+3342,18–24,South West,Employed,Desktop
+3343,25–34,South West,Employed,Desktop
+3344,35–44,South South,Seeking work,Desktop
+3345,25–34,Other,Seeking work,Desktop
+3346,25–34,North Central,Student,Mobile
+3347,18–24,Other,Seeking work,Mobile
+3348,35–44,South West,Student,Mobile
+3349,35–44,South South,Student,Mobile
+3350,35–44,South South,Student,Desktop
+3351,25–34,Other,Seeking work,Mobile
+3352,45+,South South,Student,Mobile
+3353,25–34,Other,Employed,Mobile
+3354,18–24,North Central,Seeking work,Mobile
+3355,25–34,South West,Employed,Mobile
+3356,18–24,North Central,Student,Mobile
+3357,18–24,South West,Employed,Mobile
+3358,35–44,South West,Seeking work,Mobile
+3359,18–24,South West,Student,Desktop
+3360,35–44,Other,Student,Mobile
+3361,35–44,South West,Student,Desktop
+3362,25–34,South West,Student,Mobile
+3363,25–34,South South,Employed,Mobile
+3364,18–24,South West,Seeking work,Desktop
+3365,18–24,South South,Employed,Mobile
+3366,18–24,South West,Employed,Mobile
+3367,18–24,South West,Student,Mobile
+3368,25–34,Other,Employed,Desktop
+3369,25–34,South South,Employed,Desktop
+3370,25–34,North Central,Student,Desktop
+3371,18–24,Other,Employed,Desktop
+3372,35–44,Other,Employed,Mobile
+3373,25–34,South West,Employed,Mobile
+3374,18–24,South West,Employed,Mobile
+3375,25–34,South West,Employed,Mobile
+3376,25–34,South West,Seeking work,Desktop
+3377,25–34,South West,Employed,Mobile
+3378,35–44,South West,Employed,Mobile
+3379,18–24,North Central,Student,Desktop
+3380,25–34,North Central,Seeking work,Mobile
+3381,45+,South West,Student,Mobile
+3382,18–24,South West,Employed,Mobile
+3383,25–34,North Central,Employed,Mobile
+3384,25–34,South South,Student,Mobile
+3385,18–24,North Central,Student,Desktop
+3386,25–34,South West,Seeking work,Mobile
+3387,25–34,South West,Employed,Desktop
+3388,18–24,South West,Student,Desktop
+3389,25–34,South West,Employed,Mobile
+3390,25–34,South West,Student,Desktop
+3391,25–34,North Central,Student,Desktop
+3392,25–34,South South,Seeking work,Mobile
+3393,35–44,North Central,Student,Mobile
+3394,25–34,South West,Student,Mobile
+3395,25–34,Other,Employed,Desktop
+3396,25–34,South West,Employed,Mobile
+3397,18–24,Other,Employed,Desktop
+3398,18–24,Other,Employed,Mobile
+3399,35–44,South West,Student,Mobile
+3400,25–34,South South,Student,Tablet
+3401,45+,South West,Seeking work,Mobile
+3402,18–24,Other,Employed,Mobile
+3403,35–44,North Central,Student,Mobile
+3404,18–24,North Central,Employed,Mobile
+3405,25–34,North Central,Seeking work,Mobile
+3406,25–34,Other,Student,Mobile
+3407,25–34,South West,Seeking work,Desktop
+3408,25–34,South South,Seeking work,Mobile
+3409,25–34,North Central,Employed,Mobile
+3410,25–34,South South,Student,Mobile
+3411,25–34,South West,Employed,Mobile
+3412,25–34,South South,Employed,Mobile
+3413,18–24,North Central,Seeking work,Mobile
+3414,35–44,South West,Student,Mobile
+3415,18–24,South South,Employed,Mobile
+3416,45+,South West,Student,Mobile
+3417,25–34,South West,Student,Mobile
+3418,25–34,South West,Seeking work,Mobile
+3419,18–24,South West,Seeking work,Desktop
+3420,18–24,South West,Employed,Mobile
+3421,35–44,South South,Seeking work,Mobile
+3422,18–24,South South,Student,Tablet
+3423,35–44,Other,Seeking work,Mobile
+3424,35–44,South West,,Mobile
+3425,25–34,South South,Seeking work,Mobile
+3426,25–34,North Central,Student,Mobile
+3427,25–34,South South,,Desktop
+3428,25–34,South West,Employed,Mobile
+3429,25–34,North Central,Employed,Mobile
+3430,18–24,North Central,Employed,Mobile
+3431,35–44,South West,Employed,Mobile
+3432,18–24,South West,Employed,Mobile
+3433,25–34,North Central,Seeking work,Desktop
+3434,18–24,North Central,Employed,Mobile
+3435,18–24,South West,Employed,Mobile
+3436,45+,South West,Employed,Mobile
+3437,25–34,South West,Student,Mobile
+3438,25–34,North Central,Seeking work,Mobile
+3439,18–24,South West,Seeking work,Mobile
+3440,25–34,Other,Employed,Mobile
+3441,25–34,Other,Student,Desktop
+3442,25–34,South South,Student,Desktop
+3443,35–44,South South,Employed,Desktop
+3444,35–44,North Central,Seeking work,Mobile
+3445,25–34,North Central,Seeking work,Mobile
+3446,35–44,South South,Seeking work,Mobile
+3447,18–24,South South,Seeking work,Desktop
+3448,18–24,South West,Student,Mobile
+3449,18–24,North Central,Employed,Mobile
+3450,35–44,South West,Student,Mobile
+3451,18–24,South West,Employed,Desktop
+3452,25–34,South West,Employed,Mobile
+3453,25–34,North Central,Seeking work,Desktop
+3454,25–34,South West,Student,Mobile
+3455,45+,North Central,Student,Mobile
+3456,18–24,South West,Seeking work,Desktop
+3457,25–34,Other,Student,Mobile
+3458,25–34,South South,Seeking work,Mobile
+3459,18–24,Other,Student,Mobile
+3460,18–24,South West,Student,Mobile
+3461,25–34,North Central,Student,Mobile
+3462,25–34,South West,Employed,Desktop
+3463,18–24,South West,Employed,Mobile
+3464,18–24,Other,Employed,Desktop
+3465,18–24,South South,Seeking work,Mobile
+3466,25–34,North Central,Student,Mobile
+3467,35–44,South West,Seeking work,Mobile
+3468,35–44,South West,Employed,Mobile
+3469,18–24,South South,Seeking work,Mobile
+3470,25–34,South South,Employed,Desktop
+3471,18–24,South West,Employed,Mobile
+3472,35–44,South West,Employed,Mobile
+3473,35–44,South West,Employed,Desktop
+3474,25–34,South South,Employed,Desktop
+3475,25–34,Other,Employed,Mobile
+3476,18–24,South West,Student,Tablet
+3477,18–24,North Central,Student,Mobile
+3478,35–44,South West,Employed,Mobile
+3479,45+,South South,Employed,Mobile
+3480,35–44,North Central,Student,Mobile
+3481,18–24,South West,Student,Mobile
+3482,18–24,South West,Employed,Desktop
+3483,35–44,South West,Seeking work,Mobile
+3484,45+,South West,Employed,Mobile
+3485,35–44,South West,Student,Tablet
+3486,18–24,North Central,Student,Mobile
+3487,25–34,South West,Student,Tablet
+3488,25–34,North Central,Seeking work,Mobile
+3489,45+,North Central,Employed,Desktop
+3490,18–24,North Central,Seeking work,Desktop
+3491,45+,South West,Student,Mobile
+3492,35–44,South South,Seeking work,Mobile
+3493,25–34,South West,Student,Mobile
+3494,35–44,South West,Employed,Mobile
+3495,18–24,South West,Employed,Desktop
+3496,18–24,South West,Seeking work,Mobile
+3497,35–44,South South,Seeking work,Mobile
+3498,25–34,North Central,Employed,Mobile
+3499,25–34,South West,Employed,Mobile
+3500,18–24,Other,Seeking work,Mobile
+3501,18–24,Other,Seeking work,Desktop
+3502,18–24,North Central,Employed,Desktop
+3503,25–34,North Central,Seeking work,Desktop
+3504,25–34,North Central,Employed,Mobile
+3505,18–24,South West,Student,Mobile
+3506,25–34,South South,Employed,Desktop
+3507,25–34,South West,Employed,Mobile
+3508,25–34,South South,,Mobile
+3509,45+,Other,Employed,Desktop
+3510,25–34,South West,Student,Mobile
+3511,18–24,North Central,Seeking work,Desktop
+3512,25–34,South West,Employed,Mobile
+3513,18–24,North Central,Student,Mobile
+3514,18–24,South West,Student,Mobile
+3515,45+,Other,Employed,Mobile
+3516,18–24,South South,Employed,Desktop
+3517,25–34,Other,Employed,Desktop
+3518,18–24,North Central,Student,Mobile
+3519,18–24,South West,Seeking work,Desktop
+3520,18–24,North Central,Employed,Desktop
+3521,18–24,South South,Employed,Desktop
+3522,18–24,South South,Employed,Desktop
+3523,18–24,North Central,Employed,Desktop
+3524,25–34,South West,Employed,Mobile
+3525,18–24,South West,Employed,Mobile
+3526,35–44,South West,Employed,Mobile
+3527,18–24,South South,Employed,Mobile
+3528,25–34,South South,Employed,Mobile
+3529,25–34,North Central,Student,Mobile
+3530,35–44,North Central,Employed,Mobile
+3531,18–24,Other,Student,Mobile
+3532,25–34,Other,Employed,Tablet
+3533,18–24,South West,Employed,Desktop
+3534,18–24,South South,Seeking work,Mobile
+3535,45+,Other,Student,Mobile
+3536,18–24,South West,Employed,Mobile
+3537,25–34,South South,Student,Mobile
+3538,25–34,North Central,Student,Desktop
+3539,18–24,South West,Seeking work,Mobile
+3540,35–44,North Central,Student,Desktop
+3541,25–34,Other,Employed,Mobile
+3542,18–24,South West,Student,Desktop
+3543,18–24,South West,Employed,Desktop
+3544,35–44,Other,Seeking work,Mobile
+3545,35–44,South South,Employed,Desktop
+3546,25–34,Other,Student,Desktop
+3547,25–34,South West,Employed,Desktop
+3548,45+,Other,Student,Mobile
+3549,35–44,South West,Seeking work,Mobile
+3550,25–34,South South,Student,Mobile
+3551,25–34,South West,Seeking work,Mobile
+3552,35–44,North Central,Student,Tablet
+3553,25–34,South West,Student,Mobile
+3554,18–24,South West,Student,Desktop
+3555,18–24,South West,Student,Desktop
+3556,25–34,South West,Seeking work,Desktop
+3557,35–44,South South,Seeking work,Mobile
+3558,18–24,Other,Employed,Mobile
+3559,25–34,South South,Employed,Mobile
+3560,18–24,South West,Employed,Desktop
+3561,35–44,South West,Seeking work,Desktop
+3562,25–34,South West,Student,Mobile
+3563,25–34,South West,Employed,Mobile
+3564,35–44,South South,Employed,Desktop
+3565,18–24,South South,,Mobile
+3566,45+,South West,Student,Desktop
+3567,35–44,South West,Seeking work,Desktop
+3568,45+,South West,Employed,Desktop
+3569,45+,South West,Student,Desktop
+3570,25–34,South West,Employed,Desktop
+3571,18–24,South West,Student,Desktop
+3572,25–34,North Central,Seeking work,Mobile
+3573,18–24,Other,Employed,Mobile
+3574,25–34,South South,Student,Mobile
+3575,35–44,South West,Student,Mobile
+3576,25–34,South West,,Mobile
+3577,35–44,South West,Student,Mobile
+3578,35–44,South West,Seeking work,Mobile
+3579,25–34,North Central,,Mobile
+3580,35–44,South West,Student,Desktop
+3581,18–24,Other,,Mobile
+3582,18–24,South West,Employed,Desktop
+3583,45+,South South,Seeking work,Mobile
+3584,18–24,South West,Student,Mobile
+3585,25–34,South West,Employed,Desktop
+3586,45+,South West,Student,Desktop
+3587,35–44,Other,Student,Mobile
+3588,25–34,South South,Student,Mobile
+3589,25–34,North Central,Seeking work,Mobile
+3590,25–34,South South,Student,Desktop
+3591,35–44,South West,Employed,Mobile
+3592,35–44,South South,Employed,Mobile
+3593,25–34,South West,Employed,Mobile
+3594,25–34,South West,Student,Mobile
+3595,18–24,South West,Student,Desktop
+3596,18–24,North Central,Employed,Mobile
+3597,18–24,North Central,Student,Desktop
+3598,35–44,South West,Student,Desktop
+3599,18–24,Other,Employed,Desktop
+3600,35–44,Other,Employed,Mobile
+3601,18–24,South West,Student,Mobile
+3602,18–24,South South,Seeking work,Mobile
+3603,18–24,South West,Student,Mobile
+3604,18–24,North Central,Seeking work,Mobile
+3605,35–44,South West,Seeking work,Desktop
+3606,25–34,South South,Employed,Mobile
+3607,18–24,North Central,Employed,Desktop
+3608,25–34,South West,Employed,Mobile
+3609,45+,Other,Employed,Desktop
+3610,18–24,Other,Employed,Mobile
+3611,18–24,Other,Employed,Desktop
+3612,25–34,South West,Student,Desktop
+3613,18–24,South West,Student,Desktop
+3614,25–34,South South,Student,Desktop
+3615,18–24,South South,Seeking work,Mobile
+3616,35–44,North Central,Employed,Mobile
+3617,25–34,North Central,Student,Desktop
+3618,45+,North Central,Student,Mobile
+3619,35–44,South West,Employed,Desktop
+3620,18–24,South West,Student,Mobile
+3621,18–24,South South,Seeking work,Mobile
+3622,25–34,Other,Student,Mobile
+3623,25–34,South West,Employed,Mobile
+3624,18–24,North Central,Student,Mobile
+3625,25–34,Other,Student,Mobile
+3626,25–34,Other,Seeking work,Mobile
+3627,18–24,North Central,Student,Mobile
+3628,25–34,Other,Student,Mobile
+3629,25–34,South West,Seeking work,Desktop
+3630,35–44,South West,Employed,Mobile
+3631,18–24,South South,Student,Desktop
+3632,18–24,South West,Employed,Desktop
+3633,25–34,South South,Employed,Mobile
+3634,25–34,South West,Employed,Mobile
+3635,18–24,South West,Seeking work,Desktop
+3636,25–34,South West,Employed,Mobile
+3637,35–44,South West,Student,Desktop
+3638,25–34,South South,Employed,Mobile
+3639,18–24,South West,Employed,Tablet
+3640,25–34,Other,Seeking work,Mobile
+3641,18–24,Other,Employed,Desktop
+3642,45+,South South,Seeking work,Mobile
+3643,35–44,North Central,Employed,Mobile
+3644,45+,Other,Employed,Mobile
+3645,25–34,South West,Seeking work,Mobile
+3646,35–44,South South,Student,Mobile
+3647,25–34,South West,Employed,Desktop
+3648,45+,South South,Student,Mobile
+3649,25–34,South West,Student,Mobile
+3650,35–44,South West,Seeking work,Desktop
+3651,35–44,South West,Employed,Mobile
+3652,18–24,South West,Employed,Desktop
+3653,25–34,South West,Student,Desktop
+3654,35–44,North Central,Student,Desktop
+3655,18–24,North Central,Employed,Mobile
+3656,25–34,South West,Student,Desktop
+3657,18–24,North Central,Employed,Desktop
+3658,25–34,North Central,Student,Mobile
+3659,18–24,South West,Seeking work,Desktop
+3660,18–24,South West,Employed,Mobile
+3661,25–34,North Central,Student,Mobile
+3662,18–24,South West,Student,Desktop
+3663,25–34,South West,Employed,Mobile
+3664,18–24,Other,Student,Mobile
+3665,25–34,South West,Employed,Mobile
+3666,18–24,South South,Employed,Desktop
+3667,35–44,South South,Employed,Desktop
+3668,18–24,South West,Employed,Desktop
+3669,25–34,South South,Employed,Desktop
+3670,35–44,South South,Student,Desktop
+3671,25–34,South West,Student,Desktop
+3672,35–44,North Central,Employed,Mobile
+3673,25–34,South West,Employed,Mobile
+3674,18–24,South South,Seeking work,Desktop
+3675,18–24,Other,,Mobile
+3676,25–34,South South,Student,Mobile
+3677,18–24,North Central,Employed,Desktop
+3678,45+,South West,Seeking work,Mobile
+3679,25–34,South West,Employed,Mobile
+3680,35–44,South South,Employed,Mobile
+3681,25–34,South West,Seeking work,Mobile
+3682,18–24,North Central,Student,Mobile
+3683,18–24,North Central,Employed,Desktop
+3684,25–34,South South,Seeking work,Desktop
+3685,18–24,South South,Employed,Mobile
+3686,35–44,South West,Student,Mobile
+3687,18–24,South South,Seeking work,Mobile
+3688,25–34,South West,Student,Mobile
+3689,18–24,South South,Student,Tablet
+3690,25–34,South West,Seeking work,Desktop
+3691,35–44,South West,Employed,Tablet
+3692,25–34,South West,Employed,Desktop
+3693,18–24,Other,Employed,Mobile
+3694,35–44,South West,Employed,Mobile
+3695,25–34,South South,Seeking work,Tablet
+3696,25–34,South West,Seeking work,Mobile
+3697,25–34,North Central,Seeking work,Mobile
+3698,35–44,North Central,Student,Desktop
+3699,45+,South West,Seeking work,Mobile
+3700,25–34,Other,Employed,Desktop
+3701,35–44,South South,Student,Mobile
+3702,45+,South South,Student,Mobile
+3703,35–44,South West,Student,Mobile
+3704,25–34,North Central,,Mobile
+3705,45+,South West,Student,Desktop
+3706,25–34,North Central,Seeking work,Desktop
+3707,18–24,South West,Student,Mobile
+3708,45+,Other,Employed,Mobile
+3709,25–34,South South,Employed,Desktop
+3710,18–24,South West,Student,Desktop
+3711,25–34,South West,Employed,Mobile
+3712,25–34,North Central,Student,Desktop
+3713,18–24,South West,Seeking work,Mobile
+3714,45+,Other,Employed,Mobile
+3715,45+,South South,Employed,Mobile
+3716,25–34,Other,Seeking work,Desktop
+3717,35–44,South West,Employed,Desktop
+3718,45+,North Central,Employed,Mobile
+3719,35–44,South West,Student,Desktop
+3720,45+,Other,Student,Mobile
+3721,18–24,South West,Employed,Mobile
+3722,18–24,South South,Student,Mobile
+3723,25–34,South South,Employed,Mobile
+3724,18–24,South South,Student,Mobile
+3725,35–44,North Central,Employed,Desktop
+3726,25–34,South South,Seeking work,Mobile
+3727,25–34,South West,Employed,Desktop
+3728,18–24,Other,Employed,Desktop
+3729,18–24,South West,Student,Desktop
+3730,25–34,South West,Employed,Mobile
+3731,35–44,South West,Student,Desktop
+3732,25–34,North Central,Employed,Mobile
+3733,18–24,South West,Student,Mobile
+3734,35–44,Other,Student,Mobile
+3735,35–44,South South,Student,Tablet
+3736,25–34,North Central,Employed,Desktop
+3737,18–24,South West,Employed,Mobile
+3738,25–34,South West,Employed,Mobile
+3739,18–24,South West,Student,Mobile
+3740,25–34,North Central,Student,Desktop
+3741,18–24,Other,Employed,Mobile
+3742,18–24,South West,Employed,Desktop
+3743,25–34,South South,Seeking work,Mobile
+3744,18–24,South West,Student,Mobile
+3745,18–24,South West,Employed,Mobile
+3746,25–34,South West,Employed,Mobile
+3747,18–24,South West,Employed,Desktop
+3748,25–34,Other,Employed,Mobile
+3749,18–24,South West,Employed,Mobile
+3750,25–34,South West,Student,Mobile
+3751,45+,North Central,Student,Desktop
+3752,18–24,South West,Student,Mobile
+3753,35–44,Other,Student,Mobile
+3754,25–34,Other,Seeking work,Desktop
+3755,45+,South West,Student,Desktop
+3756,25–34,Other,Student,Desktop
+3757,35–44,South South,Seeking work,Mobile
+3758,35–44,South South,Employed,Desktop
+3759,18–24,South West,Employed,Desktop
+3760,25–34,South West,Student,Desktop
+3761,35–44,South West,Student,Mobile
+3762,18–24,South West,Student,Desktop
+3763,25–34,South West,Student,Desktop
+3764,18–24,South South,Employed,Mobile
+3765,25–34,South South,Seeking work,Desktop
+3766,18–24,North Central,Seeking work,Mobile
+3767,25–34,South South,Student,Mobile
+3768,45+,North Central,Employed,Mobile
+3769,25–34,Other,Student,Desktop
+3770,35–44,South South,Employed,Mobile
+3771,25–34,North Central,Student,Mobile
+3772,25–34,Other,Student,Mobile
+3773,35–44,South West,Employed,Mobile
+3774,25–34,Other,Seeking work,Mobile
+3775,25–34,South South,Seeking work,Mobile
+3776,25–34,South West,Employed,Mobile
+3777,35–44,South West,Student,Mobile
+3778,35–44,North Central,Employed,Mobile
+3779,25–34,South South,Seeking work,Mobile
+3780,25–34,North Central,Student,Mobile
+3781,25–34,South West,Employed,Mobile
+3782,18–24,South West,Employed,Mobile
+3783,35–44,Other,Employed,Desktop
+3784,18–24,North Central,Employed,Desktop
+3785,18–24,North Central,Student,Mobile
+3786,25–34,Other,Employed,Desktop
+3787,25–34,North Central,Seeking work,Mobile
+3788,35–44,South West,Student,Mobile
+3789,35–44,North Central,Employed,Desktop
+3790,18–24,South South,Employed,Mobile
+3791,25–34,South West,Employed,Tablet
+3792,18–24,Other,Employed,Desktop
+3793,35–44,South West,Employed,Desktop
+3794,35–44,South South,Employed,Desktop
+3795,35–44,South West,Student,Desktop
+3796,25–34,South South,Seeking work,Mobile
+3797,25–34,South West,Employed,Tablet
+3798,35–44,South South,Employed,Tablet
+3799,25–34,North Central,Student,Desktop
+3800,18–24,South West,Employed,Mobile
+3801,18–24,North Central,Seeking work,Mobile
+3802,18–24,South South,Seeking work,Desktop
+3803,35–44,South South,Student,Mobile
+3804,25–34,South South,Employed,Tablet
+3805,25–34,South South,Student,Mobile
+3806,25–34,South South,Employed,Mobile
+3807,25–34,South South,Student,Desktop
+3808,25–34,South West,Employed,Desktop
+3809,25–34,North Central,Seeking work,Mobile
+3810,25–34,Other,Student,Desktop
+3811,25–34,South West,Employed,Mobile
+3812,18–24,South West,Employed,Mobile
+3813,35–44,South West,Employed,Mobile
+3814,18–24,South West,Employed,Desktop
+3815,25–34,North Central,Student,Mobile
+3816,18–24,South South,Seeking work,Mobile
+3817,35–44,South South,Seeking work,Mobile
+3818,25–34,North Central,Student,Mobile
+3819,35–44,South West,Student,Desktop
+3820,25–34,Other,Student,Mobile
+3821,45+,South South,Student,Mobile
+3822,18–24,South West,Employed,Mobile
+3823,18–24,South South,Student,Desktop
+3824,25–34,North Central,Student,Desktop
+3825,25–34,South West,Student,Tablet
+3826,25–34,Other,Student,Mobile
+3827,25–34,South West,Student,Desktop
+3828,25–34,South South,Student,Desktop
+3829,35–44,North Central,Employed,Tablet
+3830,35–44,Other,Student,Desktop
+3831,18–24,South West,Seeking work,Desktop
+3832,45+,North Central,Seeking work,Mobile
+3833,35–44,South South,Employed,Mobile
+3834,35–44,South West,Seeking work,Desktop
+3835,25–34,South West,Employed,Mobile
+3836,25–34,South West,Employed,Mobile
+3837,25–34,Other,Employed,Mobile
+3838,35–44,South South,Employed,Desktop
+3839,25–34,South West,Seeking work,Mobile
+3840,25–34,South South,Employed,Mobile
+3841,18–24,Other,Seeking work,Mobile
+3842,18–24,South West,Seeking work,Mobile
+3843,45+,South West,Employed,Mobile
+3844,25–34,South West,Seeking work,Desktop
+3845,25–34,North Central,Employed,Desktop
+3846,18–24,South West,Employed,Mobile
+3847,35–44,South West,Student,Mobile
+3848,35–44,South South,Student,Tablet
+3849,35–44,South South,Employed,Desktop
+3850,35–44,South West,Employed,Mobile
+3851,25–34,South South,Employed,Mobile
+3852,25–34,South West,Student,Mobile
+3853,18–24,Other,Seeking work,Desktop
+3854,18–24,South West,Student,Desktop
+3855,35–44,South South,,Desktop
+3856,18–24,Other,Student,Desktop
+3857,35–44,South West,Seeking work,Mobile
+3858,18–24,North Central,Seeking work,Desktop
+3859,18–24,Other,Employed,Mobile
+3860,25–34,South South,Seeking work,Mobile
+3861,18–24,North Central,Seeking work,Mobile
+3862,25–34,North Central,Employed,Mobile
+3863,25–34,South West,Employed,Mobile
+3864,18–24,North Central,Employed,Mobile
+3865,25–34,South West,Seeking work,Mobile
+3866,25–34,Other,Employed,Tablet
+3867,45+,Other,Employed,Desktop
+3868,25–34,North Central,Seeking work,Mobile
+3869,25–34,South West,Student,Mobile
+3870,25–34,South West,Student,Mobile
+3871,25–34,South South,Student,Mobile
+3872,35–44,South West,Student,Mobile
+3873,18–24,North Central,Student,Mobile
+3874,18–24,South South,Student,Mobile
+3875,25–34,South South,Employed,Desktop
+3876,35–44,South South,Student,Mobile
+3877,45+,North Central,Employed,Mobile
+3878,25–34,Other,Seeking work,Desktop
+3879,25–34,South West,Student,Mobile
+3880,25–34,South West,Student,Mobile
+3881,35–44,Other,Seeking work,Desktop
+3882,18–24,Other,Seeking work,Desktop
+3883,18–24,South South,Employed,Mobile
+3884,35–44,South West,Student,Mobile
+3885,25–34,South South,Employed,Desktop
+3886,18–24,South West,Employed,Mobile
+3887,35–44,South South,Student,Mobile
+3888,18–24,South South,Student,Mobile
+3889,45+,Other,Employed,Mobile
+3890,18–24,South South,Seeking work,Desktop
+3891,25–34,Other,Student,Desktop
+3892,25–34,Other,Seeking work,Mobile
+3893,18–24,South West,Student,Desktop
+3894,45+,South West,Student,Mobile
+3895,25–34,Other,Employed,Mobile
+3896,25–34,North Central,Employed,Mobile
+3897,18–24,North Central,Employed,Desktop
+3898,25–34,South West,Employed,Mobile
+3899,25–34,South West,Student,Mobile
+3900,35–44,South South,Employed,Mobile
+3901,25–34,South South,Employed,Mobile
+3902,18–24,South West,Student,Desktop
+3903,18–24,South West,Student,Desktop
+3904,18–24,North Central,Student,Desktop
+3905,25–34,North Central,Student,Mobile
+3906,25–34,South West,Employed,Mobile
+3907,18–24,North Central,Seeking work,Mobile
+3908,25–34,South West,Student,Mobile
+3909,25–34,South South,Employed,Desktop
+3910,35–44,South South,Employed,Mobile
+3911,45+,North Central,Seeking work,Mobile
+3912,18–24,South South,Student,Desktop
+3913,18–24,South West,Student,Mobile
+3914,25–34,South South,Student,Mobile
+3915,25–34,South South,Student,Desktop
+3916,18–24,South South,Student,Mobile
+3917,25–34,Other,Student,Desktop
+3918,25–34,South West,Employed,Desktop
+3919,18–24,South West,Seeking work,Mobile
+3920,18–24,Other,Student,Desktop
+3921,25–34,South West,Student,Mobile
+3922,18–24,North Central,Student,Mobile
+3923,18–24,South West,Employed,Desktop
+3924,35–44,North Central,Seeking work,Mobile
+3925,25–34,South South,Seeking work,Mobile
+3926,25–34,South West,Employed,Mobile
+3927,35–44,South South,Employed,Desktop
+3928,25–34,South West,Student,Mobile
+3929,35–44,South South,Employed,Desktop
+3930,25–34,South West,Student,Desktop
+3931,25–34,South South,Employed,Mobile
+3932,45+,South South,Employed,Desktop
+3933,25–34,North Central,Seeking work,Mobile
+3934,18–24,South West,Student,Desktop
+3935,35–44,South West,Student,Desktop
+3936,18–24,North Central,Student,Mobile
+3937,18–24,South West,Employed,Desktop
+3938,35–44,North Central,Student,Mobile
+3939,18–24,South West,Student,Mobile
+3940,35–44,South South,Seeking work,Mobile
+3941,18–24,South West,Employed,Mobile
+3942,25–34,North Central,Student,Mobile
+3943,25–34,South South,Student,Mobile
+3944,25–34,South West,Employed,Mobile
+3945,18–24,South West,Student,Mobile
+3946,25–34,South South,Employed,Mobile
+3947,25–34,South South,Student,Desktop
+3948,35–44,South South,Employed,Mobile
+3949,25–34,North Central,Seeking work,Desktop
+3950,35–44,North Central,Seeking work,Desktop
+3951,18–24,South South,Employed,Mobile
+3952,18–24,North Central,Student,Desktop
+3953,25–34,South South,Student,Desktop
+3954,45+,South West,Student,Desktop
+3955,18–24,South West,Student,Mobile
+3956,18–24,South South,Student,Desktop
+3957,18–24,South South,Employed,Desktop
+3958,25–34,South West,Employed,Mobile
+3959,35–44,Other,Seeking work,Mobile
+3960,25–34,South West,Student,Mobile
+3961,25–34,Other,Employed,Desktop
+3962,25–34,South West,Student,Desktop
+3963,35–44,South West,Seeking work,Mobile
+3964,25–34,South South,Student,Mobile
+3965,35–44,South West,Employed,Desktop
+3966,45+,South West,Seeking work,Desktop
+3967,25–34,Other,Employed,Mobile
+3968,25–34,North Central,Seeking work,Mobile
+3969,18–24,South South,Student,Desktop
+3970,18–24,South South,Employed,Mobile
+3971,25–34,South West,Employed,Desktop
+3972,25–34,Other,Student,Mobile
+3973,18–24,South West,Employed,Desktop
+3974,35–44,North Central,Employed,Desktop
+3975,45+,Other,Student,Desktop
+3976,18–24,South West,Seeking work,Desktop
+3977,18–24,South West,Seeking work,Desktop
+3978,25–34,South West,Employed,Mobile
+3979,25–34,South West,Student,Mobile
+3980,25–34,South South,Employed,Mobile
+3981,35–44,South West,Student,Mobile
+3982,25–34,South South,Employed,Mobile
+3983,18–24,Other,Seeking work,Desktop
+3984,25–34,South West,Employed,Mobile
+3985,18–24,South South,Employed,Mobile
+3986,45+,North Central,Seeking work,Mobile
+3987,18–24,South South,Employed,Mobile
+3988,18–24,South West,Seeking work,Mobile
+3989,25–34,South West,Student,Desktop
+3990,35–44,North Central,Employed,Desktop
+3991,45+,Other,Employed,Desktop
+3992,25–34,North Central,Seeking work,Desktop
+3993,18–24,South South,Employed,Mobile
+3994,35–44,South South,Seeking work,Mobile
+3995,35–44,South West,Student,Desktop
+3996,25–34,South West,Employed,Mobile
+3997,45+,South West,Employed,Desktop
+3998,18–24,South South,Seeking work,Mobile
+3999,25–34,South West,Student,Desktop
+4000,45+,Other,Seeking work,Desktop
+4001,18–24,South South,Employed,Desktop
+4002,25–34,North Central,Student,Mobile
+4003,25–34,North Central,Student,Desktop
+4004,35–44,South South,Seeking work,Tablet
+4005,18–24,South West,Employed,Mobile
+4006,35–44,South West,Employed,Mobile
+4007,25–34,South West,Seeking work,Desktop
+4008,35–44,North Central,Employed,Mobile
+4009,25–34,South South,Employed,Mobile
+4010,18–24,South West,Seeking work,Mobile
+4011,35–44,North Central,Employed,Mobile
+4012,18–24,South South,Employed,Desktop
+4013,18–24,South South,Student,Desktop
+4014,35–44,South South,Seeking work,Mobile
+4015,35–44,North Central,Student,Mobile
+4016,35–44,South South,Student,Mobile
+4017,25–34,South West,Employed,Mobile
+4018,25–34,South West,Student,Mobile
+4019,18–24,South South,Employed,Mobile
+4020,25–34,North Central,Student,Mobile
+4021,25–34,South South,Student,Mobile
+4022,25–34,Other,Student,Mobile
+4023,35–44,South West,Employed,Desktop
+4024,25–34,South West,Employed,Desktop
+4025,18–24,South South,Seeking work,Desktop
+4026,35–44,North Central,Seeking work,Mobile
+4027,18–24,North Central,Employed,Mobile
+4028,25–34,Other,Student,Desktop
+4029,25–34,North Central,Seeking work,Mobile
+4030,35–44,South South,Employed,Mobile
+4031,25–34,South South,Employed,Desktop
+4032,18–24,Other,Seeking work,Desktop
+4033,18–24,South West,Employed,Mobile
+4034,45+,South West,Student,Desktop
+4035,35–44,North Central,Employed,Mobile
+4036,25–34,North Central,Employed,Mobile
+4037,25–34,South West,Seeking work,Desktop
+4038,25–34,South South,,Mobile
+4039,25–34,Other,Student,Desktop
+4040,18–24,Other,Employed,Desktop
+4041,45+,South South,Seeking work,Mobile
+4042,35–44,South West,Employed,Desktop
+4043,35–44,South West,Seeking work,Mobile
+4044,18–24,South West,Employed,Tablet
+4045,18–24,South South,Student,Desktop
+4046,18–24,North Central,Student,Mobile
+4047,25–34,South West,Employed,Mobile
+4048,35–44,South West,Student,Mobile
+4049,25–34,South West,Student,Mobile
+4050,25–34,Other,Employed,Mobile
+4051,25–34,South West,Employed,Mobile
+4052,45+,South West,Employed,Desktop
+4053,25–34,South West,Student,Mobile
+4054,25–34,South West,Employed,Mobile
+4055,18–24,North Central,Employed,Tablet
+4056,25–34,South South,Seeking work,Desktop
+4057,25–34,Other,Seeking work,Mobile
+4058,25–34,North Central,Employed,Mobile
+4059,25–34,South South,Seeking work,Mobile
+4060,35–44,South West,Employed,Mobile
+4061,18–24,South West,Seeking work,Desktop
+4062,25–34,South West,Student,Mobile
+4063,18–24,South West,Employed,Mobile
+4064,18–24,South South,Employed,Mobile
+4065,25–34,North Central,Student,Mobile
+4066,18–24,South West,Seeking work,Desktop
+4067,35–44,North Central,Seeking work,Mobile
+4068,18–24,South South,Student,Mobile
+4069,25–34,North Central,Seeking work,Mobile
+4070,18–24,South West,Seeking work,Mobile
+4071,25–34,South West,Seeking work,Mobile
+4072,35–44,North Central,Student,Mobile
+4073,18–24,South South,Seeking work,Desktop
+4074,25–34,North Central,Employed,Mobile
+4075,25–34,South West,Student,Desktop
+4076,35–44,Other,Student,Mobile
+4077,35–44,South South,Seeking work,Desktop
+4078,35–44,South South,Employed,Mobile
+4079,35–44,South West,Student,Mobile
+4080,35–44,South West,Student,Mobile
+4081,25–34,South West,Employed,Mobile
+4082,25–34,North Central,Student,Mobile
+4083,35–44,North Central,Student,Mobile
+4084,18–24,South South,Employed,Mobile
+4085,35–44,South West,Seeking work,Mobile
+4086,25–34,South South,Employed,Mobile
+4087,45+,South West,Employed,Mobile
+4088,25–34,South West,Student,Mobile
+4089,18–24,South South,Seeking work,Mobile
+4090,18–24,South South,Employed,Mobile
+4091,25–34,South West,Employed,Mobile
+4092,25–34,South South,,Mobile
+4093,18–24,Other,,Mobile
+4094,35–44,South West,Seeking work,Desktop
+4095,18–24,South South,Student,Desktop
+4096,18–24,North Central,Seeking work,Mobile
+4097,25–34,North Central,Seeking work,Mobile
+4098,45+,North Central,Employed,Tablet
+4099,35–44,South West,,Desktop
+4100,18–24,South West,Student,Desktop
+4101,25–34,Other,Student,Desktop
+4102,35–44,North Central,Employed,Mobile
+4103,25–34,South West,Employed,Desktop
+4104,25–34,South South,Seeking work,Mobile
+4105,18–24,North Central,Employed,Desktop
+4106,18–24,North Central,Student,Mobile
+4107,25–34,Other,,Desktop
+4108,45+,North Central,Employed,Mobile
+4109,18–24,North Central,Employed,Mobile
+4110,18–24,Other,Seeking work,Mobile
+4111,18–24,South South,Student,Tablet
+4112,25–34,South South,Seeking work,Desktop
+4113,18–24,South West,Student,Mobile
+4114,35–44,South South,Employed,Desktop
+4115,25–34,North Central,Employed,Mobile
+4116,35–44,North Central,Employed,Desktop
+4117,25–34,Other,Employed,Mobile
+4118,25–34,South South,Student,Mobile
+4119,18–24,North Central,Student,Desktop
+4120,35–44,Other,Student,Desktop
+4121,25–34,South West,Employed,Mobile
+4122,25–34,Other,Student,Desktop
+4123,18–24,North Central,Student,Mobile
+4124,45+,South West,Student,Mobile
+4125,45+,South South,Employed,Desktop
+4126,18–24,South West,Employed,Mobile
+4127,25–34,South South,Employed,Tablet
+4128,25–34,South South,Student,Mobile
+4129,35–44,South West,,Desktop
+4130,25–34,Other,Student,Mobile
+4131,18–24,South West,Employed,Mobile
+4132,35–44,Other,Student,Desktop
+4133,18–24,North Central,Employed,Mobile
+4134,35–44,North Central,Seeking work,Desktop
+4135,35–44,South West,Employed,Mobile
+4136,35–44,Other,Student,Mobile
+4137,25–34,South West,Employed,Mobile
+4138,35–44,South South,Employed,Mobile
+4139,18–24,North Central,Student,Tablet
+4140,35–44,South South,Student,Mobile
+4141,18–24,South South,Employed,Mobile
+4142,25–34,South West,Student,Desktop
+4143,18–24,South South,Student,Mobile
+4144,45+,South West,Student,Mobile
+4145,35–44,South West,Employed,Mobile
+4146,45+,South South,Employed,Desktop
+4147,25–34,South West,Employed,Desktop
+4148,18–24,Other,Seeking work,Desktop
+4149,45+,South South,Student,Mobile
+4150,45+,Other,Employed,Mobile
+4151,45+,South West,Seeking work,Desktop
+4152,25–34,North Central,Employed,Desktop
+4153,25–34,South West,Employed,Mobile
+4154,18–24,South South,Employed,Desktop
+4155,25–34,Other,Seeking work,Mobile
+4156,35–44,South West,Employed,Desktop
+4157,18–24,South West,Seeking work,Mobile
+4158,18–24,North Central,Student,Mobile
+4159,18–24,South South,Seeking work,Tablet
+4160,25–34,South West,Employed,Mobile
+4161,35–44,North Central,Employed,Mobile
+4162,25–34,Other,Employed,Mobile
+4163,45+,South West,Student,Desktop
+4164,45+,South South,Employed,Mobile
+4165,25–34,South South,Employed,Desktop
+4166,18–24,Other,Employed,Desktop
+4167,18–24,South South,Employed,Desktop
+4168,18–24,North Central,Employed,Mobile
+4169,35–44,South West,Employed,Mobile
+4170,25–34,South West,Employed,Mobile
+4171,35–44,Other,Seeking work,Mobile
+4172,25–34,North Central,Student,Desktop
+4173,25–34,North Central,Employed,Mobile
+4174,25–34,North Central,Employed,Desktop
+4175,25–34,Other,Student,Mobile
+4176,45+,South West,Employed,Mobile
+4177,45+,North Central,Student,Mobile
+4178,25–34,South West,Student,Desktop
+4179,45+,North Central,Student,Desktop
+4180,18–24,South South,Seeking work,Desktop
+4181,25–34,South South,Student,Desktop
+4182,25–34,South West,Employed,Desktop
+4183,25–34,Other,Student,Mobile
+4184,25–34,North Central,Student,Desktop
+4185,25–34,Other,Seeking work,Mobile
+4186,25–34,Other,Employed,Mobile
+4187,18–24,South West,Student,Mobile
+4188,45+,South South,Student,Mobile
+4189,25–34,South West,Seeking work,Desktop
+4190,25–34,South South,Seeking work,Desktop
+4191,25–34,North Central,Student,Desktop
+4192,25–34,Other,Student,Desktop
+4193,25–34,North Central,Employed,Mobile
+4194,35–44,South West,Seeking work,Mobile
+4195,18–24,South South,Employed,Mobile
+4196,25–34,South South,Student,Mobile
+4197,18–24,South West,Employed,Mobile
+4198,35–44,South West,Seeking work,Mobile
+4199,18–24,South West,Seeking work,Mobile
+4200,18–24,South West,Employed,Desktop
+4201,45+,South South,Employed,Mobile
+4202,35–44,North Central,Student,Mobile
+4203,18–24,South West,Seeking work,Mobile
+4204,25–34,North Central,Employed,Mobile
+4205,18–24,North Central,Employed,Mobile
+4206,18–24,South South,Employed,Desktop
+4207,25–34,North Central,Employed,Desktop
+4208,18–24,South West,Student,Desktop
+4209,25–34,South South,Student,Mobile
+4210,18–24,South South,Employed,Mobile
+4211,18–24,Other,Employed,Mobile
+4212,25–34,North Central,Student,Tablet
+4213,35–44,South West,Student,Mobile
+4214,18–24,South South,Student,Mobile
+4215,18–24,South West,Employed,Mobile
+4216,25–34,South West,Employed,Mobile
+4217,35–44,North Central,Student,Tablet
+4218,25–34,South West,Employed,Mobile
+4219,25–34,North Central,Employed,Mobile
+4220,18–24,South South,Student,Desktop
+4221,25–34,South South,Employed,Mobile
+4222,18–24,North Central,Student,Mobile
+4223,25–34,South South,Student,Mobile
+4224,25–34,South South,Employed,Mobile
+4225,25–34,South West,Employed,Mobile
+4226,35–44,North Central,Seeking work,Desktop
+4227,18–24,South West,Student,Mobile
+4228,25–34,North Central,Employed,Desktop
+4229,18–24,North Central,Student,Mobile
+4230,25–34,North Central,Seeking work,Mobile
+4231,25–34,South West,Employed,Desktop
+4232,35–44,North Central,Employed,Mobile
+4233,45+,South West,Student,Mobile
+4234,25–34,South West,Employed,Desktop
+4235,18–24,South West,Student,Mobile
+4236,25–34,South West,Employed,Desktop
+4237,25–34,South West,Seeking work,Desktop
+4238,35–44,South West,Student,Mobile
+4239,18–24,South West,Student,Desktop
+4240,25–34,South West,Seeking work,Desktop
+4241,18–24,Other,Employed,Mobile
+4242,18–24,South West,Employed,Mobile
+4243,35–44,South West,Employed,Mobile
+4244,25–34,North Central,Student,Desktop
+4245,25–34,South South,Employed,Desktop
+4246,35–44,South West,Seeking work,Mobile
+4247,25–34,North Central,Seeking work,Mobile
+4248,35–44,South West,Student,Desktop
+4249,18–24,South West,Employed,Mobile
+4250,18–24,South West,Employed,Desktop
+4251,35–44,South South,Student,Mobile
+4252,25–34,South West,Student,Mobile
+4253,25–34,South South,Seeking work,Desktop
+4254,25–34,South West,Employed,Tablet
+4255,25–34,Other,Employed,Desktop
+4256,18–24,Other,,Mobile
+4257,35–44,North Central,Student,Desktop
+4258,45+,South South,Student,Mobile
+4259,25–34,South West,Seeking work,Mobile
+4260,25–34,South South,Student,Desktop
+4261,45+,South West,Employed,Mobile
+4262,25–34,Other,Employed,Desktop
+4263,35–44,South South,Student,Mobile
+4264,25–34,South South,Seeking work,Mobile
+4265,18–24,Other,Student,Mobile
+4266,18–24,North Central,Student,Mobile
+4267,18–24,South South,Student,Mobile
+4268,25–34,South West,Student,Desktop
+4269,35–44,Other,Employed,Desktop
+4270,35–44,South South,Student,Desktop
+4271,45+,South West,Seeking work,Desktop
+4272,18–24,North Central,Employed,Desktop
+4273,45+,South West,Student,Mobile
+4274,18–24,South South,Seeking work,Desktop
+4275,25–34,South West,Student,Desktop
+4276,25–34,North Central,Employed,Mobile
+4277,35–44,Other,Employed,Tablet
+4278,18–24,South West,Employed,Mobile
+4279,35–44,South West,Seeking work,Desktop
+4280,25–34,South West,Employed,Mobile
+4281,18–24,South West,Student,Mobile
+4282,45+,Other,Seeking work,Desktop
+4283,18–24,South South,Student,Mobile
+4284,18–24,South West,Employed,Mobile
+4285,35–44,South West,Seeking work,Desktop
+4286,35–44,South West,Seeking work,Mobile
+4287,35–44,Other,Student,Desktop
+4288,25–34,North Central,Employed,Desktop
+4289,25–34,South West,Employed,Desktop
+4290,25–34,South West,Employed,Mobile
+4291,18–24,South South,Employed,Mobile
+4292,35–44,Other,Student,Desktop
+4293,18–24,South South,Student,Desktop
+4294,25–34,North Central,Student,Desktop
+4295,18–24,South South,Employed,Mobile
+4296,18–24,North Central,Student,Desktop
+4297,35–44,Other,Employed,Mobile
+4298,18–24,South West,Student,Mobile
+4299,45+,South South,Employed,Desktop
+4300,45+,South South,Seeking work,Desktop
+4301,45+,Other,Employed,Mobile
+4302,18–24,North Central,Employed,Mobile
+4303,25–34,North Central,Student,Mobile
+4304,25–34,South West,Student,Mobile
+4305,18–24,South South,Employed,Mobile
+4306,25–34,South South,Employed,Mobile
+4307,18–24,North Central,Seeking work,Mobile
+4308,45+,South South,Employed,Mobile
+4309,25–34,South West,Employed,Mobile
+4310,18–24,South West,Student,Mobile
+4311,18–24,South South,Student,Mobile
+4312,18–24,South West,Employed,Tablet
+4313,18–24,South West,Employed,Mobile
+4314,45+,South West,Employed,Mobile
+4315,35–44,South West,Student,Mobile
+4316,35–44,South West,,Mobile
+4317,35–44,Other,Seeking work,Mobile
+4318,25–34,South South,Employed,Desktop
+4319,25–34,North Central,Employed,Mobile
+4320,35–44,South West,Seeking work,Mobile
+4321,18–24,South West,Student,Desktop
+4322,35–44,South West,Seeking work,Desktop
+4323,18–24,South West,Student,Mobile
+4324,18–24,South West,Seeking work,Desktop
+4325,25–34,South West,Student,Desktop
+4326,25–34,South West,Student,Mobile
+4327,25–34,South West,,Mobile
+4328,25–34,South South,Seeking work,Desktop
+4329,18–24,Other,Employed,Mobile
+4330,35–44,South West,Employed,Desktop
+4331,45+,South West,Employed,Desktop
+4332,25–34,Other,Student,Mobile
+4333,45+,North Central,Employed,Mobile
+4334,25–34,North Central,Student,Mobile
+4335,35–44,South West,Employed,Mobile
+4336,25–34,South West,Employed,Mobile
+4337,18–24,South West,Student,Desktop
+4338,25–34,South West,Student,Mobile
+4339,25–34,Other,Student,Mobile
+4340,18–24,South South,Employed,Mobile
+4341,25–34,South West,Employed,Mobile
+4342,18–24,South West,Student,Mobile
+4343,35–44,South West,Employed,Mobile
+4344,25–34,North Central,Employed,Desktop
+4345,25–34,South West,Student,Mobile
+4346,18–24,South West,Seeking work,Mobile
+4347,25–34,South West,Employed,Desktop
+4348,25–34,North Central,Employed,Mobile
+4349,18–24,Other,Student,Desktop
+4350,18–24,Other,Employed,Mobile
+4351,35–44,South West,Employed,Mobile
+4352,25–34,South West,Seeking work,Mobile
+4353,25–34,Other,Employed,Mobile
+4354,18–24,South West,Student,Desktop
+4355,18–24,South West,Seeking work,Mobile
+4356,25–34,South South,Employed,Mobile
+4357,25–34,South South,Employed,Mobile
+4358,25–34,North Central,Employed,Mobile
+4359,18–24,South West,Student,Mobile
+4360,45+,South West,Employed,Mobile
+4361,25–34,South West,Student,Mobile
+4362,25–34,Other,Seeking work,Mobile
+4363,35–44,South West,Employed,Mobile
+4364,35–44,South South,Student,Desktop
+4365,25–34,South West,Seeking work,Mobile
+4366,18–24,South West,Student,Mobile
+4367,18–24,North Central,Student,Desktop
+4368,25–34,South West,Employed,Mobile
+4369,25–34,Other,Employed,Mobile
+4370,35–44,South West,Employed,Desktop
+4371,25–34,South South,Employed,Desktop
+4372,18–24,South South,Employed,Tablet
+4373,18–24,Other,Employed,Mobile
+4374,18–24,South West,Seeking work,Tablet
+4375,25–34,South West,Seeking work,Mobile
+4376,35–44,South West,Student,Tablet
+4377,35–44,South West,Employed,Desktop
+4378,25–34,South West,Seeking work,Mobile
+4379,25–34,South West,Employed,Mobile
+4380,18–24,South West,Employed,Desktop
+4381,25–34,South West,Student,Mobile
+4382,25–34,South West,Seeking work,Mobile
+4383,35–44,South West,Seeking work,Mobile
+4384,18–24,South West,Employed,Mobile
+4385,35–44,South West,Employed,Mobile
+4386,18–24,North Central,Employed,Desktop
+4387,18–24,South West,Seeking work,Mobile
+4388,25–34,South South,Employed,Mobile
+4389,35–44,South West,Seeking work,Mobile
+4390,18–24,South West,Student,Mobile
+4391,18–24,Other,Employed,Mobile
+4392,35–44,South South,Student,Mobile
+4393,18–24,Other,Employed,Desktop
+4394,25–34,South West,Student,Mobile
+4395,18–24,South South,Employed,Mobile
+4396,45+,Other,Employed,Desktop
+4397,18–24,South West,Employed,Mobile
+4398,25–34,North Central,Employed,Mobile
+4399,35–44,South West,Employed,Mobile
+4400,18–24,Other,Seeking work,Mobile
+4401,25–34,North Central,Student,Desktop
+4402,18–24,South South,Seeking work,Mobile
+4403,18–24,Other,Employed,Mobile
+4404,35–44,Other,Employed,Tablet
+4405,45+,North Central,Employed,Mobile
+4406,25–34,South South,Student,Mobile
+4407,25–34,South West,Employed,Mobile
+4408,25–34,South West,Student,Mobile
+4409,35–44,South West,Student,Desktop
+4410,18–24,South South,Employed,Tablet
+4411,25–34,South South,Employed,Mobile
+4412,25–34,South West,Seeking work,Desktop
+4413,25–34,South West,Employed,Mobile
+4414,25–34,South South,Seeking work,Mobile
+4415,18–24,Other,Employed,Mobile
+4416,35–44,South West,Employed,Desktop
+4417,45+,South West,Employed,Mobile
+4418,25–34,South West,Employed,Mobile
+4419,35–44,South South,Student,Mobile
+4420,35–44,South South,Student,Desktop
+4421,35–44,South West,Student,Mobile
+4422,45+,North Central,Seeking work,Mobile
+4423,18–24,South South,Student,Mobile
+4424,35–44,Other,,Desktop
+4425,18–24,South South,Employed,Mobile
+4426,18–24,North Central,Student,Mobile
+4427,18–24,South West,Seeking work,Desktop
+4428,18–24,Other,Seeking work,Mobile
+4429,25–34,North Central,Seeking work,Mobile
+4430,18–24,South West,Student,Mobile
+4431,25–34,South South,Employed,Mobile
+4432,25–34,South West,Employed,Tablet
+4433,25–34,South West,Student,Mobile
+4434,25–34,South West,Employed,Mobile
+4435,25–34,North Central,Student,Mobile
+4436,25–34,South South,Employed,Mobile
+4437,18–24,North Central,Student,Mobile
+4438,18–24,South West,Employed,Mobile
+4439,18–24,South West,Employed,Desktop
+4440,25–34,South West,Employed,Desktop
+4441,35–44,North Central,Student,Mobile
+4442,25–34,South South,Seeking work,Mobile
+4443,25–34,South West,Employed,Mobile
+4444,18–24,South South,Employed,Mobile
+4445,18–24,South West,Employed,Desktop
+4446,18–24,North Central,Student,Mobile
+4447,18–24,South West,Student,Mobile
+4448,25–34,South South,Employed,Mobile
+4449,25–34,Other,,Desktop
+4450,18–24,North Central,Employed,Mobile
+4451,18–24,North Central,Seeking work,Mobile
+4452,18–24,South South,Seeking work,Mobile
+4453,18–24,South West,Employed,Tablet
+4454,35–44,South South,Student,Desktop
+4455,45+,South South,Student,Mobile
+4456,35–44,South West,Employed,Mobile
+4457,25–34,North Central,Employed,Desktop
+4458,18–24,South West,Student,Mobile
+4459,18–24,Other,Employed,Mobile
+4460,35–44,South West,Employed,Desktop
+4461,25–34,South West,Student,Mobile
+4462,25–34,South West,Student,Desktop
+4463,25–34,South West,Employed,Mobile
+4464,45+,South South,Seeking work,Desktop
+4465,18–24,South West,Employed,Mobile
+4466,25–34,South West,Seeking work,Mobile
+4467,35–44,North Central,Student,Tablet
+4468,18–24,South West,Seeking work,Mobile
+4469,18–24,South West,Employed,Mobile
+4470,25–34,Other,Employed,Desktop
+4471,18–24,South South,Seeking work,Mobile
+4472,35–44,South South,Student,Mobile
+4473,45+,South West,Student,Desktop
+4474,25–34,Other,Employed,Mobile
+4475,25–34,North Central,Employed,Desktop
+4476,18–24,South South,Student,Mobile
+4477,25–34,South West,Seeking work,Desktop
+4478,18–24,South West,Seeking work,Desktop
+4479,35–44,North Central,Employed,Mobile
+4480,35–44,South West,Student,Mobile
+4481,18–24,South West,Student,Mobile
+4482,25–34,South South,Seeking work,Mobile
+4483,25–34,Other,Seeking work,Desktop
+4484,35–44,Other,Seeking work,Tablet
+4485,25–34,South West,Seeking work,Mobile
+4486,18–24,Other,Employed,Mobile
+4487,18–24,South West,Student,Desktop
+4488,25–34,Other,Seeking work,Mobile
+4489,25–34,North Central,Employed,Mobile
+4490,18–24,South West,Seeking work,Mobile
+4491,25–34,South West,Seeking work,Desktop
+4492,18–24,South West,Employed,Mobile
+4493,18–24,North Central,Seeking work,Mobile
+4494,25–34,South South,Employed,Desktop
+4495,35–44,South West,Seeking work,Mobile
+4496,25–34,North Central,Employed,Mobile
+4497,18–24,South South,Employed,Mobile
+4498,18–24,South South,Employed,Mobile
+4499,25–34,Other,Employed,Desktop
+4500,25–34,South South,Employed,Mobile
+4501,25–34,South West,Employed,Desktop
+4502,18–24,South West,Employed,Desktop
+4503,18–24,South South,Seeking work,Desktop
+4504,25–34,North Central,Seeking work,Desktop
+4505,25–34,South West,Seeking work,Desktop
+4506,25–34,South West,Employed,Mobile
+4507,18–24,South West,Employed,Tablet
+4508,35–44,South West,Student,Mobile
+4509,35–44,South South,Seeking work,Mobile
+4510,45+,South West,Seeking work,Mobile
+4511,18–24,South South,Employed,Mobile
+4512,25–34,South West,Employed,Mobile
+4513,25–34,South West,Seeking work,Mobile
+4514,25–34,South West,,Mobile
+4515,35–44,South West,Student,Desktop
+4516,18–24,North Central,Employed,Mobile
+4517,18–24,North Central,Student,Desktop
+4518,25–34,South South,Employed,Mobile
+4519,25–34,South West,Seeking work,Mobile
+4520,35–44,Other,Seeking work,Mobile
+4521,35–44,South West,Employed,Desktop
+4522,18–24,North Central,Employed,Mobile
+4523,45+,South West,Employed,Desktop
+4524,18–24,North Central,Employed,Mobile
+4525,35–44,South West,Student,Mobile
+4526,25–34,Other,Seeking work,Mobile
+4527,18–24,South West,Seeking work,Mobile
+4528,25–34,South South,Employed,Mobile
+4529,18–24,North Central,Employed,Desktop
+4530,45+,Other,Seeking work,Mobile
+4531,45+,South West,Seeking work,Mobile
+4532,25–34,North Central,Student,Mobile
+4533,35–44,South West,Employed,Mobile
+4534,25–34,North Central,Employed,Mobile
+4535,35–44,South West,Employed,Desktop
+4536,25–34,South South,Student,Mobile
+4537,18–24,North Central,Student,Desktop
+4538,18–24,South West,Student,Desktop
+4539,18–24,North Central,Seeking work,Mobile
+4540,18–24,Other,Employed,Mobile
+4541,45+,North Central,Seeking work,Mobile
+4542,18–24,North Central,Seeking work,Mobile
+4543,25–34,South West,Employed,Desktop
+4544,35–44,South West,Seeking work,Desktop
+4545,25–34,South West,Employed,Mobile
+4546,25–34,South West,Student,Mobile
+4547,45+,South South,Employed,Desktop
+4548,35–44,South West,Student,Mobile
+4549,18–24,South South,Employed,Desktop
+4550,35–44,South West,Seeking work,Mobile
+4551,25–34,South West,Student,Mobile
+4552,35–44,South West,Student,Desktop
+4553,45+,North Central,Student,Mobile
+4554,18–24,South West,Student,Desktop
+4555,45+,South West,Employed,Mobile
+4556,25–34,South West,Student,Tablet
+4557,35–44,South West,Seeking work,Mobile
+4558,25–34,Other,Student,Desktop
+4559,35–44,South South,,Mobile
+4560,25–34,South West,Seeking work,Desktop
+4561,18–24,South West,Employed,Desktop
+4562,25–34,North Central,Student,Desktop
+4563,18–24,Other,Employed,Tablet
+4564,35–44,North Central,Employed,Desktop
+4565,25–34,South West,Employed,Mobile
+4566,18–24,North Central,Employed,Desktop
+4567,18–24,North Central,Employed,Desktop
+4568,25–34,South West,Student,Desktop
+4569,25–34,South West,Employed,Desktop
+4570,18–24,South South,Employed,Desktop
+4571,25–34,South South,Employed,Mobile
+4572,18–24,South West,Student,Mobile
+4573,18–24,South South,Employed,Desktop
+4574,35–44,South South,Employed,Mobile
+4575,25–34,North Central,Student,Tablet
+4576,45+,South West,Student,Mobile
+4577,45+,North Central,Employed,Mobile
+4578,25–34,South South,Student,Desktop
+4579,25–34,South West,Employed,Mobile
+4580,25–34,North Central,Seeking work,Mobile
+4581,18–24,South West,Student,Tablet
+4582,35–44,Other,Employed,Desktop
+4583,25–34,South West,Employed,Tablet
+4584,18–24,South South,Student,Mobile
+4585,18–24,South South,Employed,Mobile
+4586,18–24,South South,Employed,Desktop
+4587,25–34,South South,Employed,Mobile
+4588,25–34,South West,Student,Mobile
+4589,18–24,South South,Seeking work,Desktop
+4590,18–24,North Central,Student,Desktop
+4591,45+,Other,Student,Desktop
+4592,18–24,South West,Employed,Mobile
+4593,18–24,South West,Employed,Desktop
+4594,18–24,North Central,Employed,Mobile
+4595,25–34,Other,Employed,Mobile
+4596,45+,Other,Student,Mobile
+4597,18–24,North Central,Student,Desktop
+4598,25–34,North Central,Student,Desktop
+4599,18–24,South West,Student,Desktop
+4600,18–24,South South,Student,Mobile
+4601,18–24,North Central,Employed,Mobile
+4602,25–34,Other,Employed,Mobile
+4603,18–24,Other,Student,Mobile
+4604,25–34,Other,Employed,Mobile
+4605,18–24,South South,Employed,Mobile
+4606,18–24,South West,Employed,Mobile
+4607,35–44,South West,Seeking work,Mobile
+4608,18–24,South West,Student,Desktop
+4609,25–34,South West,Employed,Mobile
+4610,18–24,South South,Student,Tablet
+4611,25–34,Other,Student,Mobile
+4612,35–44,South South,Seeking work,Mobile
+4613,35–44,North Central,Employed,Mobile
+4614,35–44,South West,Student,Mobile
+4615,25–34,South West,Student,Mobile
+4616,35–44,South West,Student,Mobile
+4617,18–24,South West,Seeking work,Desktop
+4618,25–34,South West,Employed,Mobile
+4619,18–24,South West,Employed,Mobile
+4620,25–34,South West,Employed,Tablet
+4621,25–34,South West,Employed,Desktop
+4622,18–24,South West,Seeking work,Mobile
+4623,18–24,South South,Student,Mobile
+4624,45+,South South,Student,Mobile
+4625,25–34,North Central,Student,Mobile
+4626,18–24,South South,Student,Desktop
+4627,18–24,North Central,Employed,Mobile
+4628,35–44,South South,Employed,Desktop
+4629,25–34,North Central,Employed,Tablet
+4630,35–44,North Central,Employed,Mobile
+4631,18–24,North Central,Employed,Mobile
+4632,18–24,North Central,Employed,Desktop
+4633,18–24,Other,Seeking work,Mobile
+4634,35–44,South South,Employed,Desktop
+4635,18–24,North Central,Employed,Mobile
+4636,35–44,South West,,Mobile
+4637,18–24,South West,Student,Mobile
+4638,35–44,South South,Employed,Mobile
+4639,25–34,North Central,Seeking work,Mobile
+4640,25–34,North Central,Seeking work,Desktop
+4641,25–34,South South,Seeking work,Desktop
+4642,18–24,South South,Student,Desktop
+4643,18–24,South South,,Mobile
+4644,35–44,Other,Student,Mobile
+4645,25–34,South South,Employed,Mobile
+4646,18–24,South West,Seeking work,Mobile
+4647,25–34,South West,Seeking work,Mobile
+4648,18–24,South South,Student,Desktop
+4649,25–34,South West,Employed,Mobile
+4650,25–34,South West,Student,Desktop
+4651,18–24,South South,Student,Tablet
+4652,25–34,Other,Student,Desktop
+4653,18–24,North Central,Employed,Mobile
+4654,45+,South South,Student,Desktop
+4655,25–34,South West,Employed,Mobile
+4656,25–34,South West,Student,Desktop
+4657,35–44,South South,Employed,Mobile
+4658,18–24,South West,Employed,Desktop
+4659,18–24,Other,Student,Mobile
+4660,35–44,Other,Student,Mobile
+4661,25–34,South West,Student,Mobile
+4662,18–24,Other,Seeking work,Mobile
+4663,25–34,South South,Student,Mobile
+4664,25–34,Other,Student,Desktop
+4665,35–44,South West,Employed,Mobile
+4666,18–24,North Central,Student,Mobile
+4667,25–34,South West,Employed,Mobile
+4668,25–34,South West,Employed,Mobile
+4669,35–44,South West,Student,Mobile
+4670,25–34,South West,Employed,Mobile
+4671,25–34,South West,Student,Desktop
+4672,25–34,North Central,,Mobile
+4673,25–34,South South,Employed,Desktop
+4674,25–34,North Central,Student,Desktop
+4675,35–44,South South,Student,Mobile
+4676,18–24,South West,Employed,Desktop
+4677,25–34,South West,Seeking work,Mobile
+4678,25–34,South West,Employed,Mobile
+4679,25–34,South South,Student,Desktop
+4680,25–34,South West,Employed,Mobile
+4681,18–24,South West,Employed,Mobile
+4682,25–34,South South,Employed,Desktop
+4683,18–24,South West,Employed,Mobile
+4684,25–34,South West,Seeking work,Tablet
+4685,35–44,South West,Student,Desktop
+4686,18–24,South South,Employed,Desktop
+4687,35–44,South South,Student,Mobile
+4688,18–24,North Central,Student,Mobile
+4689,18–24,South West,Seeking work,Mobile
+4690,25–34,South West,Employed,Mobile
+4691,35–44,South West,Student,Desktop
+4692,18–24,South West,Seeking work,Mobile
+4693,35–44,Other,Employed,Desktop
+4694,35–44,North Central,Seeking work,Desktop
+4695,25–34,North Central,Seeking work,Mobile
+4696,25–34,North Central,Employed,Mobile
+4697,18–24,North Central,Employed,Desktop
+4698,25–34,South South,Seeking work,Desktop
+4699,35–44,South South,Employed,Mobile
+4700,25–34,North Central,Student,Desktop
+4701,18–24,South West,Student,Mobile
+4702,18–24,Other,Seeking work,Mobile
+4703,35–44,South South,Employed,Mobile
+4704,18–24,South South,Student,Mobile
+4705,25–34,North Central,Employed,Mobile
+4706,18–24,South South,,Mobile
+4707,35–44,South West,Seeking work,Mobile
+4708,45+,Other,Student,Mobile
+4709,18–24,South South,Employed,Desktop
+4710,35–44,Other,Employed,Mobile
+4711,25–34,Other,Employed,Mobile
+4712,35–44,South West,Seeking work,Desktop
+4713,35–44,South West,Employed,Desktop
+4714,35–44,North Central,Employed,Desktop
+4715,18–24,South West,Employed,Mobile
+4716,35–44,South West,Employed,Mobile
+4717,25–34,North Central,Student,Desktop
+4718,18–24,South South,Employed,Mobile
+4719,25–34,North Central,Employed,Mobile
+4720,25–34,South West,Employed,Mobile
+4721,18–24,South West,Student,Tablet
+4722,18–24,South South,Seeking work,Mobile
+4723,45+,Other,Seeking work,Mobile
+4724,35–44,South South,Employed,Mobile
+4725,25–34,South South,Employed,Desktop
+4726,25–34,North Central,Employed,Mobile
+4727,45+,South West,Student,Mobile
+4728,25–34,South South,Student,Desktop
+4729,18–24,North Central,Student,Mobile
+4730,25–34,Other,Seeking work,Desktop
+4731,35–44,South South,Employed,Desktop
+4732,18–24,North Central,Employed,Mobile
+4733,18–24,North Central,Employed,Tablet
+4734,25–34,Other,Employed,Tablet
+4735,18–24,South South,Student,Mobile
+4736,35–44,South West,Student,Mobile
+4737,25–34,North Central,Seeking work,Desktop
+4738,25–34,South West,Employed,Mobile
+4739,35–44,South West,Seeking work,Mobile
+4740,45+,South West,Student,Desktop
+4741,18–24,South South,Employed,Desktop
+4742,18–24,North Central,Student,Mobile
+4743,18–24,Other,Student,Mobile
+4744,25–34,North Central,Employed,Desktop
+4745,25–34,South West,Employed,Mobile
+4746,18–24,South West,Student,Mobile
+4747,35–44,North Central,Student,Mobile
+4748,18–24,South South,Student,Mobile
+4749,25–34,South South,Employed,Desktop
+4750,18–24,North Central,Employed,Mobile
+4751,18–24,North Central,Student,Mobile
+4752,25–34,South West,Employed,Desktop
+4753,18–24,South South,Employed,Desktop
+4754,25–34,South West,Student,Desktop
+4755,18–24,South West,Student,Mobile
+4756,18–24,South West,Seeking work,Mobile
+4757,18–24,South West,Student,Desktop
+4758,25–34,North Central,Seeking work,Mobile
+4759,25–34,South West,Seeking work,Desktop
+4760,18–24,South West,Employed,Mobile
+4761,18–24,South West,Employed,Mobile
+4762,18–24,South South,Student,Mobile
+4763,45+,North Central,Employed,Mobile
+4764,18–24,South South,Student,Mobile
+4765,35–44,South South,Seeking work,Desktop
+4766,18–24,North Central,Employed,Mobile
+4767,25–34,North Central,Employed,Mobile
+4768,25–34,South West,Student,Mobile
+4769,18–24,South West,Student,Mobile
+4770,18–24,Other,Student,Tablet
+4771,25–34,South West,Student,Mobile
+4772,35–44,South West,Student,Desktop
+4773,35–44,South West,Employed,Mobile
+4774,18–24,South West,Employed,Desktop
+4775,25–34,South West,Employed,Tablet
+4776,18–24,North Central,Employed,Mobile
+4777,35–44,South West,Employed,Desktop
+4778,25–34,South West,Student,Mobile
+4779,18–24,South West,Employed,Desktop
+4780,25–34,South West,Employed,Desktop
+4781,35–44,South West,Employed,Mobile
+4782,25–34,South West,Seeking work,Desktop
+4783,25–34,South West,Seeking work,Mobile
+4784,18–24,North Central,Employed,Mobile
+4785,25–34,South South,Seeking work,Desktop
+4786,25–34,Other,Employed,Desktop
+4787,18–24,South South,Seeking work,Mobile
+4788,25–34,South West,Seeking work,Mobile
+4789,18–24,South West,Employed,Mobile
+4790,45+,South West,Employed,Mobile
+4791,25–34,South South,Seeking work,Mobile
+4792,35–44,South West,Employed,Desktop
+4793,18–24,South West,Employed,Mobile
+4794,35–44,South South,Employed,Mobile
+4795,35–44,South West,Student,Mobile
+4796,45+,South South,Employed,Mobile
+4797,25–34,South South,Employed,Mobile
+4798,18–24,South South,Employed,Mobile
+4799,35–44,Other,Student,Tablet
+4800,25–34,North Central,Employed,Desktop
+4801,25–34,North Central,Employed,Mobile
+4802,25–34,North Central,Employed,Desktop
+4803,25–34,South West,Employed,Mobile
+4804,25–34,South West,Employed,Mobile
+4805,18–24,South West,Employed,Desktop
+4806,25–34,Other,Student,Desktop
+4807,25–34,South South,Student,Mobile
+4808,35–44,South West,Employed,Mobile
+4809,25–34,South West,Employed,Desktop
+4810,18–24,South South,Employed,Desktop
+4811,35–44,Other,Employed,Desktop
+4812,18–24,North Central,Student,Desktop
+4813,18–24,South West,Employed,Mobile
+4814,18–24,Other,Employed,Desktop
+4815,35–44,South West,Employed,Desktop
+4816,18–24,South West,Seeking work,Desktop
+4817,18–24,South West,Seeking work,Mobile
+4818,18–24,South West,Student,Desktop
+4819,25–34,South West,Student,Mobile
+4820,25–34,North Central,Employed,Tablet
+4821,25–34,South West,Student,Desktop
+4822,18–24,North Central,Employed,Mobile
+4823,45+,South South,Student,Mobile
+4824,25–34,South West,Student,Mobile
+4825,25–34,South West,Student,Mobile
+4826,25–34,Other,Employed,Mobile
+4827,35–44,South West,Student,Mobile
+4828,35–44,South West,Student,Mobile
+4829,25–34,Other,Student,Mobile
+4830,35–44,South West,Student,Mobile
+4831,18–24,Other,Employed,Mobile
+4832,35–44,South South,Student,Desktop
+4833,18–24,North Central,Employed,Mobile
+4834,18–24,South West,Seeking work,Desktop
+4835,25–34,Other,Employed,Mobile
+4836,35–44,North Central,Student,Mobile
+4837,18–24,South West,Employed,Mobile
+4838,45+,South South,Student,Tablet
+4839,25–34,South South,Seeking work,Mobile
+4840,25–34,South West,Student,Mobile
+4841,18–24,South South,Employed,Mobile
+4842,18–24,South South,Employed,Mobile
+4843,45+,North Central,Employed,Tablet
+4844,25–34,North Central,Employed,Mobile
+4845,25–34,South South,Employed,Mobile
+4846,45+,South West,Employed,Mobile
+4847,25–34,North Central,Employed,Mobile
+4848,18–24,South South,Employed,Mobile
+4849,25–34,Other,Seeking work,Mobile
+4850,18–24,South West,Employed,Mobile
+4851,25–34,South West,Employed,Mobile
+4852,25–34,South West,Employed,Mobile
+4853,35–44,South West,Student,Mobile
+4854,18–24,Other,Employed,Mobile
+4855,18–24,North Central,Student,Desktop
+4856,18–24,South West,Seeking work,Mobile
+4857,45+,North Central,Employed,Desktop
+4858,25–34,South West,Student,Mobile
+4859,45+,South South,Employed,Mobile
+4860,18–24,South South,Student,Mobile
+4861,18–24,South West,Seeking work,Mobile
+4862,45+,Other,Student,Mobile
+4863,25–34,South South,Student,Mobile
+4864,45+,South South,Employed,Mobile
+4865,18–24,South West,Student,Mobile
+4866,35–44,North Central,Student,Mobile
+4867,25–34,South South,Student,Mobile
+4868,25–34,South West,Student,Mobile
+4869,25–34,South South,Employed,Mobile
+4870,18–24,South South,Seeking work,Mobile
+4871,25–34,South South,Student,Mobile
+4872,18–24,South West,Seeking work,Mobile
+4873,35–44,North Central,Employed,Mobile
+4874,25–34,Other,Seeking work,Desktop
+4875,18–24,North Central,Student,Mobile
+4876,25–34,South West,Employed,Mobile
+4877,25–34,South South,Employed,Mobile
+4878,25–34,South West,Employed,Desktop
+4879,25–34,South South,Employed,Mobile
+4880,25–34,North Central,Employed,Tablet
+4881,25–34,South South,Seeking work,Mobile
+4882,35–44,South South,,Mobile
+4883,25–34,South West,Employed,Mobile
+4884,45+,South South,Student,Mobile
+4885,18–24,South West,Employed,Mobile
+4886,18–24,South West,Seeking work,Mobile
+4887,25–34,South West,Employed,Mobile
+4888,45+,South South,Student,Mobile
+4889,18–24,South West,Student,Mobile
+4890,18–24,South West,Employed,Desktop
+4891,18–24,South South,Seeking work,Mobile
+4892,18–24,South South,Employed,Desktop
+4893,25–34,South West,Student,Mobile
+4894,18–24,Other,Student,Mobile
+4895,35–44,South West,Seeking work,Desktop
+4896,18–24,South South,Seeking work,Desktop
+4897,25–34,South South,Employed,Tablet
+4898,25–34,South South,,Mobile
+4899,25–34,South South,Seeking work,Desktop
+4900,18–24,South West,Student,Mobile
+4901,18–24,South South,Employed,Mobile
+4902,18–24,South West,Seeking work,Mobile
+4903,18–24,North Central,Employed,Mobile
+4904,25–34,North Central,Employed,Mobile
+4905,18–24,South West,Employed,Mobile
+4906,25–34,Other,Employed,Mobile
+4907,25–34,South South,Student,Tablet
+4908,18–24,North Central,Employed,Desktop
+4909,18–24,South West,Seeking work,Mobile
+4910,25–34,South South,Employed,Mobile
+4911,18–24,Other,Employed,Desktop
+4912,18–24,Other,Employed,Desktop
+4913,18–24,Other,Employed,Mobile
+4914,18–24,South West,Seeking work,Desktop
+4915,18–24,South South,Seeking work,Mobile
+4916,25–34,South West,Seeking work,Desktop
+4917,25–34,South West,Employed,Mobile
+4918,18–24,South West,Student,Mobile
+4919,35–44,Other,Student,Tablet
+4920,18–24,South South,Employed,Desktop
+4921,25–34,South South,Student,Mobile
+4922,25–34,Other,Employed,Mobile
+4923,18–24,Other,Student,Mobile
+4924,25–34,North Central,Employed,Desktop
+4925,25–34,Other,Student,Mobile
+4926,18–24,South West,Employed,Mobile
+4927,25–34,North Central,Seeking work,Mobile
+4928,35–44,South West,Seeking work,Mobile
+4929,18–24,South South,Student,Mobile
+4930,18–24,North Central,Employed,Desktop
+4931,18–24,South West,Seeking work,Desktop
+4932,25–34,South West,Student,Desktop
+4933,35–44,South South,Employed,Desktop
+4934,25–34,Other,Employed,Tablet
+4935,25–34,North Central,Student,Mobile
+4936,18–24,South South,Student,Desktop
+4937,18–24,Other,Student,Mobile
+4938,25–34,North Central,Seeking work,Desktop
+4939,25–34,South West,Employed,Mobile
+4940,25–34,South West,Employed,Desktop
+4941,18–24,South South,Student,Mobile
+4942,25–34,South West,,Mobile
+4943,45+,South West,Employed,Mobile
+4944,25–34,Other,Seeking work,Mobile
+4945,25–34,South West,Seeking work,Tablet
+4946,18–24,Other,Seeking work,Mobile
+4947,18–24,South South,Employed,Mobile
+4948,25–34,North Central,Employed,Tablet
+4949,18–24,South South,Student,Tablet
+4950,18–24,South West,Student,Mobile
+4951,25–34,North Central,Employed,Desktop
+4952,18–24,Other,Student,Mobile
+4953,18–24,Other,Seeking work,Mobile
+4954,35–44,South South,Employed,Desktop
+4955,18–24,Other,Seeking work,Desktop
+4956,25–34,Other,Employed,Mobile
+4957,25–34,South West,Student,Mobile
+4958,25–34,South South,Employed,Mobile
+4959,25–34,South West,Employed,Desktop
+4960,18–24,South West,Employed,Mobile
+4961,25–34,Other,Student,Mobile
+4962,18–24,South West,Employed,Mobile
+4963,25–34,South West,Student,Desktop
+4964,35–44,South West,Student,Mobile
+4965,25–34,Other,Employed,Mobile
+4966,35–44,South West,Student,Tablet
+4967,25–34,South West,Student,Desktop
+4968,35–44,South West,Employed,Mobile
+4969,25–34,South West,Employed,Desktop
+4970,18–24,South South,Student,Mobile
+4971,18–24,North Central,Employed,Mobile
+4972,18–24,North Central,Seeking work,Desktop
+4973,18–24,North Central,Employed,Mobile
+4974,25–34,North Central,Employed,Mobile
+4975,18–24,North Central,Student,Mobile
+4976,25–34,Other,Student,Mobile
+4977,25–34,South South,Student,Mobile
+4978,45+,Other,Student,Mobile
+4979,25–34,North Central,Seeking work,Mobile
+4980,25–34,Other,Student,Mobile
+4981,35–44,South West,Employed,Mobile
+4982,18–24,South South,Student,Mobile
+4983,18–24,Other,Student,Mobile
+4984,18–24,South South,Seeking work,Desktop
+4985,35–44,South West,Seeking work,Mobile
+4986,25–34,South West,Student,Mobile
+4987,18–24,South West,Employed,Desktop
+4988,25–34,South West,Student,Mobile
+4989,25–34,South South,Seeking work,Mobile
+4990,18–24,Other,Seeking work,Mobile
+4991,25–34,South West,Employed,Mobile
+4992,25–34,South South,Employed,Mobile
+4993,35–44,South South,Seeking work,Tablet
+4994,25–34,North Central,Student,Mobile
+4995,18–24,South West,Employed,Mobile
+4996,18–24,Other,Employed,Desktop
+4997,18–24,Other,Employed,Desktop
+4998,25–34,South West,Student,Mobile
+4999,18–24,Other,Employed,Desktop
+5000,18–24,South West,Employed,Desktop

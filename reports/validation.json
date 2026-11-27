@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "learners": 5000,
+    "courses": 12,
+    "enrollments": 7960,
+    "weekly_activity": 60594,
+    "refunds": 656,
+    "enrollment_mart": 7960,
+    "quarantine_enrollments": 40,
+    "quarantine_activity": 309,
+    "quarantine_refunds": 4
+  },
+  "failed_checks": {
+    "invalid_activity": 0,
+    "lesson_bounds": 0,
+    "invalid_refund": 0,
+    "maturity": 0,
+    "balance": 0,
+    "dates": 0
+  },
+  "raw_duplicates_removed": 80
+}

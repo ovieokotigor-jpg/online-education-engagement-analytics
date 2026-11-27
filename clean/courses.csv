@@ -1,0 +1,13 @@
+course_id,course_name,category,total_lessons,list_price_ngn,difficulty
+1,Excel Foundations,Data,20,18000,1
+2,SQL Analytics,Data,28,35000,2
+3,Python Analysis,Data,32,45000,3
+4,Power BI,Data,24,38000,2
+5,Project Planning,Business,20,25000,1
+6,Business Writing,Business,16,15000,1
+7,Digital Marketing,Business,24,30000,2
+8,Product Design,Design,28,42000,2
+9,CAD Essentials,Engineering,28,40000,2
+10,Maintenance Basics,Engineering,24,32000,2
+11,Web Development,Technology,36,50000,3
+12,Cybersecurity Intro,Technology,28,45000,3
