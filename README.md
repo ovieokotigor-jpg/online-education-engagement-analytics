@@ -73,21 +73,7 @@ All seven PNGs are in `charts/`, and calculated findings are in `analysis/findin
 - Review mobile access barriers before attributing differences to the device itself.
 - Add acquisition costs before ranking channels by ROI; collections alone cannot establish profitability.
 - Separate mature refund cohorts before comparing refund trends. Add refunds after the current cutoff for a full reconciliation.
-- Evaluate course completion alongside assessment outcomes and learner goals; lesson counts alone do not measure learning quality.
-
-## Run the project
-Requires Python 3.10 or newer. Fully extract the ZIP. Open your terminal inside the folder containing `requirements.txt`:
-
-```bash
-python -m pip install -r requirements.txt
-python pipeline.py
-```
-
-On Windows you can double-click `RUN_WINDOWS.bat`, or use `py` instead of `python`. If requirements.txt cannot be opened, navigate into the extracted project folder first. Opening cmd from the File Explorer address bar starts the terminal in that folder.
-
-`pipeline.py` uses existing raw CSVs, loads SQLite, runs SQL, exports clean data and produces charts, dashboard and README. To deliberately recreate raw data, run `python generate_data.py` first. To rerun only charts and dashboard after preparation, run `python analysis/eda.py`.
-
-Edit `README_TEMPLATE.md` to preserve your documentation edits across reruns. Generated outputs are overwritten. No HTML or external database server is required.
+- Evaluate course completion alongside assessment outcomes and learner goals; lesson counts alone do not measure learning quality
 
 ## Repository contents
 | Folder/file | Purpose |
@@ -103,11 +89,6 @@ Edit `README_TEMPLATE.md` to preserve your documentation edits across reruns. Ge
 | pipeline.py | End-to-end orchestration |
 | education.sqlite | Ready-to-query database; reproducible |
 | DATA_DICTIONARY.md | Fields, types, units and table row counts |
-
-## GitHub upload
-Repository name: `online-education-engagement-analytics`
-
-Description: Python and SQL analytics exploring learner engagement, course completion and refunds using realistic synthetic education data and an executive dashboard.
 
 Initial commit: `Add education analytics with synthetic data, SQL, Python EDA and dashboard`
 
