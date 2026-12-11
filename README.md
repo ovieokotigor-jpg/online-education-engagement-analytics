@@ -89,7 +89,3 @@ All seven PNGs are in `charts/`, and calculated findings are in `analysis/findin
 | pipeline.py | End-to-end orchestration |
 | education.sqlite | Ready-to-query database; reproducible |
 | DATA_DICTIONARY.md | Fields, types, units and table row counts |
-
-Initial commit: `Add education analytics with synthetic data, SQL, Python EDA and dashboard`
-
-Upload the extracted contents, preserving folders and keeping README.md at the repository root. Exclude ZIPs, virtual environments and Python caches. The database is optional because the pipeline recreates it. Clearly retain the synthetic-data disclosure when presenting this work.
